@@ -6,56 +6,80 @@
     {
       "type": "multiple_choice",
       "question": "Cuando ___ el curso, buscaré trabajo en España. (terminar)",
-      "options": ["termino", "termine"],
+      "options": [
+        "termino",
+        "termine"
+      ],
       "answer": "termine",
       "explanation": "Cuando + tulevaisuus → subjunktiivi. Päälause on futuurissa."
     },
     {
       "type": "multiple_choice",
       "question": "Siempre desayuno cuando ___ a la oficina. (llegar)",
-      "options": ["llego", "llegue"],
+      "options": [
+        "llego",
+        "llegue"
+      ],
       "answer": "llego",
       "explanation": "Cuando + tapa/toistuvuus → indikatiivi. Ei tulevaisuusviittausta."
     },
     {
       "type": "multiple_choice",
       "question": "Busco a alguien que ___ finlandés y español. (hablar)",
-      "options": ["habla", "hable"],
+      "options": [
+        "habla",
+        "hable"
+      ],
       "answer": "hable",
       "explanation": "Epämääräinen korrelaatti → subjunktiivi. Ei tiedä, onko sellaista olemassa."
     },
     {
       "type": "multiple_choice",
       "question": "Conozco a una chica que ___ cinco idiomas. (hablar)",
-      "options": ["habla", "hable"],
+      "options": [
+        "habla",
+        "hable"
+      ],
       "answer": "habla",
       "explanation": "Olemassa oleva, tunnettu henkilö → indikatiivi. Tyttö on todellinen ja tiedossa."
     },
     {
       "type": "multiple_choice",
       "question": "Te presto el coche con tal de que ___ con cuidado. (conducir)",
-      "options": ["conduces", "conduzcas"],
+      "options": [
+        "conduces",
+        "conduzcas"
+      ],
       "answer": "conduzcas",
       "explanation": "'Con tal de que' vaatii AINA subjunktiivin."
     },
     {
       "type": "multiple_choice",
       "question": "No saldremos hasta que ___ de llover. (dejar)",
-      "options": ["deja", "deje"],
+      "options": [
+        "deja",
+        "deje"
+      ],
       "answer": "deje",
       "explanation": "'Hasta que' tulevaisuusviittauksessa → subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Ojalá ___ suerte mañana. (tener, nosotros)",
-      "options": ["tenemos", "tengamos"],
+      "options": [
+        "tenemos",
+        "tengamos"
+      ],
       "answer": "tengamos",
       "explanation": "'Ojalá' vaatii AINA subjunktiivin. Toivomuksen ilmaiseminen."
     },
     {
       "type": "multiple_choice",
       "question": "Llámame en cuanto ___ algo. (saber, tú)",
-      "options": ["sabes", "sepas"],
+      "options": [
+        "sabes",
+        "sepas"
+      ],
       "answer": "sepas",
       "explanation": "'En cuanto' (heti kun) tulevaisuusviittauksessa → subjunktiivi."
     },
@@ -80,21 +104,30 @@
     {
       "type": "multiple_choice",
       "question": "Estudia mucho para que tus padres ___ orgullosos. (estar)",
-      "options": ["están", "estén"],
+      "options": [
+        "están",
+        "estén"
+      ],
       "answer": "estén",
       "explanation": "'Para que' + eri subjekti → subjunktiivi. Sinä opiskelet, vanhemmat ovat ylpeitä."
     },
     {
       "type": "multiple_choice",
       "question": "Seguiré aquí hasta que ___ lo que vine a buscar. (encontrar, yo)",
-      "options": ["encuentro", "encuentre"],
+      "options": [
+        "encuentro",
+        "encuentre"
+      ],
       "answer": "encuentre",
       "explanation": "'Hasta que' tulevaisuusviittauksessa (pysyn kunnes löydän) → subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Siempre espero hasta que ___ el tren. (llegar)",
-      "options": ["llega", "llegue"],
+      "options": [
+        "llega",
+        "llegue"
+      ],
       "answer": "llega",
       "explanation": "'Hasta que' toistuvassa tilanteessa (tapa) → indikatiivi. Vertaa tulevaisuusviittaukseen."
     },
@@ -113,27 +146,39 @@
     {
       "type": "multiple_choice",
       "question": "No conozco a nadie que ___ hablar ruso y árabe. (saber)",
-      "options": ["sabe", "sepa"],
+      "options": [
+        "sabe",
+        "sepa"
+      ],
       "answer": "sepa",
       "explanation": "Kieltolauseessa epämääräinen korrelaatti (nadie) → subjunktiivi."
     },
     {
       "type": "fill_blank",
       "question": "Ojalá ___ mañana. No tengo paraguas. (no llover)",
-      "answer": ["no llueva", "no llueva mañana"],
+      "answer": [
+        "no llueva",
+        "no llueva mañana"
+      ],
       "explanation": "Ojalá + subjunktiivi: toivotaan, ettei sataisi. Llover → llueva (diftongistuva, yksikkömuoto)."
     },
     {
       "type": "multiple_choice",
       "question": "Cuando ___ mayor, quiero ser médico. (ser, yo)",
-      "options": ["soy", "sea"],
+      "options": [
+        "soy",
+        "sea"
+      ],
       "answer": "sea",
       "explanation": "Cuando + tulevaisuus (lapsi puhuu tulevaisuudesta) → subjunktiivi. Ser → sea."
     },
     {
       "type": "multiple_choice",
       "question": "Busco una casa que ___ jardín. (tener)",
-      "options": ["tiene", "tenga"],
+      "options": [
+        "tiene",
+        "tenga"
+      ],
       "answer": "tenga",
       "explanation": "Epämääräinen haku (ei tiedä löytyykö) → subjunktiivi."
     },
@@ -146,8 +191,14 @@
     {
       "type": "multiple_choice",
       "question": "Aunque ___ dinero, no compraría ese coche.",
-      "options": ["tengo", "tenga"],
-      "answer": ["tengo", "tenga"],
+      "options": [
+        "tengo",
+        "tenga"
+      ],
+      "answer": [
+        "tengo",
+        "tenga"
+      ],
       "hint": "Molemmat voivat olla oikein! Kirjoita 'tenga' (subjunktiivi = hypoteettinen).",
       "explanation": "Aunque + indikatiivi = vaikka (tosiasiallisesti). Aunque + subjunktiivi = vaikka (hypoteettisesti). Tenga = 'vaikka olisi rahaa' (hypoteettinen)."
     },
@@ -166,9 +217,103 @@
     {
       "type": "multiple_choice",
       "question": "No hay ningún restaurante por aquí que ___ abierto a estas horas.",
-      "options": ["esté", "está"],
+      "options": [
+        "esté",
+        "está"
+      ],
       "answer": "esté",
       "explanation": "Olematon tai epävarma korrelaatti (no hay ningún) → subjunktiivi."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Subjunktiivia käytetään myös tietyissä konjunktiorakenteissa sekä suhteellisissa lauseissa. Tässä osiossa opit tunnistamaan, milloin konjunktio vaatii aina subjunktiivin ja milloin modus riippuu merkityksestä.",
+    "sections": [
+      {
+        "title": "Konjunktiot jotka vaativat AINA subjunktiivin",
+        "explanation": "Nämä konjunktiot vaativat aina subjunktiivin riippumatta kontekstista. Opettele ne listana.",
+        "table": {
+          "headers": [
+            "Konjunktio",
+            "Merkitys",
+            "Esimerkki"
+          ],
+          "rows": [
+            [
+              "para que",
+              "jotta",
+              "Te lo digo para que lo sepas."
+            ],
+            [
+              "antes de que",
+              "ennen kuin",
+              "Sal antes de que llegue tu jefe."
+            ],
+            [
+              "sin que",
+              "ilman että",
+              "Hazlo sin que lo vea nadie."
+            ],
+            [
+              "a menos que",
+              "ellei",
+              "Iré a menos que llueva."
+            ],
+            [
+              "con tal de que",
+              "kunhan, sillä ehdolla että",
+              "Te ayudo con tal de que me ayudes."
+            ],
+            [
+              "en caso de que",
+              "siinä tapauksessa että",
+              "En caso de que haya problemas, llama."
+            ],
+            [
+              "ojalá",
+              "kunpa, toivottavasti",
+              "Ojalá venga pronto."
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Cuando: tulevaisuus vs. tapa",
+        "explanation": "Cuando on mielenkiintoinen: tulevaisuusviittauksessa se vaatii subjunktiivin, mutta toistuvassa tavassa tai nykyhetkessä indikatiivi. Sama logiikka koskee: hasta que, en cuanto, mientras (futuurimerkityksessä).",
+        "examples": [
+          {
+            "es": "Cuando llegues, llámame. (tulevaisuus → subjunktiivi)",
+            "fi": "Kun saavut, soita minulle."
+          },
+          {
+            "es": "Cuando llego, siempre como. (tapa → indikatiivi)",
+            "fi": "Kun tulen (aina), syön aina."
+          },
+          {
+            "es": "En cuanto sepas algo, dímelo. (tulevaisuus → subjunktiivi)",
+            "fi": "Heti kun tiedät jotain, kerro minulle."
+          }
+        ]
+      },
+      {
+        "title": "Epämääräinen korrelaatti → subjunktiivi",
+        "explanation": "Kun relatiivilause viittaa johonkin, jonka olemassaolosta ei ole varmuutta (haetaan, toivotaan, ei tiedetä löytyykö), käytetään subjunktiivia. Kun korrelaatti on tunnettu ja olemassa, käytetään indikatiivia.",
+        "examples": [
+          {
+            "es": "Busco un piso que tenga balcón. (epämääräinen → subjunktiivi)",
+            "fi": "Etsin asuntoa, jossa olisi parveke. (ei tiedä löytyykö)"
+          },
+          {
+            "es": "Tengo un piso que tiene balcón. (olemassa oleva → indikatiivi)",
+            "fi": "Minulla on asunto, jossa on parveke."
+          },
+          {
+            "es": "No hay nadie que sepa la respuesta.",
+            "fi": "Ei ole ketään, joka tietäisi vastauksen. (olematon → subjunktiivi)"
+          }
+        ]
+      }
+    ],
+    "tip": "Muistisääntö 'cuando': katso päälauseen aikamuoto. Jos päälauseessa on futuuri tai käsky → cuando saa subjunktiivin. Jos päälauseessa on preesens ja kyseessä on tapa → indikatiivi."
+  }
 }

@@ -42,14 +42,22 @@
     {
       "type": "multiple_choice",
       "question": "¡___ con cuidado! (conducir, tú)",
-      "options": ["Conduce", "Conduces", "Conduzcas"],
+      "options": [
+        "Conduce",
+        "Conduces",
+        "Conduzcas"
+      ],
       "answer": "Conduce",
       "explanation": "Tú-käsky: preesensin 3. persoona (él/ella-muoto)."
     },
     {
       "type": "multiple_choice",
       "question": "¡No ___ tarde! (llegar, vosotros)",
-      "options": ["lleguéis", "llegad", "llegáis"],
+      "options": [
+        "lleguéis",
+        "llegad",
+        "llegáis"
+      ],
       "answer": "lleguéis",
       "explanation": "Kieltomuoto vaatii aina subjunktiivin: lleguen → lleguéis (vosotros)."
     },
@@ -86,7 +94,11 @@
     {
       "type": "multiple_choice",
       "question": "¡___ aquí! (poner, tú) — Put it here!",
-      "options": ["Ponlo", "Pon lo", "Pónelo"],
+      "options": [
+        "Ponlo",
+        "Pon lo",
+        "Pónelo"
+      ],
       "answer": "Ponlo",
       "explanation": "Poner → epäsäännöllinen käsky pon + lo kiinni → ponlo. (lo = se, viittaa esineeseen)"
     },
@@ -105,14 +117,21 @@
     {
       "type": "multiple_choice",
       "question": "¡___ un café! ¿Qué quieres? (tomar, tú — otamme kahvin)",
-      "options": ["Toma", "Tomes", "Tomar"],
+      "options": [
+        "Toma",
+        "Tomes",
+        "Tomar"
+      ],
       "answer": "Toma",
       "explanation": "Tomar → tú-käsky = 3. persoona preesensistä: toma. Säännöllinen -ar verbi."
     },
     {
       "type": "fill_blank",
       "question": "¡___ antes de comer! (lavarse las manos, tú)",
-      "answer": ["lávate las manos", "lávate"],
+      "answer": [
+        "lávate las manos",
+        "lávate"
+      ],
       "hint": "Refleksiivinen käsky: lavarse → lávate + las manos",
       "explanation": "Refleksiivinen tú-käsky: lavar → lava + te kiinni → lávate. Aksentti lisätään kolmanneksi viimeiselle tavulle."
     },
@@ -125,7 +144,11 @@
     {
       "type": "multiple_choice",
       "question": "¡___ más despacio, por favor! No te entiendo. (hablar, usted)",
-      "options": ["Hable", "Habla", "Habléis"],
+      "options": [
+        "Hable",
+        "Habla",
+        "Habléis"
+      ],
       "answer": "Hable",
       "explanation": "Usted-käsky: hablar → yo-muoto hablo → habl- + -e → hable."
     },
@@ -138,9 +161,112 @@
     {
       "type": "multiple_choice",
       "question": "¡No ___ ese botón! (tocar, tú)",
-      "options": ["toques", "tocas", "toca"],
+      "options": [
+        "toques",
+        "tocas",
+        "toca"
+      ],
       "answer": "toques",
       "explanation": "Kieltomuoto: no + subjunktiivi. Tocar → yo toco → toc- (mutta c→qu ennen e) → toques."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Käskymuoto (imperativo) käytetään, kun annetaan ohjeita, pyyntöjä tai kehotuksia. Espanjassa on erilliset muodot myöntö- ja kieltomuodolle, ja ne muodostetaan eri tavalla.",
+    "sections": [
+      {
+        "title": "Myöntömuoto (afirmativo)",
+        "explanation": "Tú-muoto = preesensin 3. persoona (él/ella). Poikkeukset: di (decir), haz (hacer), ve (ir), pon (poner), sal (salir), sé (ser), ten (tener), ven (venir). Usted/ustedes = subjunktiivi. Vosotros = -r → -d.",
+        "table": {
+          "headers": [
+            "Persoona",
+            "Sääntö",
+            "hablar",
+            "comer",
+            "venir"
+          ],
+          "rows": [
+            [
+              "tú",
+              "3. persoona preesens",
+              "habla",
+              "come",
+              "ven (epäs.)"
+            ],
+            [
+              "usted",
+              "subjunktiivi",
+              "hable",
+              "coma",
+              "venga"
+            ],
+            [
+              "vosotros",
+              "-r → -d",
+              "hablad",
+              "comed",
+              "venid"
+            ],
+            [
+              "ustedes",
+              "subjunktiivi mon.",
+              "hablen",
+              "coman",
+              "vengan"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "es": "¡Habla más despacio!",
+            "fi": "Puhu hitaammin!"
+          },
+          {
+            "es": "¡Haga el favor de esperar!",
+            "fi": "Olkaa hyvä ja odottakaa!"
+          }
+        ]
+      },
+      {
+        "title": "Kieltomuoto (negativo)",
+        "explanation": "Kieltomuodossa KAIKKI persoonat käyttävät subjunktiivia — myös tú. Etuliite no tulee ennen verbiä.",
+        "examples": [
+          {
+            "es": "¡No hables! (tú) → subjunktiivi",
+            "fi": "Älä puhu!"
+          },
+          {
+            "es": "¡No habléis! (vosotros) → subjunktiivi",
+            "fi": "Älkää puhuko!"
+          },
+          {
+            "es": "¡No hablen! (ustedes) → subjunktiivi",
+            "fi": "Älkää puhuko! (Lat. Am.)"
+          }
+        ]
+      },
+      {
+        "title": "Pronominit käskymuodossa",
+        "explanation": "Myöntömuodossa pronominit liitetään verbin PERÄÄN kiinni (yksi sana). Kieltomuodossa pronominit tulevat ERIKSEEN verbin ETEEN. Pitkiin muotoihin lisätään aksentti.",
+        "examples": [
+          {
+            "es": "Dímelo. (di + me + lo) = myöntö, kiinni",
+            "fi": "Kerro se minulle!"
+          },
+          {
+            "es": "No me lo digas. = kielto, erikseen",
+            "fi": "Älä kerro sitä minulle!"
+          },
+          {
+            "es": "Levántate. = myöntö + te kiinni",
+            "fi": "Nouse ylös!"
+          },
+          {
+            "es": "No te levantes. = kielto + te erikseen",
+            "fi": "Älä nouse!"
+          }
+        ]
+      }
+    ],
+    "tip": "Kieltomuodon helppo muistisääntö: NO + subjunktiivi, aina ja poikkeuksetta. Myöntömuodossa vain tú on erikoinen (3. persoona), muut seuraavat subjunktiivia."
+  }
 }

@@ -2,6 +2,55 @@
   "title": "Indefinido vs. Imperfecto",
   "subtitle": "Menneen ajan hallinta",
   "level": "B1",
+  "grammar": {
+    "intro": "Espanjassa on kaksi keskeistä menneen ajan aikamuotoa: pretérito indefinido (kertaluonteiset tapahtumat) ja pretérito imperfecto (tausta, kuvailu, toistuva tapa). Niiden sekoittaminen on yksi yleisimmistä virheistä B1-tasolla.",
+    "sections": [
+      {
+        "title": "Pretérito indefinido — tapahtuma",
+        "explanation": "Indefinido kertoo, mitä tapahtui. Tapahtuma on kertaluonteinen, selkeästi rajattu ja päättynyt. Se vie tarinaa eteenpäin. Signaalisanoja: ayer, anoche, el año pasado, de repente, una vez, en 2020.",
+        "examples": [
+          {"es": "Ayer compré un libro.", "fi": "Ostin eilen kirjan."},
+          {"es": "De repente, el coche se paró.", "fi": "Yhtäkkiä auto pysähtyi."},
+          {"es": "En 2015 viví en Madrid.", "fi": "Vuonna 2015 asuin Madridissa."}
+        ]
+      },
+      {
+        "title": "Pretérito imperfecto — tausta ja kuvailu",
+        "explanation": "Imperfecto maalaa taustan: kuvailee olosuhteita, tiloja ja tuntemuksia, sekä toistuvia tapoja menneisyydessä. Se ei vie tarinaa eteenpäin. Signaalisanoja: siempre, todos los días, mientras, antes, normalmente, de niño.",
+        "examples": [
+          {"es": "Cuando era niño, jugaba al fútbol.", "fi": "Lapsena pelasin jalkapalloa (toistuvasti)."},
+          {"es": "Llovía y hacía frío.", "fi": "Satoi ja oli kylmä. (taustakuvaus)"},
+          {"es": "María llevaba un vestido rojo.", "fi": "Marialla oli yllään punainen mekko."}
+        ]
+      },
+      {
+        "title": "Yhdistelmä: imperfecto + indefinido",
+        "explanation": "Klassinen rakenne: imperfecto kuvaa tilannetta (tausta), indefinido kertoo mitä tapahtui sen keskellä (tapahtuma). Ajattele: imperfecto = elokuvan taustamusiikki, indefinido = toiminta.",
+        "examples": [
+          {"es": "Estaba duchándome cuando sonó el teléfono.", "fi": "Olin suihkussa, kun puhelin soi."},
+          {"es": "Mientras cocinaba, alguien llamó a la puerta.", "fi": "Kokatessani joku koputteli ovelle."}
+        ]
+      },
+      {
+        "title": "Merkitysero eräillä verbeillä",
+        "explanation": "Joidenkin verbien merkitys muuttuu selvästi aikamuodon mukaan. Tämä on B1-tason keskeistä tietoa.",
+        "table": {
+          "headers": ["Verbi", "Imperfecto", "Indefinido"],
+          "rows": [
+            ["saber", "tiesi (jo)", "sai tietää (supe)"],
+            ["conocer", "tunsi jo", "tutustui (conocí)"],
+            ["querer", "halusi", "yritti / kieltäytyi (quise / no quise)"],
+            ["poder", "pystyi (yleisesti)", "onnistui / ei onnistunut (pude)"]
+          ]
+        },
+        "examples": [
+          {"es": "Conocí a mi mujer en una fiesta.", "fi": "Tutustuin vaimooni juhlissa. (ensikerta = indefinido)"},
+          {"es": "Ya conocía a su mujer.", "fi": "Hän tunsi jo vaimonsa. (entuudestaan = imperfecto)"}
+        ]
+      }
+    ],
+    "tip": "Muista: indefinido VIE tarinaa eteenpäin (tapahtui, sitten tapahtui, sitten...). Imperfecto PYSÄHTYY kuvailemaan (miltä näytti, miltä tuntui, mitä tehtiin toistuvasti)."
+  },
   "questions": [
     {
       "type": "multiple_choice",

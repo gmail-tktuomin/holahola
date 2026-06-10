@@ -6,56 +6,80 @@
     {
       "type": "multiple_choice",
       "question": "Gracias ___ tu ayuda.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' ilmaisee syyn tai kiitollisuuden kohteen. 'Gracias por algo' = kiitos jostakin."
     },
     {
       "type": "multiple_choice",
       "question": "Necesito el informe ___ el viernes.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' + aika = määräaika, takaraja. Katsoo eteenpäin kohti päämäärää."
     },
     {
       "type": "multiple_choice",
       "question": "Viajamos a Granada ___ la autopista.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' = läpi, kautta (reitti). Matkustimme moottoritietä pitkin."
     },
     {
       "type": "multiple_choice",
       "question": "Este ejercicio es ___ practicar el subjuntivo.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' = tarkoitus, päämäärä. Harjoitus on tarkoitettu subjunktiivin harjoitteluun."
     },
     {
       "type": "multiple_choice",
       "question": "Cambié mi bici ___ una guitarra.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' = vaihto. Vaihdoin polkupyörän kitaraan."
     },
     {
       "type": "multiple_choice",
       "question": "___ ser principiante, hablas muy bien.",
-      "options": ["Por", "Para"],
+      "options": [
+        "Por",
+        "Para"
+      ],
       "answer": "Para",
       "explanation": "'Para' + mielipide/näkökulma = 'ottaen huomioon että'. Para ser principiante = ottaen huomioon, että olet aloittelija."
     },
     {
       "type": "multiple_choice",
       "question": "Trabajo ___ una empresa finlandesa.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' + työnantaja = työskentelen yritykselle. 'Por' tarkoittaisi jonkun sijaisena."
     },
     {
       "type": "multiple_choice",
       "question": "Te llamo ___ la tarde.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' + vuorokaudenaika: por la mañana, por la tarde, por la noche."
     },
@@ -80,7 +104,11 @@
     {
       "type": "multiple_choice",
       "question": "Lo hice ___ ti, no ___ el dinero.",
-      "options": ["por / por", "para / para", "por / para"],
+      "options": [
+        "por / por",
+        "para / para",
+        "por / para"
+      ],
       "answer": "por / por",
       "explanation": "Molemmat 'por': sinun vuoksesi (syy/motiivi) + rahan takia (syy/motiivi)."
     },
@@ -99,28 +127,40 @@
     {
       "type": "multiple_choice",
       "question": "Salimos ___ Barcelona mañana por la mañana.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' + määränpää = kohde, mihin suuntaan lähdetään. Salimos para Barcelona = lähdemme Barcelonaan."
     },
     {
       "type": "multiple_choice",
       "question": "Pasamos ___ el centro histórico de camino al hotel.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' = kautta, läpi (paikka, jonka kautta kuljetaan)."
     },
     {
       "type": "multiple_choice",
       "question": "¿Cuánto pagaste ___ ese ordenador?",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "por",
       "explanation": "'Por' = hinta, mitä maksettiin vaihdossa."
     },
     {
       "type": "multiple_choice",
       "question": "Tengo que terminar este proyecto ___ mañana.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' + aikaraja = deadline. Projekti on oltava valmis huomiseksi."
     },
@@ -139,14 +179,20 @@
     {
       "type": "multiple_choice",
       "question": "___ mí, el español es el idioma más bonito del mundo.",
-      "options": ["Por", "Para"],
+      "options": [
+        "Por",
+        "Para"
+      ],
       "answer": "Para",
       "explanation": "'Para' + henkilö = mielestäni, minun näkökulmastani."
     },
     {
       "type": "multiple_choice",
       "question": "El paquete llegará ___ el martes.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' + aika = viimeistään, mennessä. Paketti tulee tiistaihin mennessä."
     },
@@ -166,9 +212,128 @@
     {
       "type": "multiple_choice",
       "question": "El médico me recetó estas pastillas ___ el dolor de cabeza.",
-      "options": ["por", "para"],
+      "options": [
+        "por",
+        "para"
+      ],
       "answer": "para",
       "explanation": "'Para' = tarkoitus/käyttötarkoitus. Lääkkeet ovat päänsärkylääkkeitä (tarkoitettu siihen)."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Por ja para ovat molemmat prepositioita, jotka vastaavat suomen 'varten', 'takia', 'kautta' ja muita merkityksiä. Ne sekoittuvat helposti, mutta niillä on selkeä logiikka.",
+    "sections": [
+      {
+        "title": "PARA — päämäärä, kohde, tarkoitus",
+        "explanation": "Para katsoo ETEENPÄIN: mihin suuntaan, ketä varten, mitä varten, mihin mennessä. Käyttötavat: tarkoitus/päämäärä, vastaanottaja, määräaika, mielipide ('minun mielestäni'), työnantaja, suunta.",
+        "table": {
+          "headers": [
+            "Käyttö",
+            "Esimerkki",
+            "Suomeksi"
+          ],
+          "rows": [
+            [
+              "Tarkoitus",
+              "Estudio para aprender.",
+              "Opiskelen oppiakseni."
+            ],
+            [
+              "Vastaanottaja",
+              "Este regalo es para ti.",
+              "Lahja on sinulle."
+            ],
+            [
+              "Määräaika",
+              "Lo necesito para el lunes.",
+              "Tarvitsen sen maanantaiksi."
+            ],
+            [
+              "Mielipide",
+              "Para mí, es perfecto.",
+              "Minun mielestäni se on täydellinen."
+            ],
+            [
+              "Työnantaja",
+              "Trabajo para Apple.",
+              "Työskentelen Applella."
+            ],
+            [
+              "Suunta",
+              "Salimos para Madrid.",
+              "Lähdemme Madridiin."
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "POR — syy, väline, vaihto, kulku",
+        "explanation": "Por katsoo TAAKSEPÄIN tai kulkee LÄPI: mistä syystä, minkä välineen kautta, mitä vastaan, kuinka kauan, kenen puolesta. Käyttötavat: syy/motiivi, väylä/paikka, vaihto, kesto, viestintäväline, vuorokaudenaika.",
+        "table": {
+          "headers": [
+            "Käyttö",
+            "Esimerkki",
+            "Suomeksi"
+          ],
+          "rows": [
+            [
+              "Syy",
+              "Lo hice por amor.",
+              "Tein sen rakkauden takia."
+            ],
+            [
+              "Väylä",
+              "Paseamos por el parque.",
+              "Kävelimme puiston läpi."
+            ],
+            [
+              "Vaihto",
+              "Cambié el libro por dinero.",
+              "Vaihdoin kirjan rahaksi."
+            ],
+            [
+              "Väline",
+              "Hablamos por teléfono.",
+              "Puhuimme puhelimessa."
+            ],
+            [
+              "Vuorokaudenaika",
+              "por la mañana",
+              "aamulla"
+            ],
+            [
+              "Kesto",
+              "Estudié por dos horas.",
+              "Opiskelin kahden tunnin ajan."
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Vaikeat tapaukset",
+        "explanation": "Muutama rakenne, joissa por ja para näyttävät samanlaisilta mutta merkitys on täysin eri.",
+        "examples": [
+          {
+            "es": "Gracias por tu ayuda. (por = syy)",
+            "fi": "Kiitos avustasi. (kiitos KOSKA autoit)"
+          },
+          {
+            "es": "Lo hice por ti. (por = sinun takia/vuoksi)",
+            "fi": "Tein sen sinun takia."
+          },
+          {
+            "es": "Lo hice para ti. (para = sinulle)",
+            "fi": "Tein sen sinulle. (hyödyksesi)"
+          },
+          {
+            "es": "Para ser principiante, hablas bien.",
+            "fi": "Ottaen huomioon, että olet aloittelija, puhut hyvin."
+          }
+        ]
+      }
+    ],
+    "tip": "Nyrkkisääntö: PARA katsoo eteenpäin (kohde, tavoite). POR katsoo taaksepäin (syy) tai kulkee läpi (väylä, väline). Kysymys: 'Miksi?' → por. 'Mihin tarkoitukseen?' → para."
+  }
 }

@@ -78,70 +78,100 @@
     {
       "type": "multiple_choice",
       "question": "Creo que Marta ___ razón.",
-      "options": ["tiene", "tenga"],
+      "options": [
+        "tiene",
+        "tenga"
+      ],
       "answer": "tiene",
       "explanation": "Creo que + indikatiivi: myönteinen 'creo' ilmaisee luottamusta → indikatiivi."
     },
     {
       "type": "multiple_choice",
       "question": "No creo que Marta ___ razón.",
-      "options": ["tiene", "tenga"],
+      "options": [
+        "tiene",
+        "tenga"
+      ],
       "answer": "tenga",
       "explanation": "No creo que + subjunktiivi: kielteinen 'no creo' ilmaisee epäilyä → subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Es necesario que ___ más. (estudiar, tú)",
-      "options": ["estudias", "estudies"],
+      "options": [
+        "estudias",
+        "estudies"
+      ],
       "answer": "estudies",
       "explanation": "Es necesario que + subjunktiivi: välttämättömyyden ilmaiseminen vaatii subjunktiivin."
     },
     {
       "type": "multiple_choice",
       "question": "Mis padres quieren que ___ un trabajo mejor. (buscar, yo)",
-      "options": ["busco", "busque"],
+      "options": [
+        "busco",
+        "busque"
+      ],
       "answer": "busque",
       "explanation": "Querer que + subjunktiivi: eri subjekti (padres ≠ yo) → subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Estoy seguro de que el examen ___ fácil.",
-      "options": ["es", "sea"],
+      "options": [
+        "es",
+        "sea"
+      ],
       "answer": "es",
       "explanation": "Estar seguro de que + indikatiivi: varmuus → indikatiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Dudo que ellos ___ a tiempo. (llegar)",
-      "options": ["llegan", "lleguen"],
+      "options": [
+        "llegan",
+        "lleguen"
+      ],
       "answer": "lleguen",
       "explanation": "Dudar que + subjunktiivi: epäily → subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Me molesta que la gente ___ en el cine. (hablar)",
-      "options": ["habla", "hable"],
+      "options": [
+        "habla",
+        "hable"
+      ],
       "answer": "hable",
       "explanation": "Tunnetta ilmaisevat rakenteet (me molesta, me alegra…) + que + subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Es importante que todos ___ las normas. (respetar)",
-      "options": ["respetan", "respeten"],
+      "options": [
+        "respetan",
+        "respeten"
+      ],
       "answer": "respeten",
       "explanation": "Es importante que + subjunktiivi: arviota tai välttämättömyyttä ilmaiseva rakenne."
     },
     {
       "type": "multiple_choice",
       "question": "Quiero ___ a España este verano.",
-      "options": ["ir", "vaya"],
+      "options": [
+        "ir",
+        "vaya"
+      ],
       "answer": "ir",
       "explanation": "Sama subjekti (yo) → infinitiivi, ei subjunktiivi. 'Quiero ir' (minä haluan mennä)."
     },
     {
       "type": "multiple_choice",
       "question": "Me alegro de que ___ bien. (estar, tú)",
-      "options": ["estás", "estés"],
+      "options": [
+        "estás",
+        "estés"
+      ],
       "answer": "estés",
       "explanation": "Me alegro de que + subjunktiivi: tunne → subjunktiivi. Eri subjekti (yo ≠ tú)."
     },
@@ -166,9 +196,144 @@
     {
       "type": "multiple_choice",
       "question": "Sé que ___ en Helsinki. (vivir, tú)",
-      "options": ["vives", "vivas"],
+      "options": [
+        "vives",
+        "vivas"
+      ],
       "answer": "vives",
       "explanation": "Saber que + indikatiivi: tietäminen = varmuus → indikatiivi. Vertaa: 'no creo que vivas...' → subjunktiivi."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Subjunktiivi on B1–B2-tason tärkein ja vaikein rakenne. Se on oma mooduksensa — ei aikamuoto — jota käytetään sivulauseessa ilmaisemaan epävarmuutta, tunnetta, toivetta tai tahtoa.",
+    "sections": [
+      {
+        "title": "Muodostus: yo-muodosta ristiin",
+        "explanation": "Ota preesensin yo-muoto, poista -o, lisää 'ristiin menevät' päätteet: -ar verbit saavat -e-päätteet, -er/-ir verbit saavat -a-päätteet. Tämä tarkoittaa, että kaikki yo-muodon epäsäännöllisyydet periytyvät suoraan subjunktiiviin.",
+        "table": {
+          "headers": [
+            "",
+            "hablar",
+            "comer",
+            "vivir"
+          ],
+          "rows": [
+            [
+              "yo",
+              "hable",
+              "coma",
+              "viva"
+            ],
+            [
+              "tú",
+              "hables",
+              "comas",
+              "vivas"
+            ],
+            [
+              "él/ella",
+              "hable",
+              "coma",
+              "viva"
+            ],
+            [
+              "nosotros",
+              "hablemos",
+              "comamos",
+              "vivamos"
+            ],
+            [
+              "vosotros",
+              "habléis",
+              "comáis",
+              "viváis"
+            ],
+            [
+              "ellos",
+              "hablen",
+              "coman",
+              "vivan"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "es": "tener → tengo → teng- → tenga, tengas...",
+            "fi": "Epäsäännöllisyys periytyy yo-muodosta"
+          },
+          {
+            "es": "conocer → conozco → conozc- → conozca...",
+            "fi": "Sama logiikka"
+          }
+        ]
+      },
+      {
+        "title": "Täysin epäsäännölliset",
+        "explanation": "Kuusi verbiä on täysin epäsäännöllisiä subjunktiivissa — ne on opittava ulkoa.",
+        "table": {
+          "headers": [
+            "Infinitiivi",
+            "Subjunktiivi (yo/él)",
+            "Muistisana"
+          ],
+          "rows": [
+            [
+              "ser",
+              "sea",
+              "SEA = olkoon"
+            ],
+            [
+              "estar",
+              "esté",
+              "accent on é"
+            ],
+            [
+              "ir",
+              "vaya",
+              "VAYA = menkööt"
+            ],
+            [
+              "saber",
+              "sepa",
+              "SEPA = tietäköön"
+            ],
+            [
+              "haber",
+              "haya",
+              "HAYA = olkoon"
+            ],
+            [
+              "dar",
+              "dé",
+              "DÉ (aksentti erottaa prepositiosta)"
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Milloin subjunktiivi? — WEIRDO",
+        "explanation": "Subjunktiivi esiintyy que-lauseessa, kun päälause ilmaisee jotain seuraavista: Wish/tahtoa (querer que, desear que), Emotion/tunnetta (alegrarse de que, sentir que), Impersonal expressions (es importante que, es necesario que), Requests/kehotuksia (pedir que, recomendar que), Doubt/epäilyä (dudar que, no creer que), Ojalá. Indikatiivi säilyy, kun päälause ilmaisee varmuutta: creer que, saber que, estar seguro de que.",
+        "examples": [
+          {
+            "es": "Quiero que vengas. (tahto, eri subjekti)",
+            "fi": "Haluan, että tulet."
+          },
+          {
+            "es": "Me alegro de que estés bien. (tunne)",
+            "fi": "Olen iloinen, että voit hyvin."
+          },
+          {
+            "es": "No creo que sea verdad. (epäily)",
+            "fi": "En usko, että se on totta."
+          },
+          {
+            "es": "Creo que es verdad. (varmuus → indikatiivi)",
+            "fi": "Uskon, että se on totta."
+          }
+        ]
+      }
+    ],
+    "tip": "Sama subjekti → infinitiivi. Eri subjekti + tunne/tahto/epäily → que + subjunktiivi. Muista: 'Quiero IR' (minä haluan mennä) vs. 'Quiero que TÚ VENGAS' (haluan sinun tulevan)."
+  }
 }

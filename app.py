@@ -66,6 +66,14 @@ def index():
 
 
 @app.route('/topic/<topic_id>')
+def topic_lesson(topic_id):
+    topic = load_topic(topic_id)
+    progress = load_progress()
+    tp = progress.get(topic_id, {})
+    return render_template('lesson.html', topic=topic, prev_score=tp.get('score'), prev_total=tp.get('total'))
+
+
+@app.route('/topic/<topic_id>/start')
 def start_topic(topic_id):
     session['quiz'] = {'topic_id': topic_id, 'index': 0, 'score': 0, 'answers': []}
     return redirect(url_for('quiz', topic_id=topic_id))
@@ -78,7 +86,7 @@ def quiz(topic_id):
     qz = session.get('quiz', {})
 
     if qz.get('topic_id') != topic_id:
-        return redirect(url_for('start_topic', topic_id=topic_id))
+        return redirect(url_for('topic_lesson', topic_id=topic_id))
 
     idx = qz.get('index', 0)
     if idx >= len(questions):

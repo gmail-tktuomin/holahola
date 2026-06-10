@@ -36,14 +36,20 @@
     {
       "type": "multiple_choice",
       "question": "¿___ alguna vez en Japón? (estar, tú)",
-      "options": ["Has estado", "Estuviste"],
+      "options": [
+        "Has estado",
+        "Estuviste"
+      ],
       "answer": "Has estado",
       "explanation": "'Alguna vez' (koskaan) on perfektin signaalisana — kysytään elämänkokemuksesta."
     },
     {
       "type": "multiple_choice",
       "question": "Este año ___ mucho. (trabajar, yo)",
-      "options": ["he trabajado", "trabajé"],
+      "options": [
+        "he trabajado",
+        "trabajé"
+      ],
       "answer": "he trabajado",
       "explanation": "'Este año' — vuosi on yhä käynnissä, ajanjakso auki → perfekti."
     },
@@ -68,7 +74,10 @@
     {
       "type": "multiple_choice",
       "question": "Cuando llegamos a su casa, ellos ya ___.",
-      "options": ["habían cenado", "cenaron"],
+      "options": [
+        "habían cenado",
+        "cenaron"
+      ],
       "answer": "habían cenado",
       "explanation": "Pluskvamperfekti: he söivät ensin, sitten me saavuimme. Järjestys ratkaisee."
     },
@@ -99,14 +108,20 @@
     {
       "type": "multiple_choice",
       "question": "María dice que ___ al médico esta semana. (ir)",
-      "options": ["ha ido", "fue"],
+      "options": [
+        "ha ido",
+        "fue"
+      ],
       "answer": "ha ido",
       "explanation": "'Esta semana' — ajanjakso on yhä auki → perfekti."
     },
     {
       "type": "multiple_choice",
       "question": "¿___ de comer? Hay comida en el frigorífico. (tú)",
-      "options": ["Has comido", "Comiste"],
+      "options": [
+        "Has comido",
+        "Comiste"
+      ],
       "answer": "Has comido",
       "explanation": "Kysymys nykytilasta ilman aikaviittausta → perfekti. 'Oletko syönyt?' = liittyy nykyhetkeen."
     },
@@ -131,7 +146,10 @@
     {
       "type": "multiple_choice",
       "question": "Los alumnos ___ muy bien en el examen de ayer.",
-      "options": ["han hecho", "hicieron"],
+      "options": [
+        "han hecho",
+        "hicieron"
+      ],
       "answer": "hicieron",
       "explanation": "'De ayer' — eilen on suljettu, mennyt päivä → indefinido."
     },
@@ -150,7 +168,10 @@
     {
       "type": "multiple_choice",
       "question": "¿Qué ___ este fin de semana? (hacer, tú)",
-      "options": ["has hecho", "hiciste"],
+      "options": [
+        "has hecho",
+        "hiciste"
+      ],
       "answer": "has hecho",
       "explanation": "'Este fin de semana' — viikonloppu on yhä auki (tai juuri päättynyt mutta liittyy nykyhetkeen) → perfekti."
     },
@@ -160,5 +181,102 @@
       "answer": "hemos conocido",
       "explanation": "Perfekti: 'esta semana' on auki oleva ajanjakso. Conocer → conocido (säännöllinen)."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Espanjassa on kaksi tapaa kertoa menneistä tapahtumista, jotka liittyvät nykyhetkeen tai toiseen menneeseen tapahtumaan: pretérito perfecto (olen tehnyt) ja pluscuamperfecto (olin tehnyt).",
+    "sections": [
+      {
+        "title": "Pretérito perfecto — nykyhetkeen liittyvä menneisyys",
+        "explanation": "Perfekti kertoo tapahtuneesta, joka liittyy yhä nykyhetkeen: sama päivä, sama viikko, sama vuosi tai elämänkokemus. Muodostetaan: haber (he/has/ha/hemos/habéis/han) + partisiippi. Signaalisanoja: hoy, esta semana, este año, ya, todavía no, alguna vez, nunca.",
+        "examples": [
+          {
+            "es": "Hoy he trabajado mucho.",
+            "fi": "Tänään olen tehnyt paljon töitä."
+          },
+          {
+            "es": "¿Has estado alguna vez en Grecia?",
+            "fi": "Oletko koskaan käynyt Kreikassa?"
+          },
+          {
+            "es": "Todavía no he terminado.",
+            "fi": "En ole vielä valmis."
+          }
+        ]
+      },
+      {
+        "title": "Epäsäännölliset partisiipit",
+        "explanation": "Nämä on opittava ulkoa — ne esiintyvät usein ja ovat erittäin yleisiä puhutussa kielessä.",
+        "table": {
+          "headers": [
+            "Infinitiivi",
+            "Partisiippi",
+            "Infinitiivi",
+            "Partisiippi"
+          ],
+          "rows": [
+            [
+              "hacer",
+              "hecho",
+              "decir",
+              "dicho"
+            ],
+            [
+              "ver",
+              "visto",
+              "escribir",
+              "escrito"
+            ],
+            [
+              "poner",
+              "puesto",
+              "volver",
+              "vuelto"
+            ],
+            [
+              "abrir",
+              "abierto",
+              "romper",
+              "roto"
+            ],
+            [
+              "morir",
+              "muerto",
+              "descubrir",
+              "descubierto"
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Pluscuamperfecto — menneisyyttä aiempi tapahtuma",
+        "explanation": "Pluskvamperfekti ilmaisee tapahtumaa, joka tapahtui ENNEN toista menneisyyden tapahtumaa. Muodostetaan: había/habías/había + partisiippi. Vastaa suomen pluskvamperfektiä (oli tehnyt).",
+        "examples": [
+          {
+            "es": "Cuando llegué, el tren ya había salido.",
+            "fi": "Kun saavuin, juna oli jo lähtenyt."
+          },
+          {
+            "es": "No entendí nada porque no había estudiado.",
+            "fi": "En ymmärtänyt mitään, koska en ollut opiskellut."
+          }
+        ]
+      },
+      {
+        "title": "Perfecto vs. Indefinido",
+        "explanation": "Alueellinen ero: Espanjassa (erityisesti Madridissa) perfekti vs. indefinido -raja noudattaa yllä kuvattua logiikkaa. Latinalainen Amerikka käyttää usein indefinidoa myös tilanteissa, joissa Espanjassa käytettäisiin perfektiä.",
+        "examples": [
+          {
+            "es": "Esta mañana he desayunado. (Espanja)",
+            "fi": "Tänä aamuna söin aamiaista. → perfekti (aamu on auki)"
+          },
+          {
+            "es": "El lunes pasado vi una película.",
+            "fi": "Viime maanantaina katsoin elokuvan. → indefinido (päättynyt viikko)"
+          }
+        ]
+      }
+    ],
+    "tip": "Perfekti = ajanjakso AUKI (tänään, tällä viikolla, tänä vuonna, koskaan/ei koskaan elämässäni). Indefinido = ajanjakso SULJETTU (eilen, viime viikolla, vuonna 2020)."
+  }
 }

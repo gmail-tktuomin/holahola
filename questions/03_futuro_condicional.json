@@ -42,14 +42,20 @@
     {
       "type": "multiple_choice",
       "question": "Son las 3 pero Marta no ha llegado. ___ atrapada en el tráfico.",
-      "options": ["Estará", "Estaría"],
+      "options": [
+        "Estará",
+        "Estaría"
+      ],
       "answer": "Estará",
       "explanation": "Futuro simple arvauksena nykyhetkestä — lienee nyt jumissa liikenteessä."
     },
     {
       "type": "multiple_choice",
       "question": "Me ___ reservar una mesa para dos, por favor.",
-      "options": ["gustaría", "gustará"],
+      "options": [
+        "gustaría",
+        "gustará"
+      ],
       "answer": "gustaría",
       "explanation": "Konditionaali: kohteliaan toiveen ilmaiseminen. 'Me gustaría' on erittäin yleinen fraasi."
     },
@@ -62,7 +68,10 @@
     {
       "type": "multiple_choice",
       "question": "Cuando era pequeño, mi abuelo ___ unos 60 años.",
-      "options": ["tendría", "tendrá"],
+      "options": [
+        "tendría",
+        "tendrá"
+      ],
       "answer": "tendría",
       "explanation": "Konditionaali arvauksena menneestä: isoisällä lienee ollut noin 60 vuotta silloin."
     },
@@ -99,14 +108,20 @@
     {
       "type": "multiple_choice",
       "question": "Mañana ___ sol todo el día, según el pronóstico.",
-      "options": ["habrá", "habría"],
+      "options": [
+        "habrá",
+        "habría"
+      ],
       "answer": "habrá",
       "explanation": "Futuro simple: ennustus huomisesta. 'Habrá' = on (haber futuurissa)."
     },
     {
       "type": "multiple_choice",
       "question": "Yo en tu lugar, ___ el trabajo.",
-      "options": ["aceptaría", "aceptará"],
+      "options": [
+        "aceptaría",
+        "aceptará"
+      ],
       "answer": "aceptaría",
       "explanation": "'Yo en tu lugar' + konditionaali = neuvon antaminen. Konditionaali ei futuuri."
     },
@@ -131,23 +146,137 @@
     {
       "type": "multiple_choice",
       "question": "El año que viene ___ a estudiar a París.",
-      "options": ["iré", "iría"],
+      "options": [
+        "iré",
+        "iría"
+      ],
       "answer": "iré",
       "explanation": "Futuro simple: selvä suunnitelma tulevaisuudessa ('el año que viene')."
     },
     {
       "type": "fill_blank",
       "question": "¿Cuánto ___ este apartamento? — No sé, ___ unos mil euros al mes.",
-      "answer": ["costará / costará", "costará"],
+      "answer": [
+        "costará / costará",
+        "costará"
+      ],
       "hint": "Kirjoita futuuri: costará",
       "explanation": "Futuro arvauksena: kuinka paljon lienee? — lienee noin tuhat euroa."
     },
     {
       "type": "multiple_choice",
       "question": "¿___ venir a vernos algún día? (poder, tú)",
-      "options": ["Podrías", "Podrás"],
+      "options": [
+        "Podrías",
+        "Podrás"
+      ],
       "answer": "Podrías",
       "explanation": "Konditionaali: erityisen kohteliaisuuspyyntö. Podrías on pehmeämpi kuin podrás."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Espanjassa tulevaisuus ja hypoteesit ilmaistaan kahdella aikamuodolla: futuro simple (teen) ja condicional (tekisin). Molemmat muodostetaan samoista epäsäännöllisistä vartaloista.",
+    "sections": [
+      {
+        "title": "Futuro simple — tulevaisuus ja arvaus",
+        "explanation": "Futuro simple ilmaisee tulevaisuuden suunnitelmia, lupauksia ja ennustuksia. Tärkeä B2-käyttö: arvaukset NYKYHETKESTÄ (lienee, taitaa olla). Muodostetaan infinitiivin perään lisäämällä päätteet: -é, -ás, -á, -emos, -éis, -án.",
+        "examples": [
+          {
+            "es": "Mañana te llamaré.",
+            "fi": "Soitan sinulle huomenna. (lupaus)"
+          },
+          {
+            "es": "¿Qué hora es? — Serán las diez.",
+            "fi": "Mitä kello on? — Lienee kymmenen. (arvaus)"
+          },
+          {
+            "es": "¿Dónde está Juan? — Estará en casa.",
+            "fi": "Missä Juan on? — Lienee kotona."
+          }
+        ]
+      },
+      {
+        "title": "Condicional — kohteliaisuus ja hypoteesi",
+        "explanation": "Konditionaali ilmaisee kohteliaat pyynnöt, neuvot, ehdotukset ja arvaukset MENNEESTÄ. Myös si-lauseiden pääosassa (tyyppi 2). Päätteet lisätään infinitiivin perään: -ía, -ías, -ía, -íamos, -íais, -ían.",
+        "examples": [
+          {
+            "es": "Me gustaría reservar una mesa.",
+            "fi": "Haluaisin varata pöydän. (kohteliaisuus)"
+          },
+          {
+            "es": "Yo en tu lugar hablaría con el jefe.",
+            "fi": "Sinuna puhuisin pomolle. (neuvo)"
+          },
+          {
+            "es": "Serían las diez cuando llegó.",
+            "fi": "Lienee ollut kymmenen kun hän saapui. (arvaus menneestä)"
+          }
+        ]
+      },
+      {
+        "title": "Epäsäännölliset vartalot",
+        "explanation": "Nämä 10 verbiä käyttävät eri vartaloa sekä futuurissa että konditionaalissa. Vartalo on sama molemmissa — vain pääte vaihtelee.",
+        "table": {
+          "headers": [
+            "Infinitiivi",
+            "Vartalo",
+            "Futuuri (yo)",
+            "Kondit. (yo)"
+          ],
+          "rows": [
+            [
+              "tener",
+              "tendr-",
+              "tendré",
+              "tendría"
+            ],
+            [
+              "venir",
+              "vendr-",
+              "vendré",
+              "vendría"
+            ],
+            [
+              "salir",
+              "saldr-",
+              "saldré",
+              "saldría"
+            ],
+            [
+              "poder",
+              "podr-",
+              "podré",
+              "podría"
+            ],
+            [
+              "saber",
+              "sabr-",
+              "sabré",
+              "sabría"
+            ],
+            [
+              "hacer",
+              "har-",
+              "haré",
+              "haría"
+            ],
+            [
+              "decir",
+              "dir-",
+              "diré",
+              "diría"
+            ],
+            [
+              "querer",
+              "querr-",
+              "querré",
+              "querría"
+            ]
+          ]
+        },
+        "examples": []
+      }
+    ],
+    "tip": "Futuro = arvaus NYKYHETKESTÄ ('lienee nyt'). Condicional = arvaus MENNEESTÄ ('lienee ollut') tai kohteliaisuus. Muistele: konditionaali on kuin 'imperfektin päätteet + epäsäännöllinen vartalo'."
+  }
 }

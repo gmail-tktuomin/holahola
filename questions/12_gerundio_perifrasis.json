@@ -6,21 +6,30 @@
     {
       "type": "fill_blank",
       "question": "Käännä: 'Olen opiskellut espanjaa kaksi vuotta.' → ___",
-      "answer": ["llevo dos años estudiando español", "llevo dos años aprendiendo español"],
+      "answer": [
+        "llevo dos años estudiando español",
+        "llevo dos años aprendiendo español"
+      ],
       "hint": "Rakenne: llevar + aika + gerundio",
       "explanation": "'Llevo dos años estudiando español.' = Llevar + aika + gerundio."
     },
     {
       "type": "fill_blank",
       "question": "Käännä: 'Söin juuri lounaan.' → ___",
-      "answer": ["acabo de comer", "acabo de almorzar"],
+      "answer": [
+        "acabo de comer",
+        "acabo de almorzar"
+      ],
       "hint": "Rakenne: acabar de + infinitiiví",
       "explanation": "Acabar de + infinitiivi = juuri äsken. 'Acabo de comer.'"
     },
     {
       "type": "fill_blank",
       "question": "Käännä: 'Hän lopetti juoksemisen viime vuonna.' → ___",
-      "answer": ["dejó de correr el año pasado", "el año pasado dejó de correr"],
+      "answer": [
+        "dejó de correr el año pasado",
+        "el año pasado dejó de correr"
+      ],
       "hint": "Rakenne: dejar de + infinitiiví",
       "explanation": "'Dejó de correr el año pasado.' = Dejar de + infinitiivi."
     },
@@ -34,42 +43,64 @@
     {
       "type": "fill_blank",
       "question": "Käännä: 'Asutko yhä Helsingissä?' → ¿___ en Helsinki?",
-      "answer": ["sigues viviendo", "sigues viviendo en helsinki"],
+      "answer": [
+        "sigues viviendo",
+        "sigues viviendo en helsinki"
+      ],
       "hint": "Rakenne: seguir + gerundio",
       "explanation": "'¿Sigues viviendo en Helsinki?' = Seguir + gerundio = jatkaa edelleen."
     },
     {
       "type": "fill_blank",
       "question": "Käännä: 'Olimme juuri lähtemäisillämme, kun puhelin soi.' → ___ cuando sonó el teléfono.",
-      "answer": ["estábamos a punto de salir", "estaba a punto de salir"],
+      "answer": [
+        "estábamos a punto de salir",
+        "estaba a punto de salir"
+      ],
       "hint": "Rakenne: estar a punto de + infinitiiví",
       "explanation": "'Estábamos a punto de salir cuando sonó el teléfono.'"
     },
     {
       "type": "multiple_choice",
       "question": "___ tres años viviendo en Madrid. (llevar)",
-      "options": ["Llevo", "He llevado", "Llevé"],
+      "options": [
+        "Llevo",
+        "He llevado",
+        "Llevé"
+      ],
       "answer": "Llevo",
       "explanation": "Llevar + gerundio nykyhetkessä: olen asunut jo 3 vuotta (ja asun edelleen)."
     },
     {
       "type": "multiple_choice",
       "question": "Necesito descansar. ___ trabajando doce horas seguidas.",
-      "options": ["Llevo", "Acabo de", "Vuelvo a"],
+      "options": [
+        "Llevo",
+        "Acabo de",
+        "Vuelvo a"
+      ],
       "answer": "Llevo",
       "explanation": "'Llevar + aika + gerundio' = jatkuvaa toimintaa tietyn ajan."
     },
     {
       "type": "multiple_choice",
       "question": "¡___ de llegar! No puedo hablar ahora.",
-      "options": ["Acabo", "Llevo", "Sigo"],
+      "options": [
+        "Acabo",
+        "Llevo",
+        "Sigo"
+      ],
       "answer": "Acabo",
       "explanation": "'Acabar de + infinitiivi' = juuri äsken. Acabo de llegar = saavuin juuri."
     },
     {
       "type": "multiple_choice",
       "question": "Pensé que habías dejado de fumar. ¿___ a fumar?",
-      "options": ["¿Has vuelto", "¿Has seguido", "¿Acabas"],
+      "options": [
+        "¿Has vuelto",
+        "¿Has seguido",
+        "¿Acabas"
+      ],
       "answer": "¿Has vuelto",
       "explanation": "'Volver a + infinitiivi' = tehdä uudelleen. Aloititko tupakoinnin uudelleen?"
     },
@@ -88,7 +119,11 @@
     {
       "type": "multiple_choice",
       "question": "¿Por qué no ___ de hacer ruido? ¡Ya es tarde!",
-      "options": ["dejáis", "seguís", "acabáis"],
+      "options": [
+        "dejáis",
+        "seguís",
+        "acabáis"
+      ],
       "answer": "dejáis",
       "explanation": "'Dejar de + infinitiivi' = lopettaa tekeminen. '¿Por qué no dejáis de hacer ruido?' = Miksi ette lopeta meteliä?"
     },
@@ -107,7 +142,11 @@
     {
       "type": "multiple_choice",
       "question": "El bebé ___ de llorar. No sé qué le pasa.",
-      "options": ["sigue", "acaba", "vuelve"],
+      "options": [
+        "sigue",
+        "acaba",
+        "vuelve"
+      ],
       "answer": "sigue",
       "explanation": "'Seguir + gerundio' = jatkaa edelleen. Bebé sigue llorando = vauva jatkaa itkemistä."
     },
@@ -121,8 +160,15 @@
     {
       "type": "multiple_choice",
       "question": "Estaba estudiando cuando de repente ___ de entender todo.",
-      "options": ["empecé", "dejé", "volví"],
-      "answer": ["empecé", "dejé"],
+      "options": [
+        "empecé",
+        "dejé",
+        "volví"
+      ],
+      "answer": [
+        "empecé",
+        "dejé"
+      ],
       "hint": "Kirjoita 'empecé' (aloin ymmärtää) — molemmat voisivat toimia kontekstista riippuen",
       "explanation": "Kontekstikohtainen. 'Empecé a entender' = aloin ymmärtää. 'Dejé de entender' = loin ymmärtämisen. Molemmat kieliopillisesti oikein."
     },
@@ -141,7 +187,11 @@
     {
       "type": "multiple_choice",
       "question": "No ___ preocupándote. Todo va a salir bien.",
-      "options": ["sigas", "vuelvas", "acabes"],
+      "options": [
+        "sigas",
+        "vuelvas",
+        "acabes"
+      ],
       "answer": "sigas",
       "explanation": "'Seguir + gerundio' kieltomuodossa: no sigas preocupándote = älä jatka murehtimista."
     },
@@ -151,5 +201,102 @@
       "answer": "de",
       "explanation": "Acabar de + infinitiivi = juuri äsken. 'Acaban de conocer la ciudad nueva.'"
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Verbiperifraasit ovat rakenteita, joissa kaksi verbiä yhdistyy ilmaisemaan aspektia: onko toiminta käynnissä, juuri päättynyt, jatkuva, toistuva vai olla juuri alkamaisillaan. Ne tekevät puheesta luontevaa ja tarkkaa.",
+    "sections": [
+      {
+        "title": "Gerundi — muodostus",
+        "explanation": "Gerundi muodostetaan: -ar verbit → -ando, -er/-ir verbit → -iendo. Epäsäännölliset: decir → diciendo, poder → pudiendo, pedir → pidiendo, dormir → durmiendo, leer → leyendo.",
+        "table": {
+          "headers": [
+            "Rakenne",
+            "Merkitys",
+            "Esimerkki"
+          ],
+          "rows": [
+            [
+              "estar + ger.",
+              "parhaillaan tapahtuu",
+              "Estoy estudiando."
+            ],
+            [
+              "seguir + ger.",
+              "jatkaa edelleen",
+              "Sigue lloviendo."
+            ],
+            [
+              "llevar + aika + ger.",
+              "on tehnyt jo X ajan",
+              "Llevo 2 años viviendo aquí."
+            ],
+            [
+              "ir + ger.",
+              "vähitellen, tekee samalla",
+              "Fui aprendiendo poco a poco."
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Infinitiiviset perifraasit",
+        "explanation": "Nämä rakenteet käyttävät infinitiiviä gerundin sijaan.",
+        "table": {
+          "headers": [
+            "Rakenne",
+            "Merkitys",
+            "Esimerkki"
+          ],
+          "rows": [
+            [
+              "acabar de + inf.",
+              "juuri äsken",
+              "Acabo de llegar."
+            ],
+            [
+              "volver a + inf.",
+              "tehdä uudelleen",
+              "Volvió a llamar."
+            ],
+            [
+              "dejar de + inf.",
+              "lopettaa tekeminen",
+              "Dejé de fumar."
+            ],
+            [
+              "estar a punto de + inf.",
+              "olla juuri tekemäisillään",
+              "Estaba a punto de salir."
+            ],
+            [
+              "ponerse a + inf.",
+              "alkaa tehdä (äkisti)",
+              "Se puso a llorar."
+            ],
+            [
+              "tener que + inf.",
+              "täytyy tehdä",
+              "Tengo que estudiar."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "es": "Llevo tres años estudiando español.",
+            "fi": "Olen opiskellut espanjaa jo kolme vuotta."
+          },
+          {
+            "es": "Acabo de comer. No tengo hambre.",
+            "fi": "Söin juuri. Minulla ei ole nälkä."
+          },
+          {
+            "es": "Estábamos a punto de salir cuando llamaste.",
+            "fi": "Olimme juuri lähtemäisillämme kun soitit."
+          }
+        ]
+      }
+    ],
+    "tip": "Llevar + gerundio on yksi käytetyimmistä rakenteista puhutussa espanjassa. '¿Cuánto tiempo llevas esperando?' = Kuinka kauan olet odottanut? Harjoittele tätä erityisesti!"
+  }
 }

@@ -6,7 +6,11 @@
     {
       "type": "fill_blank",
       "question": "El restaurante ___ cenamos anoche era carísimo.",
-      "answer": ["donde", "en el que", "en el cual"],
+      "answer": [
+        "donde",
+        "en el que",
+        "en el cual"
+      ],
       "hint": "Paikka, jossa syötiin — kirjoita 'donde'",
       "explanation": "'Donde' tai 'en el que/cual' paikan yhteydessä."
     },
@@ -19,7 +23,10 @@
     {
       "type": "fill_blank",
       "question": "La empresa para ___ trabajo tiene oficinas en Madrid.",
-      "answer": ["la que", "la cual"],
+      "answer": [
+        "la que",
+        "la cual"
+      ],
       "hint": "Preposition jälkeen: 'la que' tai 'la cual'",
       "explanation": "Preposition jälkeen: el/la/los/las que tai cual(es). Myös 'quien' käy ihmisistä."
     },
@@ -32,35 +39,55 @@
     {
       "type": "fill_blank",
       "question": "Los amigos con ___ viajé eran españoles.",
-      "answer": ["quienes", "los que", "los cuales"],
+      "answer": [
+        "quienes",
+        "los que",
+        "los cuales"
+      ],
       "hint": "Ihmisistä preposition jälkeen: 'quienes'",
       "explanation": "'Quienes' = ihmisistä preposition jälkeen (monikko). Myös 'los que/cuales'."
     },
     {
       "type": "multiple_choice",
       "question": "El libro ___ leo es muy interesante.",
-      "options": ["que", "quien", "lo que"],
+      "options": [
+        "que",
+        "quien",
+        "lo que"
+      ],
       "answer": "que",
       "explanation": "'Que' on yleisin relatiivipronomini — ihmisistä ja asioista suoraan ilman prepositiota."
     },
     {
       "type": "multiple_choice",
       "question": "La ciudad ___ nací está en el norte.",
-      "options": ["que", "donde", "cuya"],
+      "options": [
+        "que",
+        "donde",
+        "cuya"
+      ],
       "answer": "donde",
       "explanation": "'Donde' viittaa paikkaan. 'La ciudad donde nací' = kaupunki, jossa synnyin."
     },
     {
       "type": "multiple_choice",
       "question": "No entiendo ___ dices.",
-      "options": ["que", "lo que", "quien"],
+      "options": [
+        "que",
+        "lo que",
+        "quien"
+      ],
       "answer": "lo que",
       "explanation": "'Lo que' viittaa epämääräiseen asiaan tai lausumaan."
     },
     {
       "type": "multiple_choice",
       "question": "La mujer con ___ trabajo es muy profesional.",
-      "options": ["que", "quien", "cuya"],
+      "options": [
+        "que",
+        "quien",
+        "cuya"
+      ],
       "answer": "quien",
       "explanation": "'Quien' ihmisistä preposition jälkeen. Myös 'la que' käy."
     },
@@ -79,7 +106,11 @@
     {
       "type": "multiple_choice",
       "question": "Las personas ___ trabajan aquí son muy amables.",
-      "options": ["que", "quienes", "cuyas"],
+      "options": [
+        "que",
+        "quienes",
+        "cuyas"
+      ],
       "answer": "que",
       "explanation": "Ihmisistä suoraan ilman prepositiota → 'que'. 'Quienes' käy myös, mutta 'que' on yleisempi."
     },
@@ -92,15 +123,26 @@
     {
       "type": "fill_blank",
       "question": "El hotel ___ nos alojamos era de cinco estrellas.",
-      "answer": ["donde", "en el que", "en el cual"],
+      "answer": [
+        "donde",
+        "en el que",
+        "en el cual"
+      ],
       "hint": "Paikka, jossa majailimme → donde",
       "explanation": "'Donde' tai 'en el que' paikan yhteydessä."
     },
     {
       "type": "multiple_choice",
       "question": "El hombre ___ vi ayer era muy alto.",
-      "options": ["que", "quien", "a quien"],
-      "answer": ["que", "a quien"],
+      "options": [
+        "que",
+        "quien",
+        "a quien"
+      ],
+      "answer": [
+        "que",
+        "a quien"
+      ],
       "hint": "Kirjoita 'que' (yksinkertaisempi)",
       "explanation": "Ihmisistä suoran objektin asemassa: 'que' on yleisin. 'A quien' on myös oikein (muodollisempi)."
     },
@@ -113,7 +155,11 @@
     {
       "type": "multiple_choice",
       "question": "Eso es ___ quería decirte.",
-      "options": ["que", "lo que", "quien"],
+      "options": [
+        "que",
+        "lo que",
+        "quien"
+      ],
       "answer": "lo que",
       "explanation": "'Lo que' = 'se mitä'. Eso es lo que quería decirte = Se on se, mitä halusin sanoa sinulle."
     },
@@ -132,7 +178,11 @@
     {
       "type": "multiple_choice",
       "question": "La razón ___ llegué tarde fue el tráfico.",
-      "options": ["por la que", "que", "donde"],
+      "options": [
+        "por la que",
+        "que",
+        "donde"
+      ],
       "answer": "por la que",
       "explanation": "'Por la que' = minkä takia, syy minkä vuoksi. 'La razón por la que' = syy, minkä takia."
     },
@@ -148,5 +198,81 @@
       "answer": "cuya",
       "explanation": "'Cuya novela' = jonka romaani. Novela = feminiini → cuya."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Relatiivipronominit yhdistävät sivulauseen pääsanaan. Espanjassa on useita vaihtoehtoja riippuen siitä, viittaako pronomini ihmiseen vai asiaan, onko prepositio edellä, ja onko kyseessä omistussuhde.",
+    "sections": [
+      {
+        "title": "Que — yleispronomini",
+        "explanation": "'Que' on ylivoimaisesti yleisin relatiivipronomini. Se sopii ihmisille ja asioille, ja se käytetään suoraan ilman prepositiota. Ei tarvita artikkelia.",
+        "examples": [
+          {
+            "es": "El libro que leo es interesante.",
+            "fi": "Kirja, jota luen, on mielenkiintoinen."
+          },
+          {
+            "es": "La chica que trabaja aquí es mi amiga.",
+            "fi": "Tyttö, joka työskentelee täällä, on ystäväni."
+          }
+        ]
+      },
+      {
+        "title": "Quien/quienes — ihmisistä preposition jälkeen",
+        "explanation": "'Quien' (yksikkö) ja 'quienes' (monikko) viittaavat vain ihmisiin. Niitä käytetään erityisesti preposition jälkeen. Vaihtoehtoisesti voi käyttää el/la/los/las que.",
+        "examples": [
+          {
+            "es": "La mujer con quien trabajo es muy lista.",
+            "fi": "Nainen, jonka kanssa työskentelen, on erittäin fiksu."
+          },
+          {
+            "es": "Los amigos a quienes llamé no contestaron.",
+            "fi": "Ystävät, joille soitin, eivät vastanneet."
+          }
+        ]
+      },
+      {
+        "title": "Lo que — 'se mitä'",
+        "explanation": "'Lo que' on neutraali relatiivipronomini, joka viittaa lausumaan, ajatukseen tai epämääräiseen asiaan — ei tiettyyn substantiiviin.",
+        "examples": [
+          {
+            "es": "No entiendo lo que dices.",
+            "fi": "En ymmärrä, mitä sanot."
+          },
+          {
+            "es": "Lo que me sorprende es su calma.",
+            "fi": "Se, mikä yllättää minut, on hänen rauhansa."
+          }
+        ]
+      },
+      {
+        "title": "Cuyo/cuya/cuyos/cuyas — omistus",
+        "explanation": "'Cuyo' merkitsee 'jonka' omistussuhteessa. Se taipuu PÄÄSANAN (ei viittauskohteen) suvun ja luvun mukaan. Hyvin muodollinen rakenne.",
+        "examples": [
+          {
+            "es": "El autor cuya novela ganó el premio... (novela = fem.)",
+            "fi": "Kirjailija, jonka romaani voitti palkinnon..."
+          },
+          {
+            "es": "La empresa cuyos productos son famosos... (productos = mask. mon.)",
+            "fi": "Yritys, jonka tuotteet ovat kuuluisia..."
+          }
+        ]
+      },
+      {
+        "title": "Donde — paikka",
+        "explanation": "'Donde' viittaa paikkaan. Preposition kanssa: en el que, en la que (mutta 'donde' on yksinkertaisempi).",
+        "examples": [
+          {
+            "es": "La ciudad donde nací se llama Tampere.",
+            "fi": "Kaupunki, jossa syntyin, on nimeltään Tampere."
+          },
+          {
+            "es": "El hotel donde nos alojamos era fantástico.",
+            "fi": "Hotelli, jossa majailimme, oli upea."
+          }
+        ]
+      }
+    ],
+    "tip": "Aloita aina 'que':lla — se sopii useimpiin tilanteisiin. Vaihda 'quien/quienes':iin kun prepositio edeltää ja kyseessä on ihminen. Käytä 'lo que':ta kun ei ole selvää substantiivia, johon viitata."
+  }
 }

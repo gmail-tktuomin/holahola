@@ -6,7 +6,11 @@
     {
       "type": "multiple_choice",
       "question": "¿Le diste el libro a Ana? — Sí, ___ lo di.",
-      "options": ["le", "se", "la"],
+      "options": [
+        "le",
+        "se",
+        "la"
+      ],
       "answer": "se",
       "explanation": "Le/les muuttuu muotoon 'se' ennen lo/la/los/las. Koskaan 'le lo' — aina 'se lo'."
     },
@@ -19,14 +23,21 @@
     {
       "type": "multiple_choice",
       "question": "¿Me puedes prestar tu coche? → ¿___ puedes prestar?",
-      "options": ["Me lo", "Se lo", "Lo me"],
+      "options": [
+        "Me lo",
+        "Se lo",
+        "Lo me"
+      ],
       "answer": "Me lo",
       "explanation": "Me (minulle) + lo (auto). Epäsuora tulee aina ensin."
     },
     {
       "type": "fill_blank",
       "question": "Estoy escribiendo un correo a los clientes. → ___ estoy escribiendo.",
-      "answer": ["se lo estoy escribiendo", "estoy escribiéndoselo"],
+      "answer": [
+        "se lo estoy escribiendo",
+        "estoy escribiéndoselo"
+      ],
       "hint": "Les → se (ennen lo). Kaksi oikeaa tapaa.",
       "explanation": "Les → se (ennen lo). Kaksi yhtä oikeaa muotoa: 'se lo estoy escribiendo' tai 'estoy escribiéndoselo'."
     },
@@ -45,14 +56,22 @@
     {
       "type": "multiple_choice",
       "question": "¿Has mandado las fotos a tus amigos? — Sí, ___ he mandado.",
-      "options": ["se las", "les las", "las se"],
+      "options": [
+        "se las",
+        "les las",
+        "las se"
+      ],
       "answer": "se las",
       "explanation": "A tus amigos = les → se (ennen las). Las fotos = las. Järjestys: se las."
     },
     {
       "type": "multiple_choice",
       "question": "Voy a explicar la situación a mis padres. → Voy a ___",
-      "options": ["explicársela", "explicarlosla", "les la explicar"],
+      "options": [
+        "explicársela",
+        "explicarlosla",
+        "les la explicar"
+      ],
       "answer": "explicársela",
       "explanation": "Infinitiivin perään kiinni: explicar + se (les→se) + la (situación) → explicársela."
     },
@@ -65,7 +84,11 @@
     {
       "type": "multiple_choice",
       "question": "Explícame el problema. — ___ explico ahora mismo.",
-      "options": ["Te lo", "Se lo", "Me lo"],
+      "options": [
+        "Te lo",
+        "Se lo",
+        "Me lo"
+      ],
       "answer": "Te lo",
       "explanation": "Puhuja selittää sinulle: te (sinulle) + lo (ongelma). Ei 'se lo' koska kohde on tú."
     },
@@ -78,7 +101,11 @@
     {
       "type": "multiple_choice",
       "question": "¿Quién te enseñó el español? — ___ enseñó mi profesora.",
-      "options": ["Me lo", "Se lo", "Te lo"],
+      "options": [
+        "Me lo",
+        "Se lo",
+        "Te lo"
+      ],
       "answer": "Me lo",
       "explanation": "Me (minulle) + lo (espanja). Opettaja opetti minulle sen."
     },
@@ -97,7 +124,11 @@
     {
       "type": "multiple_choice",
       "question": "Muéstrame el documento. → ___ (sijasta pronominit)",
-      "options": ["Muéstramelo", "Muéstraseló", "Me lo muestra"],
+      "options": [
+        "Muéstramelo",
+        "Muéstraseló",
+        "Me lo muestra"
+      ],
       "answer": "Muéstramelo",
       "explanation": "Käsky + me + lo kiinni → muéstramelo."
     },
@@ -110,21 +141,33 @@
     {
       "type": "multiple_choice",
       "question": "¿Te han enviado el contrato ya? — Sí, ___ enviaron ayer.",
-      "options": ["me lo", "se me", "lo me"],
+      "options": [
+        "me lo",
+        "se me",
+        "lo me"
+      ],
       "answer": "me lo",
       "explanation": "Me (minulle) + lo (sopimus). Järjestys: epäsuora ensin."
     },
     {
       "type": "fill_blank",
       "question": "Voy a comprarle un regalo a mi novia. → Voy a ___",
-      "answer": ["comprárselo", "comprarle un regalo", "comprárselo"],
+      "answer": [
+        "comprárselo",
+        "comprarle un regalo",
+        "comprárselo"
+      ],
       "hint": "Kirjoita: comprárselo",
       "explanation": "Infinitiivin perään: comprar + se (le→se ennen lo) + lo → comprárselo."
     },
     {
       "type": "multiple_choice",
       "question": "¿Le has contado la historia a los niños? — No, no ___ he contado todavía.",
-      "options": ["se la", "les la", "la se"],
+      "options": [
+        "se la",
+        "les la",
+        "la se"
+      ],
       "answer": "se la",
       "explanation": "Les → se (ennen la). La historia = la. Järjestys: se la."
     },
@@ -137,9 +180,103 @@
     {
       "type": "multiple_choice",
       "question": "¿Cuándo me vas a devolver el libro? → ¿Cuándo vas a ___?",
-      "options": ["devolvérmelo", "devolverme", "devolvérselo"],
+      "options": [
+        "devolvérmelo",
+        "devolverme",
+        "devolvérselo"
+      ],
       "answer": "devolvérmelo",
       "explanation": "Infinitiivin perään: devolver + me + lo → devolvérmelo."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Espanjassa voi korvata sekä suoran objektin (minkä/kenen) että epäsuoran objektin (kenelle) pronomineilla. Kun molemmat esiintyvät yhdessä, järjestys on aina: epäsuora ensin, suora toisena.",
+    "sections": [
+      {
+        "title": "Pronominit erikseen",
+        "explanation": "Suoran objektin pronominit (DO): me, te, lo/la, nos, os, los/las. Epäsuoran objektin pronominit (IO): me, te, le, nos, os, les. Yksikkö- ja monikko-muodot ovat samat me/te/nos/os — vain 3. persoonassa ero.",
+        "table": {
+          "headers": [
+            "Persoona",
+            "Epäsuora (IO)",
+            "Suora (DO)"
+          ],
+          "rows": [
+            [
+              "yo",
+              "me (minulle)",
+              "me (minut)"
+            ],
+            [
+              "tú",
+              "te (sinulle)",
+              "te (sinut)"
+            ],
+            [
+              "él/ella/usted",
+              "le (hänelle)",
+              "lo/la (hänet/sen)"
+            ],
+            [
+              "nosotros",
+              "nos (meille)",
+              "nos (meidät)"
+            ],
+            [
+              "vosotros",
+              "os (teille)",
+              "os (teidät)"
+            ],
+            [
+              "ellos/ustedes",
+              "les (heille)",
+              "los/las (heidät/ne)"
+            ]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Le/les → se ennen lo/la/los/las",
+        "explanation": "Kun epäsuora (le/les) ja suora (lo/la/los/las) pronomini ovat samassa lauseessa, le ja les muuttuvat muotoon SE. Koskaan ei sanota 'le lo' — aina 'se lo'. Järjestys: IO + DO + verbi.",
+        "examples": [
+          {
+            "es": "¿Le diste el libro a Ana? — Sí, se lo di.",
+            "fi": "Annoitko kirjan Analle? — Kyllä, annoin sen hänelle."
+          },
+          {
+            "es": "¿Les mandaste las fotos? — Se las mandé.",
+            "fi": "Lähetitkö valokuvat heille? — Lähetin ne heille."
+          }
+        ]
+      },
+      {
+        "title": "Sijainti lauseessa",
+        "explanation": "Pronominit tulevat taipuneen verbin ETEEN erillisinä sanoina. Mutta infinitiivin, gerundin ja myöntömuotoisen käskymuodon PERÄÄN kiinni (yksi sana). Kieltomuotoisessa käskyssä ne tulevat ETEEN.",
+        "examples": [
+          {
+            "es": "Te lo digo. (taipunut verbi → eteen)",
+            "fi": "Sanon sen sinulle."
+          },
+          {
+            "es": "Voy a decírtelo. (infinitiivi → kiinni perään)",
+            "fi": "Aion sanoa sen sinulle."
+          },
+          {
+            "es": "Estoy diciéndotelo. (gerundi → kiinni perään)",
+            "fi": "Olen sanomassa sen sinulle."
+          },
+          {
+            "es": "Dímelo. (myöntökäsky → kiinni perään)",
+            "fi": "Sano se minulle!"
+          },
+          {
+            "es": "No me lo digas. (kieltomuoto → eteen erikseen)",
+            "fi": "Älä sano sitä minulle!"
+          }
+        ]
+      }
+    ],
+    "tip": "Le/les + lo/la/los/las = aina SE + lo/la/los/las. Muista järjestys: IO ensin, DO toisena. Aksentti lisätään kun pronominit liitetään verbiin perään (dímelo, explicársela)."
+  }
 }

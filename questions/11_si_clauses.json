@@ -24,7 +24,10 @@
     {
       "type": "fill_blank",
       "question": "Si terminas pronto, ___ venir con nosotros. (poder, tú)",
-      "answer": ["puedes", "podrás"],
+      "answer": [
+        "puedes",
+        "podrás"
+      ],
       "hint": "Tyyppi 1: si + preesens → preesens tai futuuri",
       "explanation": "Tyyppi 1: molemmat oikein — puedes (preesens) tai podrás (futuuri)."
     },
@@ -37,21 +40,33 @@
     {
       "type": "multiple_choice",
       "question": "Si ___ mejor español, buscaría trabajo en Barcelona. (hablar, yo)",
-      "options": ["hablo", "hablaré", "hablara"],
+      "options": [
+        "hablo",
+        "hablaré",
+        "hablara"
+      ],
       "answer": "hablara",
       "explanation": "Tyyppi 2: konditionaali päälauseessa → si + imperfektin subjunktiivi."
     },
     {
       "type": "multiple_choice",
       "question": "Si hace buen tiempo mañana, ___.",
-      "options": ["iremos a la playa", "iríamos a la playa", "fuéramos a la playa"],
+      "options": [
+        "iremos a la playa",
+        "iríamos a la playa",
+        "fuéramos a la playa"
+      ],
       "answer": "iremos a la playa",
       "explanation": "Tyyppi 1: si + preesens → futuuri. Todennäköinen tilanne."
     },
     {
       "type": "multiple_choice",
       "question": "Si ___ más tiempo, aprendería a tocar la guitarra. (tener, yo)",
-      "options": ["tengo", "tendré", "tuviera"],
+      "options": [
+        "tengo",
+        "tendré",
+        "tuviera"
+      ],
       "answer": "tuviera",
       "explanation": "Tyyppi 2: päälauseessa konditionaali → si-lauseessa imperfektin subjunktiivi."
     },
@@ -64,7 +79,11 @@
     {
       "type": "multiple_choice",
       "question": "¿Qué harías si tu jefe te ___? (despedir)",
-      "options": ["despide", "despedirá", "despidiera"],
+      "options": [
+        "despide",
+        "despedirá",
+        "despidiera"
+      ],
       "answer": "despidiera",
       "explanation": "Tyyppi 2: 'harías' → si + imperfektin subjunktiivi. Despedir → despidiera."
     },
@@ -83,7 +102,11 @@
     {
       "type": "multiple_choice",
       "question": "Si tienes fiebre, ___.",
-      "options": ["ve al médico", "fueras al médico", "irías al médico"],
+      "options": [
+        "ve al médico",
+        "fueras al médico",
+        "irías al médico"
+      ],
       "answer": "ve al médico",
       "explanation": "Tyyppi 1: si + preesens → käsky tai preesens. Ve = epäsäännöllinen tú-käsky (ir)."
     },
@@ -96,7 +119,11 @@
     {
       "type": "multiple_choice",
       "question": "Si ___ las instrucciones, no habrías cometido ese error.",
-      "options": ["lees", "leyeras", "hubieras leído"],
+      "options": [
+        "lees",
+        "leyeras",
+        "hubieras leído"
+      ],
       "answer": "hubieras leído",
       "explanation": "Tyyppi 3 (menneisyyden hypoteesi): si + pluskvamperfektin subjunktiivi, konditionaalin perfekti. 'Jos olisit lukenut...' (mutta et lukenut)."
     },
@@ -109,7 +136,11 @@
     {
       "type": "multiple_choice",
       "question": "Si no ___ tanto, no estarías tan cansado.",
-      "options": ["trabajas", "trabajaras", "trabajarás"],
+      "options": [
+        "trabajas",
+        "trabajaras",
+        "trabajarás"
+      ],
       "answer": "trabajaras",
       "explanation": "Tyyppi 2: nyt hypoteettisesti — jos et työskentelisi niin paljon (mutta työskentelet)."
     },
@@ -122,7 +153,11 @@
     {
       "type": "multiple_choice",
       "question": "¿Cambiarías de trabajo si te ___ más dinero?",
-      "options": ["ofrecen", "ofrecieran", "ofrecerán"],
+      "options": [
+        "ofrecen",
+        "ofrecieran",
+        "ofrecerán"
+      ],
       "answer": "ofrecieran",
       "explanation": "Tyyppi 2: cambiarías (konditionaali) → si + imperfektin subjunktiivi. Ofrecer → ofrecieran."
     },
@@ -135,7 +170,11 @@
     {
       "type": "multiple_choice",
       "question": "Si ___ hablar chino, conseguiría ese trabajo fácilmente.",
-      "options": ["sé", "supiera", "sabré"],
+      "options": [
+        "sé",
+        "supiera",
+        "sabré"
+      ],
       "answer": "supiera",
       "explanation": "Tyyppi 2: hipoteettinen — jos osaisin. Saber → supiera (epäsäännöllinen)."
     },
@@ -145,5 +184,96 @@
       "answer": "harías",
       "explanation": "Tyyppi 2: pudieras (imperfektin subjunktiivi) → konditionaali: harías."
     }
-  ]
+  ],
+  "grammar": {
+    "intro": "Si-lauseet (oraciones condicionales) ilmaisevat ehtoja: 'jos X, niin Y'. Espanjassa on kolme päätyyppiä, joita erottaa todennäköisyys ja aikamuotojen yhdistelmä.",
+    "sections": [
+      {
+        "title": "Tyyppi 1 — todennäköinen ehto",
+        "explanation": "Ehto on mahdollinen tai todennäköinen. Si-lauseessa käytetään preesensiä, päälauseessa futuria, preesensiä tai käskymuotoa. SI-LAUSEESSA EI KOSKAAN futuuria eikä konditionaalia.",
+        "examples": [
+          {
+            "es": "Si tengo tiempo, te ayudaré.",
+            "fi": "Jos minulla on aikaa, autan sinua."
+          },
+          {
+            "es": "Si llueve mañana, nos quedamos en casa.",
+            "fi": "Jos huomenna sataa, jäämme kotiin."
+          },
+          {
+            "es": "Si tienes hambre, come algo.",
+            "fi": "Jos olet nälkäinen, syö jotain. (käsky)"
+          }
+        ]
+      },
+      {
+        "title": "Tyyppi 2 — hypoteettinen tai epätodennäköinen",
+        "explanation": "Ehto on epätodennäköinen, kuvitteellinen tai vastoin todellisuutta. Si-lauseessa käytetään imperfektin subjunktiivia, päälauseessa konditionaalia. Imperfektin subjunktiivi muodostetaan: indefinidon ellos-muoto → -ra/-se (käytetään yleensä -ra).",
+        "table": {
+          "headers": [
+            "Infinitiivi",
+            "Indefinido (ellos)",
+            "Imperf. subjunktiivi"
+          ],
+          "rows": [
+            [
+              "hablar",
+              "hablaron",
+              "hablara"
+            ],
+            [
+              "tener",
+              "tuvieron",
+              "tuviera"
+            ],
+            [
+              "ser/ir",
+              "fueron",
+              "fuera"
+            ],
+            [
+              "hacer",
+              "hicieron",
+              "hiciera"
+            ],
+            [
+              "poder",
+              "pudieron",
+              "pudiera"
+            ],
+            [
+              "saber",
+              "supieron",
+              "supiera"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "es": "Si tuviera más dinero, viajaría más.",
+            "fi": "Jos minulla olisi enemmän rahaa, matkustaisin enemmän."
+          },
+          {
+            "es": "Si yo fuera tú, aceptaría la oferta.",
+            "fi": "Jos olisin sinä, hyväksyisin tarjouksen."
+          }
+        ]
+      },
+      {
+        "title": "Tyyppi 3 — menneisyyden hypoteesi",
+        "explanation": "Ehto olisi voinut toteutua menneisyydessä, mutta ei toteutunut. Si-lauseessa: pluskvamperfektin subjunktiivi (hubiera + partisiippi). Päälauseessa: konditionaalin perfekti (habría + partisiippi).",
+        "examples": [
+          {
+            "es": "Si hubieras estudiado, habrías aprobado.",
+            "fi": "Jos olisit opiskellut, olisit läpäissyt tentin."
+          },
+          {
+            "es": "Si lo hubiera sabido, te habría llamado.",
+            "fi": "Jos olisin tiennyt, olisin soittanut sinulle."
+          }
+        ]
+      }
+    ],
+    "tip": "Si-lauseessa EI KOSKAAN käytetä futuuria (haré) eikä konditionaalia (haría). Tyyppi 1: si + preesens. Tyyppi 2: si + imperfekton subjunktiivi. Tyyppi 3: si + pluskvamperfekton subjunktiivi."
+  }
 }
