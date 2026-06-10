@@ -1,0 +1,193 @@
+{
+  "title": "Indefinido vs. Imperfecto",
+  "subtitle": "Menneen ajan hallinta",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Ayer ___ al cine con mi hermana.",
+      "options": ["fui", "iba"],
+      "answer": "fui",
+      "explanation": "Indefinido: kertaluonteinen, päättynyt tapahtuma eilen. 'Ayer' on indefinidon signaalisana."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cuando ___ pequeño, vivíamos en Sevilla.",
+      "options": ["fui", "era"],
+      "answer": "era",
+      "explanation": "Imperfecto: kuvaus lapsuuden ajasta — jatkuva taustaolosuhde, ei kertaluonteinen tapahtuma."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cuando era pequeño, ___ en Sevilla.",
+      "options": ["vivimos", "vivíamos"],
+      "answer": "vivíamos",
+      "explanation": "Imperfecto: jatkuva tila menneisyydessä. 'Cuando era pequeño' vihjaa taustoittavasta olosuhteesta."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mientras cocinaba, alguien ___ a la puerta.",
+      "options": ["llamó", "llamaba"],
+      "answer": "llamó",
+      "explanation": "Indefinido: kertaluonteinen tapahtuma (koputtaminen) kesken imperfekton kuvauksen (kokkaaminen)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mientras ___, alguien llamó a la puerta.",
+      "options": ["cociné", "cocinaba"],
+      "answer": "cocinaba",
+      "explanation": "Imperfecto: taustaolosuhde — olin kesken kokkaamisen kun toinen tapahtuma (indefinido) osui."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El verano pasado ___ a México.",
+      "options": ["viajamos", "viajábamos"],
+      "answer": "viajamos",
+      "explanation": "Indefinido: matka tehtiin ja päättyi. 'El verano pasado' on suljettu ajanjakso."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Antes ___ en un banco, pero en 2023 cambié de trabajo.",
+      "options": ["trabajé", "trabajaba"],
+      "answer": "trabajaba",
+      "explanation": "Imperfecto: toistuva, pitkäaikainen tila menneisyydessä. 'Antes' on imperfekton signaali."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ a mi mujer en una fiesta. Ella llevaba un vestido rojo.",
+      "options": ["Conocí", "Conocía"],
+      "answer": "Conocí",
+      "explanation": "Conocer + indefinido = tutustui (ensimmäistä kertaa). Conocer + imperfecto = tunsi jo ennestään."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No ___ abrir la puerta porque no tenía las llaves.",
+      "options": ["pude", "podía"],
+      "answer": "pude",
+      "explanation": "Poder + indefinido = ei onnistunut (kertaluonteinen yritys). Poder + imperfecto = pystyi yleisesti."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "De repente, el coche ___ en medio de la carretera.",
+      "options": ["se paró", "se paraba"],
+      "answer": "se paró",
+      "explanation": "'De repente' = yhtäkkiä — signaalisana indefinidolle. Äkillinen, kertaluonteinen tapahtuma."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Siempre ___ al parque los domingos cuando éramos niños.",
+      "options": ["fuimos", "íbamos"],
+      "answer": "íbamos",
+      "explanation": "'Siempre' + lapsuudentapa = imperfecto. Toistuva tapa, ei yksittäinen kertaluonteinen tapahtuma."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La semana pasada ___ un libro muy interesante.",
+      "options": ["leí", "leía"],
+      "answer": "leí",
+      "explanation": "Indefinido: 'la semana pasada' on suljettu, päättynyt ajanjakso."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Por qué no ___ a la fiesta anoche?",
+      "options": ["viniste", "venías"],
+      "answer": "viniste",
+      "explanation": "Indefinido: kertaluonteinen ei-tuleminen viime yönä. 'Anoche' on signaalisana."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cuando era joven, ___ mucho al tenis.",
+      "options": ["jugué", "jugaba"],
+      "answer": "jugaba",
+      "explanation": "Imperfecto: toistuva tapa nuoruudessa. 'Cuando era joven' kertoo kyseessä olevan taustan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Una vez ___ al presidente en la calle.",
+      "options": ["vi", "veía"],
+      "answer": "vi",
+      "explanation": "'Una vez' (kerran) on indefinidon signaalisana — kertaluonteinen, epätavallinen tapahtuma."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Anoche yo no ___ bien porque los vecinos hacían mucho ruido. (dormir)",
+      "answer": "dormí",
+      "explanation": "Indefinido: ei nukkunut yöllä — päättynyt, spesifi ajanjakso (anoche)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Todos los veranos nosotros ___ a la playa. (ir)",
+      "answer": "íbamos",
+      "explanation": "Imperfecto: toistuva tapa menneisyydessä ('todos los veranos')."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cuando ___ a casa, mi familia ya estaba cenando. (llegar, yo)",
+      "answer": "llegué",
+      "explanation": "Indefinido: saapuminen on selkeästi rajattu tapahtuma. Estaba cenando = imperfecto taustatoimintana."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El concierto ___ a las nueve y terminó a medianoche. (empezar)",
+      "answer": "empezó",
+      "explanation": "Indefinido: molemmat tapahtumat (alkoi, päättyi) ovat peräkkäisiä, rajattuja. Vie tarinaa eteenpäin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Estaba duchándome cuando ___ el teléfono. (sonar)",
+      "answer": "sonó",
+      "explanation": "Indefinido: puhelin soi kerran kesken imperfekton kuvauksen. Klassinen kombinaatio."
+    },
+    {
+      "type": "fill_blank",
+      "question": "María ___ muy guapa aquella noche. (estar)",
+      "answer": "estaba",
+      "explanation": "Imperfecto: kuvaus, ulkonäön kuvailu tiettynä iltana — taustakuvaus, ei tapahtuma."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ayer nosotros ___ en el restaurante italiano que está cerca de casa. (comer)",
+      "answer": "comimos",
+      "explanation": "Indefinido: söimme eilen — suljettu, päättynyt tapahtuma."
+    },
+    {
+      "type": "fill_blank",
+      "question": "De niño, Pedro ___ mucho miedo a la oscuridad. (tener)",
+      "answer": "tenía",
+      "explanation": "Imperfecto: emotionaalinen tila lapsuudessa — pitkäaikainen, jatkuva tila."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El año pasado ___ a mis abuelos solo dos veces. (ver, yo)",
+      "answer": "vi",
+      "explanation": "Indefinido: tapahtumien kokonaismäärä (kaksi kertaa) suljetussa ajanjaksossa (viime vuosi)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Antes de la reunión, todos ___ muy nerviosos. (estar)",
+      "answer": "estaban",
+      "explanation": "Imperfecto: emotionaalinen tila ennen kokousta — taustakuvaus, ei yksittäinen tapahtuma."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ayer, cuando ___ por el parque, vi a tu hermano.",
+      "options": ["paseé", "paseaba"],
+      "answer": "paseaba",
+      "explanation": "Imperfecto: olin kesken kävelemisen (taustaolosuhde) kun näin (indefinido) veljesi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En 2010 ___ en una empresa pequeña, pero luego fundé mi propio negocio.",
+      "options": ["trabajé", "trabajaba"],
+      "answer": "trabajaba",
+      "explanation": "Imperfecto: jatkuva tila (töissä yrityksessä) jota katkaisee indefinido (perusti oman)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El niño ___ cuando entré en la habitación.",
+      "options": ["lloraba", "lloró"],
+      "answer": "lloraba",
+      "explanation": "Imperfecto: lapsi oli jo kesken itkemisen kun astuin sisään. Taustaolosuhde."
+    }
+  ]
+}

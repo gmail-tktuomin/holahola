@@ -1,0 +1,155 @@
+{
+  "title": "Gerundi ja verbiperifraasit",
+  "subtitle": "Llevar + gerundio, acabar de, volver a, dejar de…",
+  "level": "B2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Olen opiskellut espanjaa kaksi vuotta.' → ___",
+      "answer": ["llevo dos años estudiando español", "llevo dos años aprendiendo español"],
+      "hint": "Rakenne: llevar + aika + gerundio",
+      "explanation": "'Llevo dos años estudiando español.' = Llevar + aika + gerundio."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Söin juuri lounaan.' → ___",
+      "answer": ["acabo de comer", "acabo de almorzar"],
+      "hint": "Rakenne: acabar de + infinitiiví",
+      "explanation": "Acabar de + infinitiivi = juuri äsken. 'Acabo de comer.'"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Hän lopetti juoksemisen viime vuonna.' → ___",
+      "answer": ["dejó de correr el año pasado", "el año pasado dejó de correr"],
+      "hint": "Rakenne: dejar de + infinitiiví",
+      "explanation": "'Dejó de correr el año pasado.' = Dejar de + infinitiivi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Luitko sähköpostin uudelleen?' → ¿___ el correo?",
+      "answer": "volviste a leer",
+      "hint": "Rakenne: volver a + infinitiiví",
+      "explanation": "'¿Volviste a leer el correo?' = Volver a + infinitiivi = uudelleen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Asutko yhä Helsingissä?' → ¿___ en Helsinki?",
+      "answer": ["sigues viviendo", "sigues viviendo en helsinki"],
+      "hint": "Rakenne: seguir + gerundio",
+      "explanation": "'¿Sigues viviendo en Helsinki?' = Seguir + gerundio = jatkaa edelleen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Olimme juuri lähtemäisillämme, kun puhelin soi.' → ___ cuando sonó el teléfono.",
+      "answer": ["estábamos a punto de salir", "estaba a punto de salir"],
+      "hint": "Rakenne: estar a punto de + infinitiiví",
+      "explanation": "'Estábamos a punto de salir cuando sonó el teléfono.'"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ tres años viviendo en Madrid. (llevar)",
+      "options": ["Llevo", "He llevado", "Llevé"],
+      "answer": "Llevo",
+      "explanation": "Llevar + gerundio nykyhetkessä: olen asunut jo 3 vuotta (ja asun edelleen)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Necesito descansar. ___ trabajando doce horas seguidas.",
+      "options": ["Llevo", "Acabo de", "Vuelvo a"],
+      "answer": "Llevo",
+      "explanation": "'Llevar + aika + gerundio' = jatkuvaa toimintaa tietyn ajan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡___ de llegar! No puedo hablar ahora.",
+      "options": ["Acabo", "Llevo", "Sigo"],
+      "answer": "Acabo",
+      "explanation": "'Acabar de + infinitiivi' = juuri äsken. Acabo de llegar = saavuin juuri."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Pensé que habías dejado de fumar. ¿___ a fumar?",
+      "options": ["¿Has vuelto", "¿Has seguido", "¿Acabas"],
+      "answer": "¿Has vuelto",
+      "explanation": "'Volver a + infinitiivi' = tehdä uudelleen. Aloititko tupakoinnin uudelleen?"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Minulla on puolisen tuntia liikenteessä.' → ___ media hora en el tráfico.",
+      "answer": "llevo",
+      "explanation": "Llevar + aika (ilman gerundoa) = olen ollut jo X ajan jossakin paikassa."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Olet unohtanut jälleen!' → ¡___ a olvidar!",
+      "answer": "has vuelto",
+      "explanation": "'Has vuelto a olvidar' = olet taas unohtanut. Volver a = tehdä uudelleen (perfektissä)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Por qué no ___ de hacer ruido? ¡Ya es tarde!",
+      "options": ["dejáis", "seguís", "acabáis"],
+      "answer": "dejáis",
+      "explanation": "'Dejar de + infinitiivi' = lopettaa tekeminen. '¿Por qué no dejáis de hacer ruido?' = Miksi ette lopeta meteliä?"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Hän on puhunut puhelimessa tunnin.' → ___ una hora hablando por teléfono.",
+      "answer": "lleva",
+      "explanation": "Llevar + aika + gerundio. 3. persoona: lleva."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No ___ de pensar en ese problema. (poder, yo) — en pysty lopettamaan ajattelemista",
+      "answer": "puedo dejar",
+      "explanation": "No poder dejar de = ei pysty lopettamaan. 'No puedo dejar de pensar en ese problema.'"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El bebé ___ de llorar. No sé qué le pasa.",
+      "options": ["sigue", "acaba", "vuelve"],
+      "answer": "sigue",
+      "explanation": "'Seguir + gerundio' = jatkaa edelleen. Bebé sigue llorando = vauva jatkaa itkemistä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Olin juuri menossa nukkumaan, kun sähkö katosi.' → ___ a dormir cuando se fue la luz.",
+      "answer": "estaba a punto de irme",
+      "hint": "Estar a punto de + infinitiivi. Irme = mennä (refleksiivinen)",
+      "explanation": "'Estaba a punto de irme a dormir cuando se fue la luz.'"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Estaba estudiando cuando de repente ___ de entender todo.",
+      "options": ["empecé", "dejé", "volví"],
+      "answer": ["empecé", "dejé"],
+      "hint": "Kirjoita 'empecé' (aloin ymmärtää) — molemmat voisivat toimia kontekstista riippuen",
+      "explanation": "Kontekstikohtainen. 'Empecé a entender' = aloin ymmärtää. 'Dejé de entender' = loin ymmärtämisen. Molemmat kieliopillisesti oikein."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Pidä puhelinta latauksessa.' → ___ el teléfono cargando.",
+      "answer": "deja",
+      "explanation": "Dejar + gerundio = jättää tekemään jotain. 'Deja el teléfono cargando' = jätä puhelin latautumaan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cuánto tiempo ___ esperando? — Llevo media hora.",
+      "answer": "llevas",
+      "explanation": "Llevar + gerundio: kuinka kauan olet odottanut? Tú-muoto: llevas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No ___ preocupándote. Todo va a salir bien.",
+      "options": ["sigas", "vuelvas", "acabes"],
+      "answer": "sigas",
+      "explanation": "'Seguir + gerundio' kieltomuodossa: no sigas preocupándote = älä jatka murehtimista."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'He on äskettäin tutustunut uuteen kaupunkiin.' → Acaban ___ conocer la ciudad nueva.",
+      "answer": "de",
+      "explanation": "Acabar de + infinitiivi = juuri äsken. 'Acaban de conocer la ciudad nueva.'"
+    }
+  ]
+}

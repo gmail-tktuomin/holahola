@@ -1,0 +1,164 @@
+{
+  "title": "Perfekti ja pluskvamperfekti",
+  "subtitle": "Pretérito perfecto & pluscuamperfecto",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Esta mañana ___ café y tostadas. (desayunar, yo)",
+      "answer": "he desayunado",
+      "explanation": "'Esta mañana' — päivä on yhä auki → perfekti. Muoto: he + desayunado."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El lunes pasado ___ una película muy buena. (ver, nosotros)",
+      "answer": "vimos",
+      "explanation": "Indefinido: 'el lunes pasado' on päättynyt, suljettu ajanjakso."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ ya el informe? (terminar, tú)",
+      "answer": "has terminado",
+      "explanation": "'Ya' + kysymys nykytilasta → perfekti. Onko valmis nyt?"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nunca ___ la paella valenciana. (probar, yo)",
+      "answer": "he probado",
+      "explanation": "'Nunca' elämänkokemuksen yhteydessä → perfekti. Kokemus liittyy nykyhetkeen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "En 2019 ___ en Argentina. (vivir, ellos)",
+      "answer": "vivieron",
+      "explanation": "Indefinido: vuosiluku 2019 on suljettu ajanjakso — ei enää liity nykyhetkeen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ alguna vez en Japón? (estar, tú)",
+      "options": ["Has estado", "Estuviste"],
+      "answer": "Has estado",
+      "explanation": "'Alguna vez' (koskaan) on perfektin signaalisana — kysytään elämänkokemuksesta."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Este año ___ mucho. (trabajar, yo)",
+      "options": ["he trabajado", "trabajé"],
+      "answer": "he trabajado",
+      "explanation": "'Este año' — vuosi on yhä käynnissä, ajanjakso auki → perfekti."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cuando llegué a la estación, el tren ya ___. (salir)",
+      "answer": "había salido",
+      "explanation": "Pluskvamperfekti: juna lähti ENNEN saapumistani. Epäsäännöllinen partisiippi: salir → salido."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Entendí todo en Madrid porque ___ español antes. (estudiar, yo)",
+      "answer": "había estudiado",
+      "explanation": "Pluskvamperfekti: olin opiskellut ennen menoa Madridiin — aiempi menneisyys."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hasta ese día, nunca ___ el mar. (ver, yo)",
+      "answer": "había visto",
+      "explanation": "Pluskvamperfekti: ei ollut nähnyt merta ENNEN tuota päivää. Ver → visto (epäsäännöllinen)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cuando llegamos a su casa, ellos ya ___.",
+      "options": ["habían cenado", "cenaron"],
+      "answer": "habían cenado",
+      "explanation": "Pluskvamperfekti: he söivät ensin, sitten me saavuimme. Järjestys ratkaisee."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hoy ___ tres veces al gimnasio esta semana. (ir, yo)",
+      "answer": "he ido",
+      "explanation": "'Esta semana' — viikko on auki → perfekti. Myös 'hoy' on perfektin konteksti."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ ya el libro que te presté? (leer, tú)",
+      "answer": "has leído",
+      "explanation": "'Ya' + nykytila → perfekti. Epäsäännöllinen partisiippi: leer → leído."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ayer ___ un correo muy importante. (recibir, yo)",
+      "answer": "recibí",
+      "explanation": "Indefinido: 'ayer' on suljettu päivä — käytetään indefinidoa, ei perfektiä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cuando ___ al trabajo, me di cuenta de que había olvidado el ordenador. (llegar, yo)",
+      "answer": "llegué",
+      "explanation": "Saapuminen = indefinido. Huomaaminen = indefinido (me di cuenta). Unohtaminen = pluskvamperfekti (oli jo tapahtunut aiemmin)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "María dice que ___ al médico esta semana. (ir)",
+      "options": ["ha ido", "fue"],
+      "answer": "ha ido",
+      "explanation": "'Esta semana' — ajanjakso on yhä auki → perfekti."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ de comer? Hay comida en el frigorífico. (tú)",
+      "options": ["Has comido", "Comiste"],
+      "answer": "Has comido",
+      "explanation": "Kysymys nykytilasta ilman aikaviittausta → perfekti. 'Oletko syönyt?' = liittyy nykyhetkeen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No ___ nunca a España. (ir, yo)",
+      "answer": "he ido",
+      "explanation": "'Nunca' elämänkokemuksessa → perfekti. Ei ole koskaan käynyt Espanjassa."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cuando él llegó a la fiesta, todos sus amigos ya ___. (marcharse)",
+      "answer": "se habían marchado",
+      "explanation": "Pluskvamperfekti: kaikki olivat jo lähteneet ENNEN hänen saapumistaan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Todavía no ___ la película de la que me hablaste. (ver, yo)",
+      "answer": "he visto",
+      "explanation": "'Todavía no' (vielä ei) → perfekti. Ver → visto (epäsäännöllinen partisiippi)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los alumnos ___ muy bien en el examen de ayer.",
+      "options": ["han hecho", "hicieron"],
+      "answer": "hicieron",
+      "explanation": "'De ayer' — eilen on suljettu, mennyt päivä → indefinido."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡Qué sorpresa! Nunca ___ algo así. (ver, yo)",
+      "answer": "he visto",
+      "explanation": "Elämänkokemuksesta → perfekti. 'Nunca he visto algo así' = en ole ikinä nähnyt mitään sellaista."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Me sentí mal porque ___ demasiado. (beber)",
+      "answer": "había bebido",
+      "explanation": "Pluskvamperfekti: juominen tapahtui ennen pahaa oloa. Syy oli aiemmassa menneisyydessä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Qué ___ este fin de semana? (hacer, tú)",
+      "options": ["has hecho", "hiciste"],
+      "answer": "has hecho",
+      "explanation": "'Este fin de semana' — viikonloppu on yhä auki (tai juuri päättynyt mutta liittyy nykyhetkeen) → perfekti."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Esta semana ___ a tres clientes nuevos. (conocer, nosotros)",
+      "answer": "hemos conocido",
+      "explanation": "Perfekti: 'esta semana' on auki oleva ajanjakso. Conocer → conocido (säännöllinen)."
+    }
+  ]
+}

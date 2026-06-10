@@ -1,0 +1,179 @@
+{
+  "title": "Ser vs. estar",
+  "subtitle": "B2-tason vivahteet ja merkityserot",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "¡Esta sopa ___ riquísima!",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Rico' + estar = herkullinen (maku, tila). 'Rico' + ser = rikas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mi jefe ___ una persona muy aburrida.",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "'Aburrido' + ser = tylsä luonteeltaan. 'Aburrido' + estar = tylsistynyt juuri nyt."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Ya ___ listo? Tenemos que salir. (tú)",
+      "options": ["eres", "estás"],
+      "answer": "estás",
+      "explanation": "'Listo' + estar = valmis. 'Listo' + ser = fiksu, älykäs."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El concierto ___ en el estadio olímpico.",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "Tapahtumien sijainti = ser. Poikkeus 'sijainti = estar' -peukalosäännöstä!"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No comas ese plátano, todavía ___ verde.",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Verde' + estar = raaka (tila). 'Verde' + ser = vihreä (väri)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los niños ___ muy atentos durante la clase.",
+      "options": ["son", "están"],
+      "answer": "están",
+      "explanation": "'Atento' + estar = tarkkaavainen nyt. 'Atento' + ser = huomaavainen luonteeltaan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ las tres de la tarde.",
+      "options": ["Son", "Están"],
+      "answer": "Son",
+      "explanation": "Kellonaika ilmaistaan aina ser-verbillä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡Qué guapo ___ hoy! ¿Vas a una fiesta?",
+      "options": ["eres", "estás"],
+      "answer": "estás",
+      "explanation": "'Estar guapo' = komea tänään (muutos normaalista). 'Ser guapo' = komea luonnostaan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mi madre ___ médica.",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "Ammatti = ser (identiteetti, pysyvä)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El director ___ muy malo hoy. (sairas)",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Malo' + estar = sairas tai pilaantunut. 'Malo' + ser = paha luonteeltaan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La reunión ___ a las diez. (ser/estar)",
+      "answer": "es",
+      "explanation": "Tapahtuma + aika → ser. Poikkeus: tapahtumien 'sijainti' on ser, ei estar."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Madrid ___ en el centro de España. (ser/estar)",
+      "answer": "está",
+      "explanation": "Fyysinen sijainti = estar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Este vino ___ muy bueno para la salud, según los médicos.",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "'Ser bueno para' = on hyvä jollekin (pysyvä ominaisuus). 'Estar bueno' = on hyvänmakuinen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡Qué buenas ___ estas aceitunas!",
+      "options": ["son", "están"],
+      "answer": "están",
+      "explanation": "'Estar bueno/a' = hyvänmakuinen. Sama kuin 'estar rico' — maku on aina estar."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mi abuelo ___ muerto. (kuollut)",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Muerto' + estar = on kuollut (tila). 'Muerto' + ser käytetään vain passiivirakenteiden yhteydessä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El examen ___ muy difícil, según los estudiantes.",
+      "options": ["es", "está"],
+      "answer": ["es", "está"],
+      "hint": "Kirjoita 'es' (pysyvä ominaisuus) — molemmat mahdollisia, mutta es on yleisempi.",
+      "explanation": "'Ser difícil' = on vaikea (pysyvä ominaisuus tentille). 'Estar difícil' = tuntuu vaikealta (subjektiivinen kokemus). Molemmat mahdollisia!"
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cómo ___ tu madre? — ___ muy bien, gracias. (ser/estar)",
+      "answer": "está / está",
+      "hint": "Kysytään vointia → estar",
+      "explanation": "¿Cómo está? = Miten voit? (tila, vointi). Vertaa: ¿Cómo es? = Millainen on? (luonne, ulkonäkö)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Tu hermano ___ muy alto, ¿verdad?",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "Fyysinen ominaisuus kuten pituus = ser (pysyvä)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La tienda ___ cerrada los domingos.",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Cerrado' + estar = on suljettuna (tila). Myöskään 'abierto' on aina estar."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hoy ___ a martes. (ser/estar)",
+      "answer": "es",
+      "explanation": "Päivä ja päivämäärä ilmaistaan ser-verbillä: Es lunes, es el 5 de mayo."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los ciudadanos ___ muy orgullosos de su cultura.",
+      "options": ["son", "están"],
+      "answer": "están",
+      "explanation": "'Orgulloso' + estar = ylpeä jostakin (tietystä asiasta). 'Ser orgulloso' = ylpeä luonteeltaan (ylimielinen)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿De dónde ___? — ___ de Finlandia. (ser/estar)",
+      "answer": "eres / soy",
+      "hint": "Kotimaa → ser",
+      "explanation": "Kansallisuus ja kotimaa = ser (identiteetti)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La situación ___ muy grave ahora mismo.",
+      "options": ["es", "está"],
+      "answer": "está",
+      "explanation": "'Estar grave' = on vakava tilana (juuri nyt). 'Ser grave' = on vakava asia pysyvämmin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La mesa ___ hecha de madera.",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "Materiaali = ser. Pöytä ON tehty puusta (pysyvä ominaisuus)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ muy cansada después del trabajo. (ser/estar)",
+      "answer": "está",
+      "explanation": "Väsymys on tila → estar. 'Estar cansado/a' = olla väsynyt."
+    }
+  ]
+}

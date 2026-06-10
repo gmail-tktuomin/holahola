@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% block title %}Hablamos — Aiheet{% endblock %}
+{% block content %}
+
+<div style="margin-bottom: 2rem;">
+    <h1 style="margin-bottom: 0.4rem;">¡Hola! 👋</h1>
+    <p class="text-muted">Valitse aihe ja ala harjoitella. Edistymisesi tallentuu automaattisesti.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem;">
+    {% for t in topics %}
+    <div class="card" style="display: flex; flex-direction: column; gap: 0.8rem;">
+        <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
+                <span class="badge badge-level">{{ t.level }}</span>
+                {% if t.done %}<span class="badge badge-done">✓ Valmis</span>{% endif %}
+            </div>
+            <h3 style="margin-bottom: 0.2rem;">{{ t.title }}</h3>
+            <p class="text-muted" style="font-size: 0.83rem;">{{ t.subtitle }}</p>
+        </div>
+
+        <div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.35rem;">
+                <span>{{ t.completed }}/{{ t.total }} kysymystä</span>
+                {% if t.completed > 0 %}<span class="text-gold">★ {{ t.score }} oikein</span>{% endif %}
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: {{ t.pct }}%"></div>
+            </div>
+        </div>
+
+        <a href="/topic/{{ t.id }}" class="btn {% if t.done %}btn-outline{% else %}btn-primary{% endif %}" style="margin-top: auto;">
+            {% if t.done %}🔄 Uudelleen
+            {% elif t.completed > 0 %}▶ Jatka
+            {% else %}▶ Aloita
+            {% endif %}
+        </a>
+    </div>
+    {% endfor %}
+</div>
+
+{% set total_done = topics | selectattr('done') | list | length %}
+{% if total_done > 0 %}
+<div style="margin-top: 2rem; padding: 1rem 1.5rem; background: var(--surface); border-radius: var(--radius); border: 1px solid var(--border); text-align: center;">
+    <span class="text-gold" style="font-weight: 700;">{{ total_done }}/{{ topics|length }}</span>
+    <span class="text-muted"> aihetta suoritettu</span>
+    {% if total_done == topics|length %}
+    — <span style="color: var(--success);">¡Excelente! 🏆</span>
+    {% endif %}
+</div>
+{% endif %}
+
+{% endblock %}

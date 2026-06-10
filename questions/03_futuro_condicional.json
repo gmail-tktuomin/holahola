@@ -1,0 +1,153 @@
+{
+  "title": "Futuuri ja konditionaali",
+  "subtitle": "Futuro simple & condicional",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "El año que viene ___ un viaje a Sudamérica. (hacer, nosotros)",
+      "answer": "haremos",
+      "explanation": "Futuro simple: suunnitelma tulevaisuudessa. Epäsäännöllinen vartalo: hacer → har-."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Me ___ ayudar con esto, por favor? (poder, tú)",
+      "answer": "podrías",
+      "explanation": "Konditionaali: kohteliaisuuspyyntö. Epäsäännöllinen vartalo: poder → podr-."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Dónde está Juan? — No sé, ___ en una reunión. (estar)",
+      "answer": "estará",
+      "explanation": "Futuro arvauksena nykyhetkestä (lienee kokouksessa). Tärkeä B2-käyttö!"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo que tú no ___ nada todavía. (decir)",
+      "answer": "diría",
+      "explanation": "'Yo que tú' + konditionaali = neuvon antaminen. Epäsäännöllinen: decir → dir-."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Te prometo que mañana ___ el informe listo. (tener, yo)",
+      "answer": "tendré",
+      "explanation": "Futuro simple: lupaus. Epäsäännöllinen vartalo: tener → tendr-."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cuántos años tenía entonces? — ___ unos treinta. (tener)",
+      "answer": "tendría",
+      "explanation": "Konditionaali arvauksena menneestä (lienee ollut noin 30). Tärkeä ero futuriin!"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Son las 3 pero Marta no ha llegado. ___ atrapada en el tráfico.",
+      "options": ["Estará", "Estaría"],
+      "answer": "Estará",
+      "explanation": "Futuro simple arvauksena nykyhetkestä — lienee nyt jumissa liikenteessä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Me ___ reservar una mesa para dos, por favor.",
+      "options": ["gustaría", "gustará"],
+      "answer": "gustaría",
+      "explanation": "Konditionaali: kohteliaan toiveen ilmaiseminen. 'Me gustaría' on erittäin yleinen fraasi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿A qué hora ___ mañana? (llegar, tú)",
+      "answer": "llegarás",
+      "explanation": "Futuro simple: kysytään tulevasta suunnitelmasta. Säännöllinen -ar verbi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cuando era pequeño, mi abuelo ___ unos 60 años.",
+      "options": ["tendría", "tendrá"],
+      "answer": "tendría",
+      "explanation": "Konditionaali arvauksena menneestä: isoisällä lienee ollut noin 60 vuotta silloin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "En el futuro, los coches ___ solos. (conducirse)",
+      "answer": "se conducirán",
+      "explanation": "Futuro simple: ennustus tulevaisuudesta. Säännöllinen -ir verbi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ venir a mi fiesta el sábado? (poder, vosotros)",
+      "answer": "podréis",
+      "explanation": "Futuro simple: kysytään voivatko tulla lauantaina. Poder → podr- + -éis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "En tu lugar, yo ___ con ella directamente. (hablar)",
+      "answer": "hablaría",
+      "explanation": "Konditionaali: neuvon antaminen 'en tu lugar' + konditionaali. Säännöllinen muoto."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué hora es? — No sé, ___ las tres. (ser)",
+      "answer": "serán",
+      "explanation": "Futuro arvauksena nykyhetkestä: lienee kolme. 'Serán las tres' = lienee kolme."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El médico dijo que me ___ mucho mejor en una semana. (encontrarse)",
+      "answer": "encontraría",
+      "explanation": "Konditionaali futuurina menneisyydestä käsin (epäsuora esitys): lääkäri sanoi, että tuntisin oloni paremmaksi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mañana ___ sol todo el día, según el pronóstico.",
+      "options": ["habrá", "habría"],
+      "answer": "habrá",
+      "explanation": "Futuro simple: ennustus huomisesta. 'Habrá' = on (haber futuurissa)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Yo en tu lugar, ___ el trabajo.",
+      "options": ["aceptaría", "aceptará"],
+      "answer": "aceptaría",
+      "explanation": "'Yo en tu lugar' + konditionaali = neuvon antaminen. Konditionaali ei futuuri."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ salir esta noche o prefieres quedarte en casa? (querer, tú)",
+      "answer": "querrías",
+      "explanation": "Konditionaali: kohteliaampi tapa kysyä halukkuudesta. Epäsäännöllinen: querer → querr-."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Prometió que ___ a tiempo. (llegar)",
+      "answer": "llegaría",
+      "explanation": "Konditionaali futuurina menneisyydestä: hän lupasi (menneisyys), että tulisi ajoissa (tulevaisuus tuosta ajasta)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Dónde ___ mis gafas? No las encuentro. (estar)",
+      "answer": "estarán",
+      "explanation": "Futuro arvauksena: missähän lasit lienevät. Rhetorinen kysymys + futuro = epäily/arvaus."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El año que viene ___ a estudiar a París.",
+      "options": ["iré", "iría"],
+      "answer": "iré",
+      "explanation": "Futuro simple: selvä suunnitelma tulevaisuudessa ('el año que viene')."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cuánto ___ este apartamento? — No sé, ___ unos mil euros al mes.",
+      "answer": ["costará / costará", "costará"],
+      "hint": "Kirjoita futuuri: costará",
+      "explanation": "Futuro arvauksena: kuinka paljon lienee? — lienee noin tuhat euroa."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ venir a vernos algún día? (poder, tú)",
+      "options": ["Podrías", "Podrás"],
+      "answer": "Podrías",
+      "explanation": "Konditionaali: erityisen kohteliaisuuspyyntö. Podrías on pehmeämpi kuin podrás."
+    }
+  ]
+}

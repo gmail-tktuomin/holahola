@@ -1,0 +1,174 @@
+{
+  "title": "Subjunktiivin preesens",
+  "subtitle": "Presente de subjuntivo — muodot ja perussäännöt",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: tú / hablar → ___",
+      "answer": "hables",
+      "explanation": "Hablar: ota yo-muoto (hablo), poista -o, lisää -es. Säännöllinen -ar verbi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: nosotros / tener → ___",
+      "answer": "tengamos",
+      "explanation": "Tener: yo-muoto 'tengo' → teng- + -amos. Epäsäännöllisyys periytyy yo-muodosta."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: yo / ir → ___",
+      "answer": "vaya",
+      "explanation": "Ir on täysin epäsäännöllinen: vaya, vayas, vaya, vayamos, vayáis, vayan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: ellos / hacer → ___",
+      "answer": "hagan",
+      "explanation": "Hacer: yo-muoto 'hago' → hag- + -an. Epäsäännöllisyys periytyy."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: vosotros / ser → ___",
+      "answer": "seáis",
+      "explanation": "Ser on täysin epäsäännöllinen: sea, seas, sea, seamos, seáis, sean."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: ella / dormir → ___",
+      "answer": "duerma",
+      "explanation": "Dormir (o→ue): duermo → duerm- + -a. Epäsäännöllisyys periytyy yo-muodosta."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: yo / conocer → ___",
+      "answer": "conozca",
+      "explanation": "Conocer: yo-muoto 'conozco' → conozc- + -a."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: tú / saber → ___",
+      "answer": "sepas",
+      "explanation": "Saber on epäsäännöllinen: sepa, sepas, sepa, sepamos, sepáis, sepan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: usted / dar → ___",
+      "answer": "dé",
+      "explanation": "Dar on epäsäännöllinen: dé, des, dé, demos, deis, den. Aksentti erottaa 'dé' prepositiosta 'de'."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: yo / salir → ___",
+      "answer": "salga",
+      "explanation": "Salir: yo-muoto 'salgo' → salg- + -a."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: ellos / estar → ___",
+      "answer": "estén",
+      "explanation": "Estar on epäsäännöllinen: esté, estés, esté, estemos, estéis, estén."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta subjunktiivin preesens: nosotros / poder → ___",
+      "answer": "podamos",
+      "explanation": "Poder (o→ue): yo-muoto 'puedo' → pued-... MUTTA nosotros ei diftongitu: pod- + -amos. Huom: nosotros ja vosotros ei diftongitu!"
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Creo que Marta ___ razón.",
+      "options": ["tiene", "tenga"],
+      "answer": "tiene",
+      "explanation": "Creo que + indikatiivi: myönteinen 'creo' ilmaisee luottamusta → indikatiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No creo que Marta ___ razón.",
+      "options": ["tiene", "tenga"],
+      "answer": "tenga",
+      "explanation": "No creo que + subjunktiivi: kielteinen 'no creo' ilmaisee epäilyä → subjunktiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Es necesario que ___ más. (estudiar, tú)",
+      "options": ["estudias", "estudies"],
+      "answer": "estudies",
+      "explanation": "Es necesario que + subjunktiivi: välttämättömyyden ilmaiseminen vaatii subjunktiivin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mis padres quieren que ___ un trabajo mejor. (buscar, yo)",
+      "options": ["busco", "busque"],
+      "answer": "busque",
+      "explanation": "Querer que + subjunktiivi: eri subjekti (padres ≠ yo) → subjunktiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Estoy seguro de que el examen ___ fácil.",
+      "options": ["es", "sea"],
+      "answer": "es",
+      "explanation": "Estar seguro de que + indikatiivi: varmuus → indikatiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dudo que ellos ___ a tiempo. (llegar)",
+      "options": ["llegan", "lleguen"],
+      "answer": "lleguen",
+      "explanation": "Dudar que + subjunktiivi: epäily → subjunktiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Me molesta que la gente ___ en el cine. (hablar)",
+      "options": ["habla", "hable"],
+      "answer": "hable",
+      "explanation": "Tunnetta ilmaisevat rakenteet (me molesta, me alegra…) + que + subjunktiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Es importante que todos ___ las normas. (respetar)",
+      "options": ["respetan", "respeten"],
+      "answer": "respeten",
+      "explanation": "Es importante que + subjunktiivi: arviota tai välttämättömyyttä ilmaiseva rakenne."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quiero ___ a España este verano.",
+      "options": ["ir", "vaya"],
+      "answer": "ir",
+      "explanation": "Sama subjekti (yo) → infinitiivi, ei subjunktiivi. 'Quiero ir' (minä haluan mennä)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Me alegro de que ___ bien. (estar, tú)",
+      "options": ["estás", "estés"],
+      "answer": "estés",
+      "explanation": "Me alegro de que + subjunktiivi: tunne → subjunktiivi. Eri subjekti (yo ≠ tú)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El médico recomienda que ___ más agua. (beber, tú)",
+      "answer": "bebas",
+      "explanation": "Recomendar que + subjunktiivi: suositus toiselle → subjunktiivi. Beber → bebas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Es una pena que no ___ venir a la fiesta. (poder, tú)",
+      "answer": "puedas",
+      "explanation": "Es una pena que + subjunktiivi: tunne (sääli) → subjunktiivi. Poder → puedas (diftongistuva)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No es verdad que él ___ mentiroso. (ser)",
+      "answer": "sea",
+      "explanation": "No es verdad que + subjunktiivi: kieltolause tosiasian ilmaisemisesta → subjunktiivi. Ser → sea."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sé que ___ en Helsinki. (vivir, tú)",
+      "options": ["vives", "vivas"],
+      "answer": "vives",
+      "explanation": "Saber que + indikatiivi: tietäminen = varmuus → indikatiivi. Vertaa: 'no creo que vivas...' → subjunktiivi."
+    }
+  ]
+}

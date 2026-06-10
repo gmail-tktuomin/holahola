@@ -1,0 +1,145 @@
+{
+  "title": "Objektipronominit",
+  "subtitle": "Suora ja epäsuora objekti — tuplakäyttö",
+  "level": "B2",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "¿Le diste el libro a Ana? — Sí, ___ lo di.",
+      "options": ["le", "se", "la"],
+      "answer": "se",
+      "explanation": "Le/les muuttuu muotoon 'se' ennen lo/la/los/las. Koskaan 'le lo' — aina 'se lo'."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Compré las flores para mi madre. → ___ las compré.",
+      "answer": "se las compré",
+      "explanation": "Para mi madre → epäsuora le → se (ennen las). Las flores → las. Järjestys: se las."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Me puedes prestar tu coche? → ¿___ puedes prestar?",
+      "options": ["Me lo", "Se lo", "Lo me"],
+      "answer": "Me lo",
+      "explanation": "Me (minulle) + lo (auto). Epäsuora tulee aina ensin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Estoy escribiendo un correo a los clientes. → ___ estoy escribiendo.",
+      "answer": ["se lo estoy escribiendo", "estoy escribiéndoselo"],
+      "hint": "Les → se (ennen lo). Kaksi oikeaa tapaa.",
+      "explanation": "Les → se (ennen lo). Kaksi yhtä oikeaa muotoa: 'se lo estoy escribiendo' tai 'estoy escribiéndoselo'."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Da el informe al director. → ___ (käsky + pronominit)",
+      "answer": "dáselo",
+      "explanation": "Myöntökäsky + pronominit kiinni: da + se + lo → dáselo."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No cuentes el secreto a nadie. → No ___ cuentes a nadie.",
+      "answer": "no se lo cuentes",
+      "explanation": "Kieltomuodossa: no + se + lo + verbi subjunktiivissa."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Has mandado las fotos a tus amigos? — Sí, ___ he mandado.",
+      "options": ["se las", "les las", "las se"],
+      "answer": "se las",
+      "explanation": "A tus amigos = les → se (ennen las). Las fotos = las. Järjestys: se las."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Voy a explicar la situación a mis padres. → Voy a ___",
+      "options": ["explicársela", "explicarlosla", "les la explicar"],
+      "answer": "explicársela",
+      "explanation": "Infinitiivin perään kiinni: explicar + se (les→se) + la (situación) → explicársela."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Me puedes decir la hora? → ¿Puedes ___?",
+      "answer": "decírmela",
+      "explanation": "Infinitiivin perään: decir + me + la → decírmela. Aksentti pysyy oikealla tavulla."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Explícame el problema. — ___ explico ahora mismo.",
+      "options": ["Te lo", "Se lo", "Me lo"],
+      "answer": "Te lo",
+      "explanation": "Puhuja selittää sinulle: te (sinulle) + lo (ongelma). Ei 'se lo' koska kohde on tú."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Le has dado el dinero a tu hermano? — No, todavía no ___ he dado.",
+      "answer": "se lo",
+      "explanation": "Le → se (ennen lo). Todavía no se lo he dado = en ole vielä antanut sitä hänelle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Quién te enseñó el español? — ___ enseñó mi profesora.",
+      "options": ["Me lo", "Se lo", "Te lo"],
+      "answer": "Me lo",
+      "explanation": "Me (minulle) + lo (espanja). Opettaja opetti minulle sen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Cuéntame el chiste. → ___ (käsky + molemmat pronominit)",
+      "answer": "cuéntamelo",
+      "explanation": "Myöntökäsky + me + lo kiinni: cuenta + me + lo → cuéntamelo. Aksentti lisätään."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Le has pedido el favor a María? — Sí, ___ he pedido.",
+      "answer": "se lo he pedido",
+      "explanation": "Le → se (ennen lo). Perfektissä: se lo he pedido."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Muéstrame el documento. → ___ (sijasta pronominit)",
+      "options": ["Muéstramelo", "Muéstraseló", "Me lo muestra"],
+      "answer": "Muéstramelo",
+      "explanation": "Käsky + me + lo kiinni → muéstramelo."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No ___ digas a tu padre. (el secreto, a él)",
+      "answer": "no se lo digas",
+      "explanation": "Kieltomuoto: no + se (le→se ennen lo) + lo + verbi subjunktiivissa."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Te han enviado el contrato ya? — Sí, ___ enviaron ayer.",
+      "options": ["me lo", "se me", "lo me"],
+      "answer": "me lo",
+      "explanation": "Me (minulle) + lo (sopimus). Järjestys: epäsuora ensin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Voy a comprarle un regalo a mi novia. → Voy a ___",
+      "answer": ["comprárselo", "comprarle un regalo", "comprárselo"],
+      "hint": "Kirjoita: comprárselo",
+      "explanation": "Infinitiivin perään: comprar + se (le→se ennen lo) + lo → comprárselo."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Le has contado la historia a los niños? — No, no ___ he contado todavía.",
+      "options": ["se la", "les la", "la se"],
+      "answer": "se la",
+      "explanation": "Les → se (ennen la). La historia = la. Järjestys: se la."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡No ___ pongas! No te sienta bien. (la chaqueta, a ti)",
+      "answer": "no te la pongas",
+      "explanation": "Kieltomuoto: no + te + la + verbi subjunktiivissa. La chaqueta → la. Reflexiivinen ponerse."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuándo me vas a devolver el libro? → ¿Cuándo vas a ___?",
+      "options": ["devolvérmelo", "devolverme", "devolvérselo"],
+      "answer": "devolvérmelo",
+      "explanation": "Infinitiivin perään: devolver + me + lo → devolvérmelo."
+    }
+  ]
+}

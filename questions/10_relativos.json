@@ -1,0 +1,152 @@
+{
+  "title": "Relatiivipronominit",
+  "subtitle": "Que, quien, lo que, cuyo, donde",
+  "level": "B2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "El restaurante ___ cenamos anoche era carísimo.",
+      "answer": ["donde", "en el que", "en el cual"],
+      "hint": "Paikka, jossa syötiin — kirjoita 'donde'",
+      "explanation": "'Donde' tai 'en el que/cual' paikan yhteydessä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No me gusta ___ has dicho.",
+      "answer": "lo que",
+      "explanation": "'Lo que' = 'se mitä' — viittaa lausumaan tai asiaan, ei tiettyyn substantiiviin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La empresa para ___ trabajo tiene oficinas en Madrid.",
+      "answer": ["la que", "la cual"],
+      "hint": "Preposition jälkeen: 'la que' tai 'la cual'",
+      "explanation": "Preposition jälkeen: el/la/los/las que tai cual(es). Myös 'quien' käy ihmisistä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Es un escritor ___ libros se han traducido a veinte idiomas.",
+      "answer": "cuyos",
+      "explanation": "'Cuyo/cuya/cuyos/cuyas' = 'jonka'. Taipuu pääsanan (libros = maskuliini monikko) mukaan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Los amigos con ___ viajé eran españoles.",
+      "answer": ["quienes", "los que", "los cuales"],
+      "hint": "Ihmisistä preposition jälkeen: 'quienes'",
+      "explanation": "'Quienes' = ihmisistä preposition jälkeen (monikko). Myös 'los que/cuales'."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El libro ___ leo es muy interesante.",
+      "options": ["que", "quien", "lo que"],
+      "answer": "que",
+      "explanation": "'Que' on yleisin relatiivipronomini — ihmisistä ja asioista suoraan ilman prepositiota."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La ciudad ___ nací está en el norte.",
+      "options": ["que", "donde", "cuya"],
+      "answer": "donde",
+      "explanation": "'Donde' viittaa paikkaan. 'La ciudad donde nací' = kaupunki, jossa synnyin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No entiendo ___ dices.",
+      "options": ["que", "lo que", "quien"],
+      "answer": "lo que",
+      "explanation": "'Lo que' viittaa epämääräiseen asiaan tai lausumaan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La mujer con ___ trabajo es muy profesional.",
+      "options": ["que", "quien", "cuya"],
+      "answer": "quien",
+      "explanation": "'Quien' ihmisistä preposition jälkeen. Myös 'la que' käy."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Esa es la actriz ___ película ganó el Oscar.",
+      "answer": "cuya",
+      "explanation": "'Cuya' koska película (elokuva) on feminiini."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El problema ___ me preocupa es la falta de tiempo.",
+      "answer": "que",
+      "explanation": "'Que' on yksinkertaisin relatiivipronomini — käytetään suoraan substantiivin jälkeen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Las personas ___ trabajan aquí son muy amables.",
+      "options": ["que", "quienes", "cuyas"],
+      "answer": "que",
+      "explanation": "Ihmisistä suoraan ilman prepositiota → 'que'. 'Quienes' käy myös, mutta 'que' on yleisempi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Lo ___ me sorprende es su valentía.",
+      "answer": "que",
+      "explanation": "'Lo que' = 'se mikä/se mitä'. Lo + que yhdessä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El hotel ___ nos alojamos era de cinco estrellas.",
+      "answer": ["donde", "en el que", "en el cual"],
+      "hint": "Paikka, jossa majailimme → donde",
+      "explanation": "'Donde' tai 'en el que' paikan yhteydessä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El hombre ___ vi ayer era muy alto.",
+      "options": ["que", "quien", "a quien"],
+      "answer": ["que", "a quien"],
+      "hint": "Kirjoita 'que' (yksinkertaisempi)",
+      "explanation": "Ihmisistä suoran objektin asemassa: 'que' on yleisin. 'A quien' on myös oikein (muodollisempi)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Es un político ___ promesas nadie cree.",
+      "answer": "cuyas",
+      "explanation": "'Cuyas promesas' = jonka lupaukset. Promesas = feminiini monikko → cuyas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Eso es ___ quería decirte.",
+      "options": ["que", "lo que", "quien"],
+      "answer": "lo que",
+      "explanation": "'Lo que' = 'se mitä'. Eso es lo que quería decirte = Se on se, mitä halusin sanoa sinulle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hay muchas razones ___ no puedo explicar ahora.",
+      "answer": "que",
+      "explanation": "'Que' suoraan substantiivin jälkeen — yksinkertaisin ja yleisin muoto."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El médico ___ me operó es famoso en todo el país.",
+      "answer": "que",
+      "explanation": "'Que' ihmisistä suoraan ilman prepositiota."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "La razón ___ llegué tarde fue el tráfico.",
+      "options": ["por la que", "que", "donde"],
+      "answer": "por la que",
+      "explanation": "'Por la que' = minkä takia, syy minkä vuoksi. 'La razón por la que' = syy, minkä takia."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No sé ___ necesitas exactamente.",
+      "answer": "lo que",
+      "explanation": "'Lo que' epäsuorassa kysymyksessä = 'mitä'. 'No sé lo que necesitas' = en tiedä mitä tarvitset."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ese es el escritor ___ novela leí el verano pasado.",
+      "answer": "cuya",
+      "explanation": "'Cuya novela' = jonka romaani. Novela = feminiini → cuya."
+    }
+  ]
+}

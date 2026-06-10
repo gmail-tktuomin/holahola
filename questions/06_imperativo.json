@@ -1,0 +1,146 @@
+{
+  "title": "Käskymuodot",
+  "subtitle": "Imperativo afirmativo y negativo",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (tú): hacer los deberes → ___",
+      "answer": "haz los deberes",
+      "explanation": "Haz on epäsäännöllinen tú-käsky. Muista: di, haz, ve, pon, sal, sé, ten, ven."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (usted, kieltävä): preocuparse → No ___",
+      "answer": "no se preocupe",
+      "explanation": "Usted-kieltomuoto = subjunktiivi + pronomini erikseen edessä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (vosotros): sentarse → ___",
+      "answer": "sentaos",
+      "explanation": "Vosotros: -r → -d, mutta refleksiivinen -os liittyessä lopun -d putoaa: sentad + os → sentaos."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (tú, kieltävä): decírmelo → No ___",
+      "answer": "no me lo digas",
+      "explanation": "Kieltomuodossa pronominit tulevat erikseen ennen verbiä: no + me + lo + digas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (ustedes): escuchar → ___",
+      "answer": "escuchen",
+      "explanation": "Ustedes-käsky = subjunktiivin 3. persoona monikko."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Muodosta käskymuoto (tú): ponerse el abrigo → ___",
+      "answer": "ponte el abrigo",
+      "explanation": "Poner → epäsäännöllinen käsky 'pon' + te kiinni → ponte."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡___ con cuidado! (conducir, tú)",
+      "options": ["Conduce", "Conduces", "Conduzcas"],
+      "answer": "Conduce",
+      "explanation": "Tú-käsky: preesensin 3. persoona (él/ella-muoto)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡No ___ tarde! (llegar, vosotros)",
+      "options": ["lleguéis", "llegad", "llegáis"],
+      "answer": "lleguéis",
+      "explanation": "Kieltomuoto vaatii aina subjunktiivin: lleguen → lleguéis (vosotros)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ la verdad! (decir, tú)",
+      "answer": "di",
+      "explanation": "Decir → epäsäännöllinen tú-käsky: di."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ aquí inmediatamente! (venir, tú)",
+      "answer": "ven",
+      "explanation": "Venir → epäsäännöllinen tú-käsky: ven."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ la puerta, por favor! (abrir, usted)",
+      "answer": "abra",
+      "explanation": "Usted-käsky: abrir → yo-muoto abro → abr- + -a. Abra."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡No ___ tanto ruido, por favor! (hacer, vosotros)",
+      "answer": "no hagáis",
+      "explanation": "Kieltomuoto + vosotros + subjunktiivi: hacer → hagan → hagáis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Dame el libro. → Muunna: dá se + lo → ___",
+      "answer": "dáselo",
+      "explanation": "Myöntökäsky + pronominit kiinni: da + se + lo → dáselo. Aksentti lisätään."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡___ aquí! (poner, tú) — Put it here!",
+      "options": ["Ponlo", "Pon lo", "Pónelo"],
+      "answer": "Ponlo",
+      "explanation": "Poner → epäsäännöllinen käsky pon + lo kiinni → ponlo. (lo = se, viittaa esineeseen)"
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ tranquilos! La situación está bajo control. (estar, ustedes)",
+      "answer": "estén",
+      "explanation": "Ustedes-käsky: estar on epäsäännöllinen subjunktiivissa → estén."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Sé amable con los clientes pero no les ___ descuentos. (dar, tú, kieltävä)",
+      "answer": "no les des",
+      "explanation": "Kieltomuoto + tú + subjunktiivi: dar → des. Pronomini 'les' tulee erikseen ennen verbiä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡___ un café! ¿Qué quieres? (tomar, tú — otamme kahvin)",
+      "options": ["Toma", "Tomes", "Tomar"],
+      "answer": "Toma",
+      "explanation": "Tomar → tú-käsky = 3. persoona preesensistä: toma. Säännöllinen -ar verbi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ antes de comer! (lavarse las manos, tú)",
+      "answer": ["lávate las manos", "lávate"],
+      "hint": "Refleksiivinen käsky: lavarse → lávate + las manos",
+      "explanation": "Refleksiivinen tú-käsky: lavar → lava + te kiinni → lávate. Aksentti lisätään kolmanneksi viimeiselle tavulle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "No se lo ___ a nadie. (contar, tú, kieltävä)",
+      "answer": "no se lo cuentes",
+      "explanation": "Kieltomuoto: no + pronominit (se lo) erikseen + verbi subjunktiivissa (cuentes)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡___ más despacio, por favor! No te entiendo. (hablar, usted)",
+      "options": ["Hable", "Habla", "Habléis"],
+      "answer": "Hable",
+      "explanation": "Usted-käsky: hablar → yo-muoto hablo → habl- + -e → hable."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¡___ a casa antes de las diez! (volver, vosotros)",
+      "answer": "volved",
+      "explanation": "Vosotros-myöntökäsky: -r → -d. Volver → volved."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¡No ___ ese botón! (tocar, tú)",
+      "options": ["toques", "tocas", "toca"],
+      "answer": "toques",
+      "explanation": "Kieltomuoto: no + subjunktiivi. Tocar → yo toco → toc- (mutta c→qu ennen e) → toques."
+    }
+  ]
+}

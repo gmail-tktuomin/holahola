@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block title %}{{ topic.title }} — Palaute{% endblock %}
+{% block content %}
+
+<div style="margin-bottom: 1.5rem;">
+    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
+        <a href="/" class="btn btn-outline" style="padding: 0.4rem 0.9rem; font-size: 0.85rem;">← Aiheet</a>
+        <h2 style="font-size: 1.2rem;">{{ topic.title }}</h2>
+    </div>
+    <div style="display: flex; align-items: center; gap: 1rem;">
+        <div class="progress-bar" style="flex: 1;">
+            <div class="progress-fill" style="width: {{ ((idx + 1) / total * 100)|round|int }}%"></div>
+        </div>
+        <span class="text-muted" style="font-size: 0.85rem; white-space: nowrap;">{{ idx + 1 }}/{{ total }}</span>
+        <span class="text-gold" style="font-size: 0.9rem; white-space: nowrap;">★ {{ score }}</span>
+    </div>
+</div>
+
+<div class="card" style="border-color: {% if correct %}var(--success){% else %}var(--error){% endif %}; margin-bottom: 1rem;">
+    <div style="font-size: 2.5rem; margin-bottom: 0.6rem; line-height: 1;">
+        {% if correct %}✅{% else %}❌{% endif %}
+    </div>
+
+    <h2 style="color: {% if correct %}var(--success){% else %}var(--error){% endif %}; margin-bottom: 0.75rem;">
+        {% if correct %}Oikein!{% else %}Ei ihan.{% endif %}
+    </h2>
+
+    <div style="background: var(--surface); border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: {% if not correct or question.explanation %}1rem{% else %}0{% endif %};">
+        <p style="font-size: 0.78rem; color: var(--muted); margin-bottom: 0.3rem;">Vastauksesi</p>
+        <p style="font-size: 1rem; color: {% if correct %}var(--success){% else %}var(--error){% endif %}; font-weight: 600;">
+            {{ user_answer if user_answer else '(tyhjä)' }}
+        </p>
+    </div>
+
+    {% if not correct %}
+    <div style="background: var(--surface); border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: {% if question.explanation %}1rem{% else %}0{% endif %}; border-left: 3px solid var(--success);">
+        <p style="font-size: 0.78rem; color: var(--muted); margin-bottom: 0.3rem;">Oikea vastaus</p>
+        {% if question.answer is string %}
+            <p style="font-size: 1.05rem; color: var(--success); font-weight: 700;">{{ question.answer }}</p>
+        {% else %}
+            {% for a in question.answer %}
+            <p style="font-size: 1.05rem; color: var(--success); font-weight: 700; line-height: 1.8;">{{ a }}</p>
+            {% endfor %}
+        {% endif %}
+    </div>
+    {% endif %}
+
+    {% if question.explanation %}
+    <div style="background: var(--surface); border-radius: 8px; padding: 0.75rem 1rem; border-left: 3px solid var(--gold);">
+        <p style="font-size: 0.78rem; color: var(--gold); font-weight: 700; margin-bottom: 0.3rem;">📚 Selitys</p>
+        <p style="font-size: 0.9rem; line-height: 1.65;">{{ question.explanation }}</p>
+    </div>
+    {% endif %}
+</div>
+
+<a href="/next/{{ topic.id }}" class="btn btn-primary" style="width: 100%; font-size: 1.05rem; display: block;">
+    {% if idx + 1 >= total %}🏁 Näytä tulokset{% else %}Seuraava →{% endif %}
+</a>
+
+{% endblock %}

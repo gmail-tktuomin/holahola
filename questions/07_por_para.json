@@ -1,0 +1,174 @@
+{
+  "title": "Por vs. para",
+  "subtitle": "Kaksi prepositiota, täysin eri merkitys",
+  "level": "B1",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Gracias ___ tu ayuda.",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' ilmaisee syyn tai kiitollisuuden kohteen. 'Gracias por algo' = kiitos jostakin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Necesito el informe ___ el viernes.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' + aika = määräaika, takaraja. Katsoo eteenpäin kohti päämäärää."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Viajamos a Granada ___ la autopista.",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' = läpi, kautta (reitti). Matkustimme moottoritietä pitkin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Este ejercicio es ___ practicar el subjuntivo.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' = tarkoitus, päämäärä. Harjoitus on tarkoitettu subjunktiivin harjoitteluun."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cambié mi bici ___ una guitarra.",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' = vaihto. Vaihdoin polkupyörän kitaraan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ ser principiante, hablas muy bien.",
+      "options": ["Por", "Para"],
+      "answer": "Para",
+      "explanation": "'Para' + mielipide/näkökulma = 'ottaen huomioon että'. Para ser principiante = ottaen huomioon, että olet aloittelija."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Trabajo ___ una empresa finlandesa.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' + työnantaja = työskentelen yritykselle. 'Por' tarkoittaisi jonkun sijaisena."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Te llamo ___ la tarde.",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' + vuorokaudenaika: por la mañana, por la tarde, por la noche."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Este regalo es ___ ti.",
+      "answer": "para",
+      "explanation": "'Para' + vastaanottaja = jolle jokin on tarkoitettu. Lahja ON sinulle."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Hablamos ___ teléfono ayer.",
+      "answer": "por",
+      "explanation": "'Por' = viestintäväline (por teléfono, por correo, por WhatsApp)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Pagué 50 euros ___ estas entradas.",
+      "answer": "por",
+      "explanation": "'Por' = hinta, vaihto. Maksoin 50 euroa lippujen hinnaksi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lo hice ___ ti, no ___ el dinero.",
+      "options": ["por / por", "para / para", "por / para"],
+      "answer": "por / por",
+      "explanation": "Molemmat 'por': sinun vuoksesi (syy/motiivi) + rahan takia (syy/motiivi)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Estudié medicina ___ ayudar a la gente.",
+      "answer": "para",
+      "explanation": "'Para' + infinitiiví = tarkoitus, päämäärä. Opiskelin lääkäriksi auttaakseni ihmisiä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Me mandaron un paquete ___ correo.",
+      "answer": "por",
+      "explanation": "'Por' = väline tai kanava. Paketti lähetettiin postin kautta."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Salimos ___ Barcelona mañana por la mañana.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' + määränpää = kohde, mihin suuntaan lähdetään. Salimos para Barcelona = lähdemme Barcelonaan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Pasamos ___ el centro histórico de camino al hotel.",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' = kautta, läpi (paikka, jonka kautta kuljetaan)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuánto pagaste ___ ese ordenador?",
+      "options": ["por", "para"],
+      "answer": "por",
+      "explanation": "'Por' = hinta, mitä maksettiin vaihdossa."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Tengo que terminar este proyecto ___ mañana.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' + aikaraja = deadline. Projekti on oltava valmis huomiseksi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Le compré flores ___ su cumpleaños.",
+      "answer": "para",
+      "explanation": "'Para' + syy/tilaisuus (vastaanottajan näkökulmasta): ostin kukat hänen syntymäpäiväänsä varten."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Fue detenido ___ robar en una tienda.",
+      "answer": "por",
+      "explanation": "'Por' + infinitiiví = syy, miksi jotain tapahtui. Hänet pidätettiin, koska hän varasti."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ mí, el español es el idioma más bonito del mundo.",
+      "options": ["Por", "Para"],
+      "answer": "Para",
+      "explanation": "'Para' + henkilö = mielestäni, minun näkökulmastani."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El paquete llegará ___ el martes.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' + aika = viimeistään, mennessä. Paketti tulee tiistaihin mennessä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Caminamos ___ la orilla del río durante una hora.",
+      "answer": "por",
+      "explanation": "'Por' = kulkeminen jonkin varrella/läpi. Kävelimme joen rannalla."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Gracias ___ todo lo que has hecho ___ mí.",
+      "answer": "por / por",
+      "hint": "Molemmat aukot: por tai para?",
+      "explanation": "Gracias por (kiitos jostakin) + lo que has hecho por mí (tehnyt minun puolestani/hyväkseni)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El médico me recetó estas pastillas ___ el dolor de cabeza.",
+      "options": ["por", "para"],
+      "answer": "para",
+      "explanation": "'Para' = tarkoitus/käyttötarkoitus. Lääkkeet ovat päänsärkylääkkeitä (tarkoitettu siihen)."
+    }
+  ]
+}

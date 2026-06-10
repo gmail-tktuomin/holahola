@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block title %}{{ topic.title }} — Valmis!{% endblock %}
+{% block content %}
+
+{% set pct = (score / total * 100)|round|int %}
+
+<div style="text-align: center; margin-bottom: 2.5rem;">
+    <div style="font-size: 4rem; margin-bottom: 0.75rem; line-height: 1;">
+        {% if pct >= 90 %}🏆{% elif pct >= 70 %}⭐{% elif pct >= 50 %}📚{% else %}💪{% endif %}
+    </div>
+    <h1 style="margin-bottom: 0.3rem;">{{ topic.title }}</h1>
+    <p class="text-muted" style="margin-bottom: 1.5rem;">{{ topic.subtitle }}</p>
+
+    <div style="font-size: 3.5rem; font-weight: 900; color: var(--gold); line-height: 1;">
+        {{ score }}<span style="font-size: 1.8rem; color: var(--muted);">/{{ total }}</span>
+    </div>
+    <p class="text-muted" style="margin-top: 0.3rem; margin-bottom: 1rem;">{{ pct }}% oikein</p>
+
+    <div class="progress-bar" style="max-width: 300px; margin: 0 auto 1.25rem; height: 10px;">
+        <div class="progress-fill" style="width: {{ pct }}%"></div>
+    </div>
+
+    <p style="font-size: 1.05rem; font-weight: 600; color:
+        {% if pct >= 90 %}var(--success)
+        {% elif pct >= 70 %}var(--gold)
+        {% else %}var(--muted){% endif %};">
+        {% if pct >= 90 %}¡Excelente! Hallitset tämän aiheen! 🎊
+        {% elif pct >= 70 %}¡Muy bien! Jatka harjoittelua. 💪
+        {% elif pct >= 50 %}Harjoittele lisää — kertaus on opintojen äiti!
+        {% else %}Kertaa teoria ja yritä uudelleen. Sinä pystyt! 📖
+        {% endif %}
+    </p>
+</div>
+
+<div class="card" style="margin-bottom: 1.5rem;">
+    <h3 style="margin-bottom: 1rem;">📋 Vastaukset</h3>
+    <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+        {% for a in answers %}
+        <div style="padding: 0.75rem 1rem; background: var(--surface); border-radius: 8px; border-left: 3px solid {% if a.correct %}var(--success){% else %}var(--error){% endif %};">
+            <p style="font-size: 0.8rem; color: var(--muted); margin-bottom: 0.3rem;">{{ loop.index }}. {{ a.q }}</p>
+            <div style="display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap;">
+                <span style="color: {% if a.correct %}var(--success){% else %}var(--error){% endif %}; font-weight: 600; font-size: 0.9rem;">
+                    {% if a.correct %}✓{% else %}✗{% endif %}
+                    {{ a.user if a.user else '(tyhjä)' }}
+                </span>
+                {% if not a.correct %}
+                <span class="text-muted" style="font-size: 0.85rem;">→</span>
+                <span style="color: var(--success); font-size: 0.9rem;">
+                    {% if a.answer is string %}{{ a.answer }}{% else %}{{ a.answer[0] }}{% endif %}
+                </span>
+                {% endif %}
+            </div>
+            {% if a.explanation and not a.correct %}
+            <p style="font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; font-style: italic;">{{ a.explanation }}</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+    <a href="/topic/{{ topic.id }}" class="btn btn-outline" style="flex: 1;">🔄 Harjoittele uudelleen</a>
+    <a href="/" class="btn btn-primary" style="flex: 1;">← Kaikki aiheet</a>
+</div>
+
+{% endblock %}

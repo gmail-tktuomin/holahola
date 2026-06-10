@@ -1,0 +1,119 @@
+{
+  "title": "Kokoava loppuharjoitus",
+  "subtitle": "Kaikki aiheet yhdistettynä — käännä espanjaksi",
+  "level": "B2",
+  "questions": [
+    {
+      "type": "translation",
+      "question": "Kun olin lapsi, kävimme joka kesä mummolassa, mutta vuonna 2015 myimme talon.",
+      "answer": ["cuando era niño, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa", "cuando era pequeño, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa"],
+      "hint": "Imperfecto (tapa) + indefinido (tapahtuma). Era niño/pequeño.",
+      "explanation": "Cuando era niño/pequeño = imperfecto. Íbamos = imperfecto (toistuva tapa). Vendimos = indefinido (kertaluonteinen muutos)."
+    },
+    {
+      "type": "translation",
+      "question": "En usko, että hän tulee juhliin.",
+      "answer": ["no creo que venga a la fiesta", "no creo que él venga a la fiesta"],
+      "hint": "No creo que + subjunktiivi",
+      "explanation": "No creo que + subjunktiivi: venir → venga."
+    },
+    {
+      "type": "translation",
+      "question": "Toivottavasti löydät työpaikan, joka kiinnostaa sinua.",
+      "answer": ["ojalá encuentres un trabajo que te interese", "ojalá encuentres un trabajo que te guste"],
+      "hint": "Ojalá + subjunktiivi. Relatiivilause epämääräisestä = myös subjunktiivi.",
+      "explanation": "Ojalá + subjunktiivi (encuentres). 'Un trabajo que te interese' = epämääräinen korrelaatti → subjunktiivi."
+    },
+    {
+      "type": "translation",
+      "question": "Kun saavut Madridiin, soita minulle, jotta voin hakea sinut.",
+      "answer": ["cuando llegues a madrid, llámame para que pueda recogerte", "cuando llegues a madrid, llámame para que pueda ir a buscarte"],
+      "hint": "Cuando + futuuri → subjunktiivi. Para que + subjunktiivi.",
+      "explanation": "Cuando llegues (subjunktiivi). Llámame (käsky). Para que pueda (subjunktiivi)."
+    },
+    {
+      "type": "translation",
+      "question": "Jos puhuisin paremmin espanjaa, hakisin töitä Barcelonasta.",
+      "answer": ["si hablara mejor español, buscaría trabajo en barcelona", "si hablara mejor el español, buscaría trabajo en barcelona"],
+      "hint": "Si-lause tyyppi 2: si + imperfektin subjunktiivi, konditionaali",
+      "explanation": "Si hablara = imperfektin subjunktiivi. Buscaría = konditionaali."
+    },
+    {
+      "type": "translation",
+      "question": "Anna se hänelle, mutta älä kerro kenellekään, mistä sait sen.",
+      "answer": ["dáselo, pero no le digas a nadie de dónde lo sacaste", "dáselo, pero no le digas a nadie de dónde lo conseguiste"],
+      "hint": "Käsky + pronominit. Kieltomuoto + ei kenellekään.",
+      "explanation": "Dáselo: da + se + lo. No le digas a nadie: kieltomuoto + subjunktiivi."
+    },
+    {
+      "type": "translation",
+      "question": "Oletko jo käynyt siinä ravintolassa, joka avattiin viime kuussa?",
+      "answer": ["¿has estado ya en ese restaurante que abrieron el mes pasado?", "¿has ido ya a ese restaurante que abrieron el mes pasado?"],
+      "hint": "Perfekti + relatiivilause (olemassa oleva = indikatiivi).",
+      "explanation": "Has estado/ido: perfekti. Que abrieron: indikatiivi (ravintola on olemassa, tunnettu)."
+    },
+    {
+      "type": "translation",
+      "question": "Tein sen sinun takiasi, en rahan takia.",
+      "answer": ["lo hice por ti, no por dinero", "lo hice por ti, no por el dinero"],
+      "hint": "Por = syy/motiivi. Kaksi 'por'-a.",
+      "explanation": "Por ti (sinun vuoksesi) + por dinero (rahan takia). Lo hice = indefinido."
+    },
+    {
+      "type": "translation",
+      "question": "Olen puhunut hänen kanssaan, mutta hän ei ymmärtänyt, mitä hänelle selitettiin.",
+      "answer": ["he hablado con él/ella, pero no entendió lo que le explicaron", "he hablado con él, pero no entendió lo que le explicaron"],
+      "hint": "Perfekti + indefinido. Lo que = se mitä. Selitettiin = selitytti passiivi.",
+      "explanation": "He hablado (perfekti, nykyhetkeen liittyvä). No entendió (indefinido, spesifi tapahtuma). Lo que le explicaron = se mitä hänelle selitettiin."
+    },
+    {
+      "type": "translation",
+      "question": "Neuvoisin sinua puhumaan hänen kanssaan ennen kuin hän saa tietää muilta.",
+      "answer": ["te aconsejaría hablar con él antes de que lo sepa por otros", "te recomendaría que hablaras con él antes de que lo sepa por otros"],
+      "hint": "Konditionaali (neuvo) + antes de que + subjunktiivi.",
+      "explanation": "Te aconsejaría = konditionaali (kohteliaisuus). Antes de que lo sepa = antes de que + subjunktiivi."
+    },
+    {
+      "type": "translation",
+      "question": "Hän on opiskellut espanjaa kolme vuotta, mutta hän ei edelleenkään osaa subjunktiivia.",
+      "answer": ["lleva tres años estudiando español, pero todavía no sabe el subjuntivo", "lleva tres años estudiando español pero todavía no domina el subjuntivo"],
+      "hint": "Llevar + gerundio. Todavía no = vielä ei.",
+      "explanation": "Lleva tres años estudiando = on opiskellut jo 3 vuotta. Todavía no sabe = ei vielä osaa."
+    },
+    {
+      "type": "translation",
+      "question": "Minulla on auto, jonka omistaja asuu Tukholmassa.",
+      "answer": ["tengo un coche cuyo dueño vive en estocolmo", "tengo un coche cuyo propietario vive en estocolmo"],
+      "hint": "Cuyo = jonka (omistus). Dueño/propietario = omistaja.",
+      "explanation": "Cuyo dueño = jonka omistaja. Cuyo taipuu pääsanan mukaan: dueño = maskuliini → cuyo."
+    },
+    {
+      "type": "translation",
+      "question": "Ei ole yhtään ravintolaa tässä lähellä, joka olisi auki tähän aikaan.",
+      "answer": ["no hay ningún restaurante por aquí que esté abierto a estas horas", "no hay ningún restaurante cerca que esté abierto a estas horas"],
+      "hint": "No hay ningún + subjunktiivi (olematon korrelaatti).",
+      "explanation": "No hay ningún restaurante que + subjunktiivi: olematon korrelaatti → esté (estar, subjunktiivi)."
+    },
+    {
+      "type": "translation",
+      "question": "Jos olisin tiennyt, että hän oli sairas, olisin käynyt hänen luonaan.",
+      "answer": ["si hubiera sabido que estaba enfermo, le habría visitado", "si hubiera sabido que estaba enferma, la habría visitado"],
+      "hint": "Tyyppi 3: si + pluskvamperfektin subjunktiivi, konditionaalin perfekti.",
+      "explanation": "Tyyppi 3 (menneisyyden hypoteesi): si hubiera sabido = jos olisin tiennyt. Le habría visitado = olisin käynyt."
+    },
+    {
+      "type": "translation",
+      "question": "Kiitos kaikesta, mitä olet tehnyt minulle.",
+      "answer": ["gracias por todo lo que has hecho por mí", "gracias por todo lo que has hecho para mí"],
+      "hint": "Gracias por + lo que = kiitos siitä mitä. Por mí = minulle/minun puolestani.",
+      "explanation": "Gracias por (kiitos jostakin). Lo que has hecho = se mitä olet tehnyt. Por mí = minun puolestani."
+    },
+    {
+      "type": "translation",
+      "question": "Vaikka olisi rahaa, en ostaisi tuota taloa.",
+      "answer": ["aunque tuviera dinero, no compraría esa casa", "aunque tenga dinero, no compraría esa casa"],
+      "hint": "Aunque + subjunktiivi (hypoteettinen) tai indikatiivi (tosiasiallinen).",
+      "explanation": "Aunque + subjunktiivi = vaikka (hypoteettisesti). Tuviera = imperfektin subjunktiivi."
+    }
+  ]
+}

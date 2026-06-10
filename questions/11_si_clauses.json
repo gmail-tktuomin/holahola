@@ -1,0 +1,149 @@
+{
+  "title": "Si-lauseet",
+  "subtitle": "Konditionaalilauseet tyypeittäin",
+  "level": "B2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Si ___ mañana, nos quedaremos en casa. (llover)",
+      "answer": "llueve",
+      "explanation": "Tyyppi 1 (todennäköinen): si + preesens, futuuri/preesens. Si-lauseessa EI futuuria."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si yo ___ tú, aceptaría la oferta. (ser)",
+      "answer": "fuera",
+      "explanation": "Tyyppi 2 (hypoteettinen): si + imperfektin subjunktiivi. Ser → fuera."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si ___ coche, podríamos ir a la montaña. (tener, nosotros)",
+      "answer": "tuviéramos",
+      "explanation": "Tyyppi 2: tener → indefinido ellos: tuvieron → tuviera/tuviéramos."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si terminas pronto, ___ venir con nosotros. (poder, tú)",
+      "answer": ["puedes", "podrás"],
+      "hint": "Tyyppi 1: si + preesens → preesens tai futuuri",
+      "explanation": "Tyyppi 1: molemmat oikein — puedes (preesens) tai podrás (futuuri)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ si te tocara la lotería? (hacer, tú)",
+      "answer": "harías",
+      "explanation": "Tyyppi 2: tocara = imperfektin subjunktiivi → konditionaali. Hacer → har- + ías."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si ___ mejor español, buscaría trabajo en Barcelona. (hablar, yo)",
+      "options": ["hablo", "hablaré", "hablara"],
+      "answer": "hablara",
+      "explanation": "Tyyppi 2: konditionaali päälauseessa → si + imperfektin subjunktiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si hace buen tiempo mañana, ___.",
+      "options": ["iremos a la playa", "iríamos a la playa", "fuéramos a la playa"],
+      "answer": "iremos a la playa",
+      "explanation": "Tyyppi 1: si + preesens → futuuri. Todennäköinen tilanne."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si ___ más tiempo, aprendería a tocar la guitarra. (tener, yo)",
+      "options": ["tengo", "tendré", "tuviera"],
+      "answer": "tuviera",
+      "explanation": "Tyyppi 2: päälauseessa konditionaali → si-lauseessa imperfektin subjunktiivi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si pudiera elegir, ___ en España. (vivir, yo)",
+      "answer": "viviría",
+      "explanation": "Pudiera = poder, imperfektin subjunktiivi → konditionaali: viviría."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Qué harías si tu jefe te ___? (despedir)",
+      "options": ["despide", "despedirá", "despidiera"],
+      "answer": "despidiera",
+      "explanation": "Tyyppi 2: 'harías' → si + imperfektin subjunktiivi. Despedir → despidiera."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si me ___ con el trabajo, lo terminaré antes. (ayudar, tú)",
+      "answer": "ayudas",
+      "explanation": "Tyyppi 1: si + preesens → futuuri. Todennäköinen ehto."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si ___ más dinero, viajaría por todo el mundo. (tener, yo)",
+      "answer": "tuviera",
+      "explanation": "Tyyppi 2: hypoteettinen. Tener → tuviera (imperfektin subjunktiivi)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si tienes fiebre, ___.",
+      "options": ["ve al médico", "fueras al médico", "irías al médico"],
+      "answer": "ve al médico",
+      "explanation": "Tyyppi 1: si + preesens → käsky tai preesens. Ve = epäsäännöllinen tú-käsky (ir)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ tú si te hablasen así? (sentir)",
+      "answer": "sentirías",
+      "explanation": "Tyyppi 2: hablasen (imperfektin subjunktiivi) → konditionaali: sentirías."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si ___ las instrucciones, no habrías cometido ese error.",
+      "options": ["lees", "leyeras", "hubieras leído"],
+      "answer": "hubieras leído",
+      "explanation": "Tyyppi 3 (menneisyyden hypoteesi): si + pluskvamperfektin subjunktiivi, konditionaalin perfekti. 'Jos olisit lukenut...' (mutta et lukenut)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si ___ que llegarías tarde, te habría esperado. (saber, yo)",
+      "answer": "hubiera sabido",
+      "explanation": "Tyyppi 3: menneisyyden hypoteesi. Si + pluskvamperfektin subjunktiivi (hubiera + sabido)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si no ___ tanto, no estarías tan cansado.",
+      "options": ["trabajas", "trabajaras", "trabajarás"],
+      "answer": "trabajaras",
+      "explanation": "Tyyppi 2: nyt hypoteettisesti — jos et työskentelisi niin paljon (mutta työskentelet)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si ___ en mi lugar, ¿qué harías? (estar, tú)",
+      "answer": "estuvieras",
+      "explanation": "Tyyppi 2: estar → estuviera. Imperfektin subjunktiivi (indefinido ellos: estuvieron → estuviera)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cambiarías de trabajo si te ___ más dinero?",
+      "options": ["ofrecen", "ofrecieran", "ofrecerán"],
+      "answer": "ofrecieran",
+      "explanation": "Tyyppi 2: cambiarías (konditionaali) → si + imperfektin subjunktiivi. Ofrecer → ofrecieran."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Si el tiempo ___ bueno mañana, vamos a la playa. (hacer, impersonal)",
+      "answer": "hace",
+      "explanation": "Tyyppi 1: si + preesens → preesens/futuuri. Si hace buen tiempo = jos säätä on hyvä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si ___ hablar chino, conseguiría ese trabajo fácilmente.",
+      "options": ["sé", "supiera", "sabré"],
+      "answer": "supiera",
+      "explanation": "Tyyppi 2: hipoteettinen — jos osaisin. Saber → supiera (epäsäännöllinen)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ de diferente si pudieras volver al pasado? (hacer, tú)",
+      "answer": "harías",
+      "explanation": "Tyyppi 2: pudieras (imperfektin subjunktiivi) → konditionaali: harías."
+    }
+  ]
+}
