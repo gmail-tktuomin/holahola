@@ -7,6 +7,7 @@ app = Flask(__name__)
 app.secret_key = 'hablamos-espanja-2024'
 
 QUESTIONS_DIR = Path('questions')
+VOCAB_DIR = Path('vocabulary')
 PROGRESS_FILE = Path('progress.json')
 
 
@@ -146,6 +147,72 @@ def complete(topic_id):
 
     return render_template('complete.html',
         topic=topic, score=score, total=total, answers=answers)
+
+
+def list_decks():
+    decks = []
+    for f in sorted(VOCAB_DIR.glob('*.json')):
+        data = json.loads(f.read_text(encoding='utf-8'))
+        decks.append({
+            'id': f.stem,
+            'title': data['title'],
+            'subtitle': data['subtitle'],
+            'icon': data.get('icon', '📚'),
+            'total': len(data['words']),
+        })
+    return decks
+
+
+def load_deck(deck_id):
+    data = json.loads((VOCAB_DIR / f'{deck_id}.json').read_text(encoding='utf-8'))
+    return data
+
+
+@app.route('/flashcards')
+def flashcards():
+    decks = list_decks()
+    progress = load_progress()
+    for d in decks:
+        dp = progress.get(f'flash_{d["id"]}', {})
+        d['known'] = dp.get('known', 0)
+        d['pct'] = round(dp.get('known', 0) / d['total'] * 100) if d['total'] else 0
+    return render_template('flashcards.html', decks=decks)
+
+
+@app.route('/flashcards/<deck_id>')
+def flashcard_study(deck_id):
+    deck = load_deck(deck_id)
+    progress = load_progress()
+    dp = progress.get(f'flash_{deck_id}', {})
+    known_indices = set(dp.get('known_indices', []))
+    return render_template('flashcard_study.html', deck=deck, known_indices=known_indices)
+
+
+@app.route('/flashcards/<deck_id>/mark', methods=['POST'])
+def flashcard_mark(deck_id):
+    idx = int(request.form.get('idx', 0))
+    known = request.form.get('known') == '1'
+    progress = load_progress()
+    key = f'flash_{deck_id}'
+    dp = progress.get(key, {'known_indices': []})
+    known_indices = set(dp.get('known_indices', []))
+    if known:
+        known_indices.add(idx)
+    else:
+        known_indices.discard(idx)
+    dp['known_indices'] = list(known_indices)
+    dp['known'] = len(known_indices)
+    progress[key] = dp
+    save_progress(progress)
+    return ('', 204)
+
+
+@app.route('/flashcards/<deck_id>/reset', methods=['POST'])
+def flashcard_reset(deck_id):
+    progress = load_progress()
+    progress.pop(f'flash_{deck_id}', None)
+    save_progress(progress)
+    return redirect(url_for('flashcard_study', deck_id=deck_id))
 
 
 if __name__ == '__main__':

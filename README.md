@@ -1,16 +1,16 @@
-# 🇪🇸 Hablamos — Spanish Grammar Game
+# 🇪🇸 Hablamos — Spanish Learning Game
 
-A web-based Spanish learning game covering grammar from A2 to B2 level. Built with Flask, playable in the browser, progress saved locally.
+Web-based Spanish learning app for Finnish speakers, covering grammar A2→B2 and vocabulary with flashcards. Built with Flask, runs locally, progress saved automatically.
 
 ## Features
 
-- **302 questions** across 13 grammar topics
+- **Grammar game** — 302 questions across 13 topics, each with a teaching section before the quiz
+- **Vocabulary flashcards** — Finnish → Spanish, 10 themed decks with ~30 words each
 - Three question types: multiple choice, fill-in-the-blank, translation
 - Finnish explanations for every wrong answer
-- Progress tracking saved to `progress.json` between sessions
-- Dark Spanish-themed UI
+- Progress tracked per topic and per flashcard deck
 
-## Topics
+## Grammar topics
 
 | # | Topic | Level |
 |---|---|---|
@@ -28,18 +28,33 @@ A web-based Spanish learning game covering grammar from A2 to B2 level. Built wi
 | 12 | Gerundi & verbiperifraasit | B2 |
 | 13 | Kokoava loppuharjoitus | B2 |
 
+## Vocabulary decks
+
+| # | Aihe |
+|---|---|
+| 1 | Perussanat ja fraasit |
+| 2 | Ruoka ja juoma |
+| 3 | Perhe ja ihmiset |
+| 4 | Koti ja asuminen |
+| 5 | Työ ja opiskelu |
+| 6 | Aika ja kalentteri |
+| 7 | Luonto ja sää |
+| 8 | Liikenne ja matkailu |
+| 9 | Terveys ja keho |
+| 10 | Adjektiivit |
+
 ## Setup
 
 ```bash
 pip install flask
-python app.py
+/usr/bin/python3 app.py
 ```
 
 Open [http://localhost:8080](http://localhost:8080)
 
 ## Adding questions
 
-Each topic is a JSON file in `questions/`. Add objects to the `questions` array:
+Each grammar topic is a JSON file in `questions/`. Add to the `questions` array:
 
 ```json
 {
@@ -51,4 +66,10 @@ Each topic is a JSON file in `questions/`. Add objects to the `questions` array:
 }
 ```
 
-Types: `multiple_choice`, `fill_blank`, `translation`. The `answer` field accepts a string or a list of accepted strings.
+## Adding vocabulary
+
+Each deck is a JSON file in `vocabulary/`. Add to the `words` array:
+
+```json
+{ "fi": "koira", "es": "el perro" }
+```

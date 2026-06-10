@@ -2,9 +2,12 @@
 {% block title %}Hablamos — Aiheet{% endblock %}
 {% block content %}
 
-<div style="margin-bottom: 2rem;">
-    <h1 style="margin-bottom: 0.4rem;">¡Hola! 👋</h1>
-    <p class="text-muted">Valitse aihe ja ala harjoitella. Edistymisesi tallentuu automaattisesti.</p>
+<div style="margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+    <div>
+        <h1 style="margin-bottom: 0.4rem;">¡Hola! 👋</h1>
+        <p class="text-muted">Valitse aihe ja ala harjoitella. Edistymisesi tallentuu automaattisesti.</p>
+    </div>
+    <a href="/flashcards" class="btn btn-gold">🃏 Sanakortit</a>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem;">

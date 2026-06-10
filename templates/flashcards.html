@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}Sanakortit — Hablamos{% endblock %}
+{% block content %}
+<div style="margin-bottom: 2rem;">
+    <a href="/" class="btn btn-outline" style="margin-bottom: 1.2rem; display: inline-block;">← Takaisin</a>
+    <h1>🃏 Sanakortit</h1>
+    <p class="text-muted" style="margin-top: 0.5rem;">Suomi → Espanja. Valitse aihepiiri ja aloita harjoittelu.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem;">
+{% for deck in decks %}
+<a href="/flashcards/{{ deck.id }}" style="text-decoration: none; color: inherit;">
+    <div class="card" style="transition: border-color 0.2s, transform 0.15s; cursor: pointer;"
+         onmouseover="this.style.borderColor='var(--red)'; this.style.transform='translateY(-2px)'"
+         onmouseout="this.style.borderColor='var(--border)'; this.style.transform='translateY(0)'">
+        <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">{{ deck.icon }}</div>
+        <h2 style="font-size: 1.1rem; margin-bottom: 0.25rem;">{{ deck.title }}</h2>
+        <p class="text-muted" style="font-size: 0.85rem; margin-bottom: 1rem;">{{ deck.subtitle }}</p>
+
+        <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.5rem;">
+            <span>{{ deck.total }} sanaa</span>
+            <span class="text-gold">{{ deck.known }} / {{ deck.total }} osattu</span>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ deck.pct }}%"></div>
+        </div>
+        {% if deck.pct == 100 %}
+        <div style="margin-top: 0.6rem;">
+            <span class="badge badge-done">✓ Opittu</span>
+        </div>
+        {% endif %}
+    </div>
+</a>
+{% endfor %}
+</div>
+{% endblock %}
