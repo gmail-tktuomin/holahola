@@ -27,17 +27,25 @@ def load_topic(topic_id):
     return data
 
 
+LEVEL_ORDER = {'A1': 0, 'A2': 1, 'B1': 2, 'B1–B2': 3, 'B2': 4}
+
+
 def list_topics():
     topics = []
-    for f in sorted(QUESTIONS_DIR.glob('*.json')):
+    for f in QUESTIONS_DIR.glob('*.json'):
         data = json.loads(f.read_text(encoding='utf-8'))
+        level = data.get('level', 'B1')
         topics.append({
             'id': f.stem,
             'title': data['title'],
             'subtitle': data['subtitle'],
-            'level': data.get('level', 'B1'),
+            'level': level,
             'total': len(data['questions']),
+            '_sort': (LEVEL_ORDER.get(level, 99), f.stem),
         })
+    topics.sort(key=lambda t: t['_sort'])
+    for t in topics:
+        del t['_sort']
     return topics
 
 

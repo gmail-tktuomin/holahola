@@ -1,0 +1,153 @@
+{
+  "title": "Adjektiivit ja kongruenssi",
+  "subtitle": "Adjektiivit taipuvat substantiivin suvun ja luvun mukaan",
+  "level": "A1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "El libro es muy ___. (interesante)",
+      "answer": "interesante",
+      "explanation": "Interesante on sama maskuliinille ja feminiinille (päättyy -e)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La casa es ___. (grande)",
+      "answer": "grande",
+      "explanation": "Grande ei muutu suvun mukaan. Maskuliini ja feminiini sama."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El gato es ___. (negro)",
+      "answer": "negro",
+      "explanation": "Negro → maskuliini yksikkö: negro. Feminiini: negra."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La mochila es ___. (rojo)",
+      "answer": "roja",
+      "explanation": "Rojo feminiini: roja. Mochila on feminiini → roja."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los coches son ___.",
+      "options": ["rápidos", "rápido", "rápidas"],
+      "answer": "rápidos",
+      "explanation": "Coches = maskuliini monikko → rápidos."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Las flores son ___. (blanco → oikea muoto)",
+      "answer": "blancas",
+      "explanation": "Flores = feminiini monikko → blancas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mi amiga es muy ___.",
+      "options": ["simpática", "simpático", "simpáticos"],
+      "answer": "simpática",
+      "explanation": "Amiga on feminiini → simpática."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El profesor es ___. (bueno — ennen substantiivia muuttuu!)",
+      "answer": "bueno",
+      "explanation": "Tässä adjektiivi on predikatiivina (verbin jälkeen) → bueno. Jos olisi ennen substantiivia: 'un buen profesor'."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Es un ___ día. (bueno — adjektiivi ennen maskuliinia)",
+      "options": ["buen", "bueno", "buena"],
+      "answer": "buen",
+      "explanation": "Bueno/malo lyhenevät maskuliini substantiivin EDELLÄ: buen día, mal tiempo."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Tengo una ___ idea. (bueno → oikea muoto)",
+      "answer": "buena",
+      "explanation": "Buena = feminiini. Ennen feminiiniä ei lyhenny: una buena idea."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Son unos chicos ___.",
+      "options": ["inteligentes", "inteligente", "inteligenta"],
+      "answer": "inteligentes",
+      "explanation": "Inteligente monikko: inteligentes (lisätään -s). Sama maskuliinille ja feminiinille."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La ciudad es muy ___. (grande → lyhyt muoto ennen substantiivia?)",
+      "answer": "grande",
+      "explanation": "Tässä adjektiivi on predikatiivi (es muy grande) → muoto ei muutu. Gran käytetään vain ENNEN substantiivia: 'una gran ciudad'."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Es una ___ ciudad. (grande ennen feminiiniä)",
+      "options": ["gran", "grande", "grands"],
+      "answer": "gran",
+      "explanation": "Grande → gran ennen mitä tahansa substantiivia (maskuliini tai feminiini): gran ciudad, gran hombre."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Los estudiantes son muy ___. (trabajador → oikea muoto)",
+      "answer": "trabajadores",
+      "explanation": "Trabajador monikko: lisätään -es → trabajadores. Päättyy konsonanttiin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Mi hermana es ___.",
+      "options": ["alta", "alto", "altas"],
+      "answer": "alta",
+      "explanation": "Hermana on feminiini → alta."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Los perros son ___. (pequeño → oikea muoto)",
+      "answer": "pequeños",
+      "explanation": "Pequeño maskuliini monikko: pequeños."
+    }
+  ],
+  "grammar": {
+    "intro": "Espanjassa adjektiivit sopeutuvat (kongruoivat) substantiivin sukuun ja lukuun. Toisin kuin suomessa, espanjassa adjektiivi yleensä tulee substantiivin JÄLKEEN (el coche rojo), mutta jotkut adjektiivit voivat tulla ennen.",
+    "sections": [
+      {
+        "title": "Adjektiivien muodostus",
+        "explanation": "Adjektiivit jaetaan kahteen ryhmään: ne joilla on 4 muotoa (-o/-a/-os/-as) ja ne joilla on 2 muotoa (-e tai konsonantti → sama mask. ja fem.).",
+        "table": {
+          "headers": ["", "Mask. yks.", "Fem. yks.", "Mask. mon.", "Fem. mon."],
+          "rows": [
+            ["4-muotoiset", "rojo", "roja", "rojos", "rojas"],
+            ["2-muotoiset (-e)", "grande", "grande", "grandes", "grandes"],
+            ["2-muotoiset (kons.)", "fácil", "fácil", "fáciles", "fáciles"]
+          ]
+        },
+        "examples": [
+          {"es": "un coche rojo / una moto roja", "fi": "punainen auto / punainen mopo"},
+          {"es": "un libro interesante / una película interesante", "fi": "mielenkiintoinen kirja / elokuva"}
+        ]
+      },
+      {
+        "title": "Adjektiivin sijainti",
+        "explanation": "Espanjassa adjektiivi tulee yleensä substantiivin JÄLKEEN. Ennen substantiivia tulevia adjektiiveja on vain muutama erityisryhmä.",
+        "examples": [
+          {"es": "el coche rojo (adjektiivi jälkeen — normaali)", "fi": "punainen auto"},
+          {"es": "un buen amigo (bueno ennen mask.)", "fi": "hyvä ystävä"},
+          {"es": "una gran ciudad (grande → gran ennen substantiivia)", "fi": "suuri kaupunki"}
+        ]
+      },
+      {
+        "title": "Epäsäännölliset: bueno, malo, grande",
+        "explanation": "Nämä kolme lyhenevät maskuliinin (bueno/malo) tai kaikkien (grande) edellä:",
+        "table": {
+          "headers": ["Muoto", "Käyttö", "Esimerkki"],
+          "rows": [
+            ["bueno → buen", "mask. substantiivin edellä", "un buen día"],
+            ["malo → mal", "mask. substantiivin edellä", "un mal tiempo"],
+            ["grande → gran", "kaikkien substantiivien edellä", "una gran idea"]
+          ]
+        },
+        "examples": []
+      }
+    ],
+    "tip": "Muista: adjektiivi seuraa substantiivia ja muuttaa muotoaan! Opettele parit: rojo/roja, alto/alta, bueno/buena. Adjektiivit joilla on -e tai konsonantti lopussa ovat helpompia — yksi muoto molemmille suvuille."
+  }
+}

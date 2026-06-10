@@ -1,0 +1,156 @@
+{
+  "title": "Refleksiiviset verbit",
+  "subtitle": "Llamarse, levantarse, vestirse ja muut reflexiivos",
+  "level": "A2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ María. (llamarse)",
+      "answer": "me llamo",
+      "explanation": "Llamarse yo: me llamo. Me/te/se/nos/os/se ovat refleksiivipronominit."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cómo ___ tú? (llamarse)",
+      "answer": "te llamas",
+      "explanation": "Llamarse tú: te llamas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ a las siete. (levantarse)",
+      "answer": "se levanta",
+      "explanation": "Levantarse ella: se levanta. Pronomini ennen verbiä (tai liitettynä infinitiiviin)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ muy tarde los domingos. (acostarse) — o→ue",
+      "answer": "nos acostamos",
+      "explanation": "Acostarse nosotros: nos acostamos. Huom: nosotros-muodossa ei vokaalinvaihtoa."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿A qué hora ___ vosotros? (despertarse) — e→ie",
+      "answer": "os despertáis",
+      "explanation": "Despertarse vosotros: os despertáis. Vosotros säilyttää vartalovokaalin."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los niños ___ rápido. (vestirse) — e→i",
+      "options": ["se visten", "se veste", "se visten"],
+      "answer": "se visten",
+      "explanation": "Vestirse e→i, ellos: se visten."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ los dientes dos veces al día. (lavarse)",
+      "answer": "me lavo",
+      "explanation": "Lavarse yo: me lavo. 'Me lavo los dientes' = harjan hampaani (kirjaimellisesti: pesen hampaani minulle)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Tú ___ antes de dormir? (ducharse)",
+      "answer": "te duchas",
+      "explanation": "Ducharse tú: te duchas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quiero ___ ahora. (sentarse) — infinitiivi + pronomini",
+      "options": ["sentarme", "me sentar", "sentar me"],
+      "answer": "sentarme",
+      "explanation": "Infinitiiviin liitetään pronomini loppuun: sentarme, sentarte, sentarse..."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Está ___ en el baño. (ducharse — gerundi + pronomini)",
+      "answer": ["duchándose", "se está duchando"],
+      "hint": "Gerundiin liitetään pronomini loppuun: duchando + se",
+      "explanation": "Gerundiin liitetään pronomini loppuun: duchándose. Myös: se está duchando."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Por qué no ___ más temprano? (acostarse, tú)",
+      "options": ["te acuestas", "te acostas", "se acuestas"],
+      "answer": "te acuestas",
+      "explanation": "Acostarse tú: o→ue → te acuestas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ muy contenta cuando habla con él. (ponerse)",
+      "answer": "se pone",
+      "explanation": "Ponerse = tulla jollakin tavalla, muuttua. Se pone contenta = tulee iloiseksi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Nos ___ mucho cuando estamos cansados. (quejarse)",
+      "options": ["nos quejamos", "se quejamos", "quejamos"],
+      "answer": "nos quejamos",
+      "explanation": "Quejarse nosotros: nos quejamos."
+    },
+    {
+      "type": "fill_blank",
+      "question": "___ tranquilo, todo va a salir bien. (calmarse — käskymuoto tú)",
+      "answer": "Cálmate",
+      "explanation": "Refleksiiviset verbit käskymuodossa: cálma + te = cálmate. Pronomini liitetään loppuun."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ellos ___ mucho entre sí. (parecerse)",
+      "answer": "se parecen",
+      "explanation": "Parecerse = muistuttaa toisiaan. Se parecen = he muistuttavat toisiaan."
+    }
+  ],
+  "grammar": {
+    "intro": "Refleksiiviset verbit (verbos reflexivos) ovat verbejä, joissa toiminta kohdistuu tekijään itseensä. Niillä on refleksiivipronomini (me/te/se/nos/os/se), joka lisätään tavallisen taivutuksen eteen — tai infinitiiviin/gerundiin liitettynä loppuun.",
+    "sections": [
+      {
+        "title": "Refleksiivipronominit",
+        "explanation": "Pronomini sopeutuu persoonaan ja tulee ENNEN taipunutta verbiä (tai liitetään infinitiiviin/gerundiin lopputuun).",
+        "table": {
+          "headers": ["Pronomini", "Refleksiivi", "Esimerkki (levantarse)"],
+          "rows": [
+            ["yo", "me", "me levanto"],
+            ["tú", "te", "te levantas"],
+            ["él/ella/usted", "se", "se levanta"],
+            ["nosotros", "nos", "nos levantamos"],
+            ["vosotros", "os", "os levantáis"],
+            ["ellos/ustedes", "se", "se levantan"]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Yleisimmät refleksiiviset verbit",
+        "explanation": "Useimmat arkirutiiniin liittyvät verbit ovat refleksiivisiä espanjassa.",
+        "table": {
+          "headers": ["Verbi", "Merkitys"],
+          "rows": [
+            ["llamarse", "olla nimeltään"],
+            ["levantarse", "nousta ylös"],
+            ["acostarse (o→ue)", "mennä nukkumaan"],
+            ["despertarse (e→ie)", "herätä"],
+            ["ducharse", "käydä suihkussa"],
+            ["vestirse (e→i)", "pukeutua"],
+            ["lavarse", "pestä itsensä"],
+            ["sentarse (e→ie)", "istua alas"],
+            ["ponerse", "pukea päälle / tulla jollakin tavalla"],
+            ["quedarse", "jäädä"]
+          ]
+        },
+        "examples": [
+          {"es": "Me despierto a las siete y me ducho.", "fi": "Herään seitsemältä ja käyn suihkussa."},
+          {"es": "¿A qué hora te acuestas?", "fi": "Mihin aikaan menet nukkumaan?"}
+        ]
+      },
+      {
+        "title": "Pronominin sijainti",
+        "explanation": "Taipuneen verbin EDELLÄ tai infinitiiviin/gerundiin LOPPUTUUN liitettynä — kumpikin on oikein.",
+        "examples": [
+          {"es": "Me quiero duchar. / Quiero ducharme.", "fi": "Haluan käydä suihkussa."},
+          {"es": "Me estoy duchando. / Estoy duchándome.", "fi": "Käyn parhaillaan suihkussa."},
+          {"es": "¡Siéntate! / ¡Cálmate!", "fi": "Istu alas! / Rauhoitu! (käsky)"}
+        ]
+      }
+    ],
+    "tip": "Muista: pronomini sopeutuu AINA persoonaan. 'Se levanta' voi tarkoittaa hän/se/te (usted) — konteksti ratkaisee. Suomessa refleksiivisuus ilmaistaan 'itsensä'-rakenteella tai verbin merkityksellä."
+  }
+}

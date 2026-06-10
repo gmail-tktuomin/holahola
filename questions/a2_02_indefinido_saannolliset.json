@@ -1,0 +1,160 @@
+{
+  "title": "Indefinido: säännölliset verbit",
+  "subtitle": "Yksinkertainen mennyt aikamuoto — tapahtumat ja teot",
+  "level": "A2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Ayer yo ___ al cine. (ir — epäsäännöllinen!)",
+      "answer": "fui",
+      "explanation": "Ir ja ser jaetaan samat indefinido-muodot: fui, fuiste, fue, fuimos, fuisteis, fueron."
+    },
+    {
+      "type": "fill_blank",
+      "question": "El año pasado nosotros ___ en España. (estar — epäsäännöllinen)",
+      "answer": "estuvimos",
+      "explanation": "Estar indefinido: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Tú ___ la película anoche? (ver)",
+      "answer": "viste",
+      "explanation": "Ver indefinido: vi, viste, vio, vimos, visteis, vieron. Ei aksentteja."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ una carta ayer. (escribir)",
+      "answer": "escribió",
+      "explanation": "-ir verbit säännöllinen indefinido: escribí, escribiste, escribió, escribimos, escribisteis, escribieron."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ mucho en la fiesta. (bailar)",
+      "answer": "bailamos",
+      "explanation": "-ar verbit indefinido nosotros: -amos (sama kuin preesens! Konteksti ratkaisee)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ tú ayer? (comer)",
+      "answer": "comiste",
+      "explanation": "-er verbit indefinido tú: -iste. Comer → comiste."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ellos ___ el examen la semana pasada. (hacer — epäsäännöllinen)",
+      "options": ["hicieron", "hacieron", "hizieron"],
+      "answer": "hicieron",
+      "explanation": "Hacer indefinido: hice, hiciste, hizo, hicimos, hicisteis, hicieron. Huom: hizo (ei hice)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ con mis amigos el fin de semana. (salir)",
+      "answer": "salí",
+      "explanation": "-ir verbit indefinido yo: -í. Salir → salí."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cuándo ___ tú a España? (llegar)",
+      "answer": "llegaste",
+      "explanation": "-ar verbit indefinido tú: -aste. Llegar → llegaste."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El año pasado ___ mucho. (llover — epäpers.)",
+      "options": ["llovió", "llovó", "llovió"],
+      "answer": "llovió",
+      "explanation": "Llover on epäpersoonallinen, käytetään vain 3. persoonassa: llovió."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Vosotros ___ muy tarde ayer. (volver)",
+      "answer": "volvisteis",
+      "explanation": "-er verbit indefinido vosotros: -isteis. Volver → volvisteis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ un regalo para mi madre. (comprar)",
+      "answer": "compré",
+      "explanation": "-ar yo indefinido: -é. Comprar → compré."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Quién ___ esa canción? (cantar, él)",
+      "options": ["cantó", "cantó", "canto"],
+      "answer": "cantó",
+      "explanation": "-ar él indefinido: -ó (aksentti!). Canto (yo preesens) vs cantó (él indefinido)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ la verdad. (decir — epäsäännöllinen)",
+      "answer": "dijo",
+      "explanation": "Decir indefinido: dije, dijiste, dijo, dijimos, dijisteis, dijeron."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ a las diez. (llegar)",
+      "answer": "llegamos",
+      "explanation": "-ar nosotros indefinido: -amos (huom: sama kuin preesens — aika tai konteksti selventää)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ tú a Juan ayer? (ver)",
+      "options": ["Viste", "Vió", "Vi"],
+      "answer": "Viste",
+      "explanation": "Ver tú indefinido: viste. Ver on lyhyt mutta säännöllinen -er-tyypin mukaan (paitsi ei aksentteja)."
+    }
+  ],
+  "grammar": {
+    "intro": "Indefinido (pretérito indefinido tai pretérito perfecto simple) on espanjan yksinkertainen mennyt aikamuoto. Se kertoo menneistä tapahtumista, jotka ovat päättyneet ja joihin liittyy selkeä ajankohta tai määrä. B1-kurssissa käsitellään tarkemmin indefinidon ja imperfekton ero.",
+    "sections": [
+      {
+        "title": "Säännölliset päätteet",
+        "explanation": "Säännölliset indefinido-päätteet:",
+        "table": {
+          "headers": ["Pronomini", "-ar (hablar)", "-er (comer)", "-ir (vivir)"],
+          "rows": [
+            ["yo", "hablé", "comí", "viví"],
+            ["tú", "hablaste", "comiste", "viviste"],
+            ["él/ella", "habló", "comió", "vivió"],
+            ["nosotros", "hablamos", "comimos", "vivimos"],
+            ["vosotros", "hablasteis", "comisteis", "vivisteis"],
+            ["ellos", "hablaron", "comieron", "vivieron"]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Tärkeimmät epäsäännölliset",
+        "explanation": "Nämä on opeteltava ulkoa. Epäsäännöllisillä on omat vartalot mutta samat päätteet (-e, -iste, -o, -imos, -isteis, -ieron) — ja niihin EI tule aksentteja.",
+        "table": {
+          "headers": ["Infinitiivi", "yo", "él/ella", "ellos"],
+          "rows": [
+            ["ser / ir", "fui", "fue", "fueron"],
+            ["tener", "tuve", "tuvo", "tuvieron"],
+            ["estar", "estuve", "estuvo", "estuvieron"],
+            ["hacer", "hice", "hizo", "hicieron"],
+            ["poder", "pude", "pudo", "pudieron"],
+            ["saber", "supe", "supo", "supieron"],
+            ["decir", "dije", "dijo", "dijeron"],
+            ["venir", "vine", "vino", "vinieron"]
+          ]
+        },
+        "examples": [
+          {"es": "Ayer fui al médico.", "fi": "Eilen menin lääkärille."},
+          {"es": "¿Qué hiciste el fin de semana?", "fi": "Mitä teit viikonloppuna?"}
+        ]
+      },
+      {
+        "title": "Tyypilliset ajanilmaisut indefinidon kanssa",
+        "explanation": "Nämä sanat viittaavat menneisyyteen ja esiintyvät usein indefinidon kanssa:",
+        "examples": [
+          {"es": "ayer, anteayer", "fi": "eilen, toissapäivänä"},
+          {"es": "el año pasado, el mes pasado", "fi": "viime vuonna, viime kuussa"},
+          {"es": "hace dos días / un año", "fi": "kaksi päivää sitten / vuosi sitten"},
+          {"es": "en 2010, el lunes", "fi": "vuonna 2010, maanantaina"}
+        ]
+      }
+    ],
+    "tip": "Aksentit ovat tärkeitä: habló (hän puhui) ≠ hablo (minä puhun). Muista: ser ja ir jakavat samat indefinido-muodot — fui voi tarkoittaa 'olin' tai 'menin', konteksti ratkaisee."
+  }
+}

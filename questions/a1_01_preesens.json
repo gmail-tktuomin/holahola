@@ -1,0 +1,176 @@
+{
+  "title": "Preesens: säännölliset verbit",
+  "subtitle": "Preesensin taivutus ja yleisimmät epäsäännölliset",
+  "level": "A1",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ en Madrid. (vivir)",
+      "answer": "vivo",
+      "explanation": "-ir verbit: vivo, vives, vive, vivimos, vivís, viven."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ mucho café. (tomar)",
+      "answer": "toma",
+      "explanation": "-ar verbit: tomo, tomas, toma, tomamos, tomáis, toman."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ español. (aprender)",
+      "answer": "aprendemos",
+      "explanation": "-er verbit: aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Vosotros ___ mucho. (trabajar)",
+      "answer": "trabajáis",
+      "explanation": "Vosotros-muoto -ar: -áis. Trabajar → trabajáis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ellos ___ en un restaurante. (comer)",
+      "answer": "comen",
+      "explanation": "-er verbit ellos-muoto: -en. Comer → comen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Tú ___ español? (hablar)",
+      "options": ["hablas", "hablo", "habla"],
+      "answer": "hablas",
+      "explanation": "Tú-muoto -ar: -as. Hablar → hablas."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ estudiante. (ser)",
+      "answer": "soy",
+      "explanation": "Ser on täysin epäsäännöllinen: soy, eres, es, somos, sois, son."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ cansada hoy. (estar)",
+      "answer": "está",
+      "explanation": "Estar: estoy, estás, está, estamos, estáis, están."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ mucho trabajo. (tener)",
+      "answer": "tenemos",
+      "explanation": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ al gimnasio cada día. (ir)",
+      "answer": "voy",
+      "explanation": "Ir: voy, vas, va, vamos, vais, van."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Qué ___ tú los fines de semana? (hacer)",
+      "options": ["haces", "hace", "hacen"],
+      "answer": "haces",
+      "explanation": "Hacer: hago, haces, hace, hacemos, hacéis, hacen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Él ___ mucho. (dormir) — epäsäännöllinen o→ue",
+      "answer": "duerme",
+      "explanation": "Dormir on o→ue vartalovokaalinvaihtoinen: duermo, duermes, duerme, dormimos, dormís, duermen."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ que estudiar. (querer) — epäsäännöllinen e→ie",
+      "answer": "quiero",
+      "explanation": "Querer: e→ie. Quiero, quieres, quiere, queremos, queréis, quieren."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuántos años ___ tú? (tener)",
+      "options": ["tienes", "tenéis", "tiene"],
+      "answer": "tienes",
+      "explanation": "Tener tú-muoto: tienes. Huom: ikää kysytään tener-verbillä, ei ser."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ellos ___ en clase. (leer)",
+      "answer": "leen",
+      "explanation": "Leer: leo, lees, lee, leemos, leéis, leen. Yksinkertainen -er verbi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Vosotros ___ música? (escuchar)",
+      "options": ["escucháis", "escuchan", "escuchamos"],
+      "answer": "escucháis",
+      "explanation": "Vosotros -ar: -áis. Escuchar → escucháis."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ en el centro. (vivir) — kirjoita kokonaan",
+      "answer": "vivo",
+      "explanation": "Vivir yo-muoto: vivo."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella ___ muy bien el español. (saber)",
+      "answer": "sabe",
+      "explanation": "Saber: sé, sabes, sabe, sabemos, sabéis, saben."
+    }
+  ],
+  "grammar": {
+    "intro": "Espanjan preesens (presente de indicativo) on tärkein aikamuoto. Se ilmaisee nykyhetkeä, toistuvaa toimintaa ja yleisiä totuuksia. Säännölliset verbit taipuvat päätteiden mukaan kolmessa ryhmässä: -ar, -er ja -ir.",
+    "sections": [
+      {
+        "title": "Säännölliset verbit: -ar, -er, -ir",
+        "explanation": "Jokaisella verbityypillä on omat päätteet. Vartaloon (infinitiivi ilman -ar/-er/-ir) lisätään persoonakohtainen pääte.",
+        "table": {
+          "headers": ["Pronomini", "hablar (-ar)", "comer (-er)", "vivir (-ir)"],
+          "rows": [
+            ["yo", "hablo", "como", "vivo"],
+            ["tú", "hablas", "comes", "vives"],
+            ["él/ella", "habla", "come", "vive"],
+            ["nosotros", "hablamos", "comemos", "vivimos"],
+            ["vosotros", "habláis", "coméis", "vivís"],
+            ["ellos/ellas", "hablan", "comen", "viven"]
+          ]
+        },
+        "examples": [
+          {"es": "Yo hablo español.", "fi": "Puhun espanjaa."},
+          {"es": "¿Comes mucho?", "fi": "Syötkö paljon?"}
+        ]
+      },
+      {
+        "title": "Tärkeimmät epäsäännölliset verbit",
+        "explanation": "Nämä verbit on opeteltava ulkoa — ne esiintyvät joka lauseessa.",
+        "table": {
+          "headers": ["Pronomini", "ser", "estar", "tener", "ir", "hacer"],
+          "rows": [
+            ["yo", "soy", "estoy", "tengo", "voy", "hago"],
+            ["tú", "eres", "estás", "tienes", "vas", "haces"],
+            ["él/ella", "es", "está", "tiene", "va", "hace"],
+            ["nosotros", "somos", "estamos", "tenemos", "vamos", "hacemos"],
+            ["vosotros", "sois", "estáis", "tenéis", "vais", "hacéis"],
+            ["ellos", "son", "están", "tienen", "van", "hacen"]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Vartalovokaalinvaihtoiset verbit",
+        "explanation": "Joissain verbeissä pääpaineellinen vokaali muuttuu yksikössä ja ellos-muodossa, mutta nosotros/vosotros pysyy ennallaan.",
+        "table": {
+          "headers": ["Tyyppi", "Esimerkki", "yo", "tú", "nosotros"],
+          "rows": [
+            ["e → ie", "querer", "quiero", "quieres", "queremos"],
+            ["o → ue", "dormir", "duermo", "duermes", "dormimos"],
+            ["e → i", "pedir", "pido", "pides", "pedimos"]
+          ]
+        },
+        "examples": [
+          {"es": "Quiero café, por favor.", "fi": "Haluan kahvia, kiitos."},
+          {"es": "Dormimos ocho horas.", "fi": "Nukumme kahdeksan tuntia."}
+        ]
+      }
+    ],
+    "tip": "Opi ensin ser, estar, tener ja ir ulkoa — ne esiintyvät kaikissa teksteissä. Sitten säännölliset päätteet. Vartalovokaalinvaihtoiset tulevat ajan kanssa."
+  }
+}

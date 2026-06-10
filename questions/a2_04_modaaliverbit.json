@@ -1,0 +1,153 @@
+{
+  "title": "Modaaliverbit",
+  "subtitle": "Poder, querer, deber, tener que, hay que",
+  "level": "A2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ hablar contigo. (querer — e→ie)",
+      "answer": "quiero",
+      "explanation": "Querer: e→ie. Quiero, quieres, quiere, queremos, queréis, quieren."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ tú ayudarme? (poder — o→ue)",
+      "answer": "Puedes",
+      "explanation": "Poder: o→ue. Puedo, puedes, puede, podemos, podéis, pueden."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ estudiar más. (deber)",
+      "answer": "debemos",
+      "explanation": "Deber on säännöllinen: debo, debes, debe, debemos, debéis, deben."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo ___ llamar al médico. (tener que)",
+      "answer": "tengo que",
+      "explanation": "Tener que + infinitiivi = täytyy/pitää. Yo → tengo que."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ estudiar para aprobar el examen. (yleinen velvollisuus, ei persoonallinen)",
+      "options": ["Hay que", "Tiene que", "Tengo que"],
+      "answer": "Hay que",
+      "explanation": "Hay que + infinitiivi = yleinen velvollisuus (pitää yleensä). Tener que = jonkun henkilökohtainen velvollisuus."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ vosotros venir mañana? (poder)",
+      "answer": "Podéis",
+      "explanation": "Poder vosotros: podéis (ei vokaalinvaihtoa nosotros/vosotros)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ella ___ descansar, está muy cansada. (deber/tener que — molemmat käy)",
+      "options": ["debe", "hay que", "puede"],
+      "answer": "debe",
+      "explanation": "Deber = pitäisi (moraalinen velvollisuus). Tener que = täytyy (pakko). Molemmat käyvät tässä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Voinko avata ikkunan?' → ¿___ abrir la ventana?",
+      "answer": "Puedo",
+      "explanation": "Poder = voida, osata, saada. ¿Puedo...? = Voinko/Saanko...?"
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Sinun täytyy levätä.' → Tú ___ descansar.",
+      "answer": "tienes que",
+      "explanation": "Tener que + infinitiivi. Tú → tienes que."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "No ___ fumar aquí. (estar prohibido — yleinen kielto)",
+      "options": ["se puede", "puedo", "pueden"],
+      "answer": "se puede",
+      "explanation": "'No se puede' = ei voi / ei saa (yleinen, passiivi-kaltainen). Se puede = on mahdollista."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ hacer hoy? (querer, nosotros)",
+      "answer": "queremos",
+      "explanation": "Querer nosotros: queremos (ei vokaalinvaihtoa)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Pitää pestä kädet ennen syömistä.' (yleinen velvollisuus)",
+      "answer": "hay que lavarse las manos antes de comer",
+      "hint": "Hay que + infinitiivi",
+      "explanation": "Hay que + infinitiivi = yleinen velvollisuus ilman subjektia."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ellos no ___ salir esta noche. (tener permiso — heillä ei ole lupaa)",
+      "options": ["pueden", "quieren", "deben"],
+      "answer": "pueden",
+      "explanation": "Poder voi tarkoittaa lupaa: no pueden salir = heillä ei ole lupaa lähteä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "___ ir al banco hoy, necesito dinero. (yo, tener que)",
+      "answer": "Tengo que",
+      "explanation": "Tengo que ir = minun täytyy mennä."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ usted hablar más despacio, por favor?",
+      "options": ["Puede", "Debe", "Quiere"],
+      "answer": "Puede",
+      "explanation": "¿Puede usted...? = Voitteko/Voisitteko...? — kohtelias pyyntö. Poder sopii tähän parhaiten."
+    }
+  ],
+  "grammar": {
+    "intro": "Modaaliverbit ilmaisevat kykyä, lupaa, halua tai velvollisuutta. Espanjassa niitä käytetään + infinitiivi -rakenteessa. Tärkeimmät ovat poder, querer, deber ja tener que.",
+    "sections": [
+      {
+        "title": "Poder — voida, osata, saada (lupa)",
+        "explanation": "Poder on o→ue vartalovokaalinvaihtoinen (paitsi nosotros/vosotros).",
+        "table": {
+          "headers": ["Pronomini", "Muoto"],
+          "rows": [
+            ["yo", "puedo"],
+            ["tú", "puedes"],
+            ["él/ella", "puede"],
+            ["nosotros", "podemos"],
+            ["vosotros", "podéis"],
+            ["ellos", "pueden"]
+          ]
+        },
+        "examples": [
+          {"es": "¿Puedes ayudarme?", "fi": "Voitko auttaa minua?"},
+          {"es": "No se puede fumar aquí.", "fi": "Täällä ei saa tupakoida."}
+        ]
+      },
+      {
+        "title": "Querer — haluta (e→ie)",
+        "explanation": "Querer taipuu kuten quiero, quieres, quiere... Nosotros/vosotros säilyttävät e:n.",
+        "examples": [
+          {"es": "Quiero un café, por favor.", "fi": "Haluaisin kahvin, kiitos."},
+          {"es": "¿Qué quieres hacer?", "fi": "Mitä haluat tehdä?"}
+        ]
+      },
+      {
+        "title": "Deber vs. tener que vs. hay que",
+        "explanation": "Kaikki ilmaisevat velvollisuutta, mutta eri vahvuudella:",
+        "table": {
+          "headers": ["Rakenne", "Merkitys", "Esimerkki"],
+          "rows": [
+            ["deber + inf.", "pitäisi (moraalinen)", "Debes descansar."],
+            ["tener que + inf.", "täytyy (henkilökohtainen)", "Tengo que trabajar."],
+            ["hay que + inf.", "pitää yleisesti (persoonaton)", "Hay que estudiar."]
+          ]
+        },
+        "examples": [
+          {"es": "Debes comer más verduras.", "fi": "Sinun pitäisi syödä enemmän vihanneksia."},
+          {"es": "Tengo que ir al médico.", "fi": "Minun täytyy mennä lääkärille."},
+          {"es": "Hay que reservar con antelación.", "fi": "Täytyy varata etukäteen."}
+        ]
+      }
+    ],
+    "tip": "Muista: kaikki nämä verbit + infinitiivi (ei taipuva). 'Quiero comer' (en quiero comes). Poder tarkoittaa sekä kykyä ('pystyn') että lupaa ('saanko'). Hay que on kätevä yleiseen 'pitää'-merkitykseen."
+  }
+}

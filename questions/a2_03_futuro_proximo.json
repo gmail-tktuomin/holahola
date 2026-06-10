@@ -1,0 +1,141 @@
+{
+  "title": "Lähitulevaisuus: ir + a + infinitiivi",
+  "subtitle": "Voy a estudiar — suunnitelmia ja aikomuksia",
+  "level": "A2",
+  "questions": [
+    {
+      "type": "fill_blank",
+      "question": "Esta tarde yo ___ al gimnasio. (ir + a + ir)",
+      "answer": "voy a ir",
+      "explanation": "Voy a + infinitiivi = aion / tulen + verbi. Yo → voy a ir."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Mañana ella ___ una película. (ir + a + ver)",
+      "answer": "va a ver",
+      "explanation": "Ella → va a + infinitiivi. Va a ver = hän tulee katsomaan."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Qué ___ tú el fin de semana? (ir + a + hacer)",
+      "answer": "vas a hacer",
+      "explanation": "Tú → vas a + infinitiivi. Vas a hacer = aiot tehdä."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Nosotros ___ a España el verano que viene. (ir + a + viajar)",
+      "answer": "vamos a viajar",
+      "explanation": "Nosotros → vamos a + infinitiivi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Ellos ___ una fiesta este sábado.",
+      "options": ["van a organizar", "van organizar", "van a organizan"],
+      "answer": "van a organizar",
+      "explanation": "Rakenne: ir (taipunut) + a + infinitiivi. Ellos → van a + organizar."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Yo no ___ esta noche. (ir + a + salir — kieltomuoto)",
+      "answer": "voy a salir",
+      "explanation": "Kieltomuoto: No voy a salir. Ei-sana tulee ennen 'voy'."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿___ tú a llamarle? (ir + a + llamar)",
+      "answer": "Vas a llamarle",
+      "explanation": "Vas a + infinitiivi. Myös: ¿Le vas a llamar? — pronomini voidaan siirtää eteen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Esta noche ___ en casa. (vosotros, quedar)",
+      "options": ["vais a quedaros", "váis a quedar", "os vais a quedar"],
+      "answer": ["vais a quedaros", "os vais a quedar"],
+      "hint": "Kirjoita 'vais a quedaros'",
+      "explanation": "Vosotros → vais a + infinitiivi. Refleksiivinen: quedaros tai os vais a quedar."
+    },
+    {
+      "type": "fill_blank",
+      "question": "¿Cuándo ___ a visitar a tus padres? (tú, ir)",
+      "answer": "vas a ir",
+      "explanation": "Vas a ir a visitar = aiot mennä käymään. Huom kaksi 'a':ta."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "El tiempo ___ mañana. ¿Lluvia o sol?",
+      "options": ["va a cambiar", "va cambiar", "voy a cambiar"],
+      "answer": "va a cambiar",
+      "explanation": "El tiempo (sää) on 3. persoona → va a + infinitiivi."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Aion opiskella espanjaa.' → Yo ___",
+      "answer": "voy a estudiar español",
+      "explanation": "Voy a + infinitiivi. 'Aion' = voy a."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'He aikoo soittaa sinulle.' → Él ___",
+      "answer": "va a llamarte",
+      "explanation": "Va a llamarte tai te va a llamar — molemmat oikein."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Käännä: 'Aiomme juoda kahvia.' → Nosotros ___",
+      "answer": "vamos a tomar café",
+      "explanation": "Vamos a + infinitiivi. Tomar = juoda (kahvia, teetä jne)."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿___ a leer ese libro? (tú)",
+      "options": ["Vas", "Voy", "Va"],
+      "answer": "Vas",
+      "explanation": "Tú-muoto irista on 'vas'. Vas a leer = aiot lukea."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella dice que ___ tarde. (él novio, llegar)",
+      "answer": "va a llegar",
+      "explanation": "Epäsuora puhe: dice que va a llegar tarde = hän sanoo, että tulee myöhään."
+    }
+  ],
+  "grammar": {
+    "intro": "Espanjan yleisin tapa ilmaista tulevaisuutta A2-tasolla on rakenne ir + a + infinitiivi. Se vastaa suomen 'aion tehdä' tai 'tulen tekemään' — suunnitelmat, aikomukset, ennusteet lähitulevaisuudessa.",
+    "sections": [
+      {
+        "title": "Rakenne: ir (taipunut) + a + infinitiivi",
+        "explanation": "Ir taipuu normaalisti preesensissä, sitten 'a', sitten verbin infinitiivi muuttumattomana.",
+        "table": {
+          "headers": ["Pronomini", "Ir", "Rakenne", "Esimerkki"],
+          "rows": [
+            ["yo", "voy", "voy a + inf.", "Voy a comer."],
+            ["tú", "vas", "vas a + inf.", "Vas a salir."],
+            ["él/ella", "va", "va a + inf.", "Va a llegar."],
+            ["nosotros", "vamos", "vamos a + inf.", "Vamos a estudiar."],
+            ["vosotros", "vais", "vais a + inf.", "Vais a dormir."],
+            ["ellos", "van", "van a + inf.", "Van a trabajar."]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Kieltomuoto ja kysymys",
+        "explanation": "Kielto-ei tulee verbi 'ir' eteen. Kysymyksessä vain muutetaan intonaatio tai sanajärjestystä.",
+        "examples": [
+          {"es": "No voy a salir esta noche.", "fi": "En aio lähteä tänä iltana."},
+          {"es": "¿Vas a venir mañana?", "fi": "Aiotko tulla huomenna?"},
+          {"es": "¿Qué van a hacer el sábado?", "fi": "Mitä he aikovat tehdä lauantaina?"}
+        ]
+      },
+      {
+        "title": "Refleksiivisten verbien kanssa",
+        "explanation": "Refleksiivisen verbin pronomini voi tulla ennen 'ir' tai liittyä infinitiiviin.",
+        "examples": [
+          {"es": "Me voy a duchar. = Voy a ducharme.", "fi": "Aion käydä suihkussa."},
+          {"es": "Se va a sentar. = Va a sentarse.", "fi": "Hän aikoo istua alas."}
+        ]
+      }
+    ],
+    "tip": "Tämä rakenne on paljon yleisempi puhutussa espanjassa kuin varsinainen futuuri (hablaré). Opi vain 'ir' ulkoa ja muista 'a' + infinitiivi — se riittää pitkälle A2-tasolla."
+  }
+}

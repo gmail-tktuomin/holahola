@@ -10,8 +10,18 @@
     <a href="/flashcards" class="btn btn-gold">🃏 Sanakortit</a>
 </div>
 
+{% set level_labels = {'A1': 'A1 — Alkeet', 'A2': 'A2 — Perustaso', 'B1': 'B1 — Väliaste', 'B1–B2': 'B1–B2', 'B2': 'B2 — Ylempi väliaste'} %}
+{% set ns = namespace(prev_level='') %}
+
+{% for t in topics %}
+{% if t.level != ns.prev_level %}
+{% if not loop.first %}</div>{% endif %}
+<h2 style="margin: 2rem 0 0.75rem; font-size: 1.1rem; color: var(--gold); letter-spacing: 0.5px; text-transform: uppercase;">
+    {{ level_labels.get(t.level, t.level) }}
+</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem;">
-    {% for t in topics %}
+{% set ns.prev_level = t.level %}
+{% endif %}
     <div class="card" style="display: flex; flex-direction: column; gap: 0.8rem;">
         <div>
             <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
@@ -39,7 +49,7 @@
             {% endif %}
         </a>
     </div>
-    {% endfor %}
+{% endfor %}
 </div>
 
 {% set total_done = topics | selectattr('done') | list | length %}

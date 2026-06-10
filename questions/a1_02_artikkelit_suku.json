@@ -1,0 +1,183 @@
+{
+  "title": "Artikkelit ja substantiivien suku",
+  "subtitle": "El/la, un/una ja monikot",
+  "level": "A1",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "___ libro está en la mesa.",
+      "options": ["El", "La", "Los"],
+      "answer": "El",
+      "explanation": "Libro (kirja) on maskuliini → el libro."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ casa es grande.",
+      "options": ["La", "El", "Las"],
+      "answer": "La",
+      "explanation": "Casa (talo) on feminiini → la casa."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Tengo ___ perro muy simpático. (epämääräinen artikkeli)",
+      "answer": "un",
+      "explanation": "Perro (koira) on maskuliini → epämääräinen: un perro."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Quiero ___ manzana. (epämääräinen artikkeli)",
+      "answer": "una",
+      "explanation": "Manzana (omena) on feminiini → epämääräinen: una manzana."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "___ estudiantes son muy trabajadores.",
+      "options": ["Los", "Las", "El"],
+      "answer": "Los",
+      "explanation": "Estudiantes on yleisesti maskuliinisena monikko: los estudiantes."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Me gustan ___ flores. (la → monikko)",
+      "answer": "las",
+      "explanation": "Flor on feminiini → monikko: las flores."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuál es el artículo de 'ciudad'?",
+      "options": ["la", "el", "los"],
+      "answer": "la",
+      "explanation": "Ciudad on feminiini (päättyy -dad). La ciudad."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuál es el artículo de 'problema'?",
+      "options": ["el", "la", "una"],
+      "answer": "el",
+      "explanation": "Problema on poikkeus: se päättyy -a mutta on maskuliini. El problema, el tema, el sistema."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Vivo en ___ centro de Madrid. (määräinen artikkeli)",
+      "answer": "el",
+      "explanation": "Centro on maskuliini → el centro."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Necesito ___ información importante. (epämääräinen, feminiini)",
+      "answer": "una",
+      "explanation": "Información on feminiini (-ción = aina feminiini) → una información."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Los niños juegan en ___ parque.",
+      "options": ["el", "la", "un"],
+      "answer": "el",
+      "explanation": "Parque on maskuliini → el parque."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Ella es ___ profesora. (ammatti, artikkeli jätetään pois vai ei?)",
+      "answer": ["una profesora", "profesora"],
+      "explanation": "Ammateissa 'ser + ammatti' ilman artikkelia: 'Es profesora.' Mutta 'Es una buena profesora' (adjektiivin kanssa) → artikkeli mukaan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Tenemos ___ exámenes mañana.",
+      "options": ["unos", "unos", "uno"],
+      "answer": "unos",
+      "explanation": "Monikko epämääräinen maskuliini: unos. Examen → exámenes (maskuliini monikko)."
+    },
+    {
+      "type": "fill_blank",
+      "question": "___ agua está fría. (agua on feminiini mutta...)",
+      "answer": "El",
+      "explanation": "Agua on feminiini, mutta se alkaa painollisella 'a': käytetään 'el' yksikössä (el agua). Monikko: las aguas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Conoces ___ presidente de España?",
+      "options": ["al", "a el", "el"],
+      "answer": "al",
+      "explanation": "A + el = al (supistuma). 'Conoces al presidente' — a on tarpeen, koska objeto directo on henkilö."
+    },
+    {
+      "type": "fill_blank",
+      "question": "Voy ___ supermercado. (a + el =?)",
+      "answer": "al",
+      "explanation": "A + el = al. Voy al supermercado = menen supermarkettiin."
+    },
+    {
+      "type": "fill_blank",
+      "question": "La mochila ___ profesor está aquí. (de + el =?)",
+      "answer": "del",
+      "explanation": "De + el = del. La mochila del profesor = opettajan reppu."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuál es el género de 'noche'?",
+      "options": ["feminiini", "maskuliini", "neutraali"],
+      "answer": "feminiini",
+      "explanation": "La noche (yö) on feminiini. Huom: päätteestä -e ei voi päätellä sukua — on opeteltava."
+    }
+  ],
+  "grammar": {
+    "intro": "Espanjassa kaikilla substantiiveilla on kieliopillinen suku: maskuliini tai feminiini. Artikkelit (el/la, un/una) ilmaisevat tämän suvun. Toisin kuin suomessa, espanjassa artikkeli on pakollinen lähes aina.",
+    "sections": [
+      {
+        "title": "Määräinen artikkeli (el/la/los/las)",
+        "explanation": "Määräinen artikkeli viittaa tunnettuun tai aiemmin mainittuun asiaan.",
+        "table": {
+          "headers": ["", "Maskuliini", "Feminiini"],
+          "rows": [
+            ["Yksikkö", "el libro", "la casa"],
+            ["Monikko", "los libros", "las casas"]
+          ]
+        },
+        "examples": [
+          {"es": "El perro está en el jardín.", "fi": "Koira on puutarhassa."},
+          {"es": "Las flores son bonitas.", "fi": "Kukat ovat kauniita."}
+        ]
+      },
+      {
+        "title": "Epämääräinen artikkeli (un/una/unos/unas)",
+        "explanation": "Epämääräinen artikkeli viittaa uuteen tai epätunnettuun asiaan.",
+        "table": {
+          "headers": ["", "Maskuliini", "Feminiini"],
+          "rows": [
+            ["Yksikkö", "un libro", "una casa"],
+            ["Monikko", "unos libros", "unas casas"]
+          ]
+        },
+        "examples": [
+          {"es": "Tengo un gato.", "fi": "Minulla on kissa."},
+          {"es": "Busco una habitación.", "fi": "Etsin huonetta."}
+        ]
+      },
+      {
+        "title": "Suvun tunnistaminen",
+        "explanation": "Pääsääntö: -o = maskuliini, -a = feminiini. Mutta on PALJON poikkeuksia — suku on opeteltava sanan kanssa.",
+        "table": {
+          "headers": ["Päätepäätelmä", "Esimerkki", "Poikkeus"],
+          "rows": [
+            ["-o → maskuliini", "el libro, el gato", "la mano, la foto"],
+            ["-a → feminiini", "la casa, la mesa", "el problema, el día"],
+            ["-ción/-sión → feminiini", "la nación, la televisión", "(ei poikkeuksia)"],
+            ["-dad/-tad → feminiini", "la ciudad, la libertad", "(ei poikkeuksia)"],
+            ["-e → opeteltava", "el nombre (mask.)", "la noche (fem.)"]
+          ]
+        },
+        "examples": []
+      },
+      {
+        "title": "Supistumat: al ja del",
+        "explanation": "Kaksi pakollista supistumaa, joita ei voi välttää:",
+        "examples": [
+          {"es": "a + el = al (Voy al médico.)", "fi": "Menen lääkärille."},
+          {"es": "de + el = del (La casa del vecino.)", "fi": "Naapurin talo."}
+        ]
+      }
+    ],
+    "tip": "Opi jokainen uusi substantiivi artikkelin kanssa: ei 'libro' vaan 'el libro'. Suku on sanan osa, se ei johdu mistään säännöstä."
+  }
+}
