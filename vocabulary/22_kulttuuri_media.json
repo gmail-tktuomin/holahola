@@ -1,0 +1,33 @@
+{
+  "id": "22_kulttuuri_media",
+  "title": "Kulttuuri ja media",
+  "subtitle": "Musiikki, elokuvat, kirjat ja uutiset",
+  "icon": "🎭",
+  "words": [
+    {"fi": "kirja", "es": "el libro"},
+    {"fi": "romaani", "es": "la novela"},
+    {"fi": "runo", "es": "el poema"},
+    {"fi": "kirjailija", "es": "el escritor / la escritora"},
+    {"fi": "sanomalehti", "es": "el periódico"},
+    {"fi": "aikakauslehti", "es": "la revista"},
+    {"fi": "uutiset", "es": "las noticias"},
+    {"fi": "elokuva", "es": "la película"},
+    {"fi": "elokuvateatteri", "es": "el cine"},
+    {"fi": "teatteri", "es": "el teatro"},
+    {"fi": "näyttelijä", "es": "el actor / la actriz"},
+    {"fi": "ohjaaja (elokuva)", "es": "el director / la directora de cine"},
+    {"fi": "sarja (tv)", "es": "la serie"},
+    {"fi": "musiikki", "es": "la música"},
+    {"fi": "laulu", "es": "la canción"},
+    {"fi": "laulaja", "es": "el cantante / la cantante"},
+    {"fi": "konsertti", "es": "el concierto"},
+    {"fi": "kitara", "es": "la guitarra"},
+    {"fi": "taide", "es": "el arte"},
+    {"fi": "taiteilija", "es": "el artista / la artista"},
+    {"fi": "maalaus", "es": "el cuadro / la pintura"},
+    {"fi": "näyttely", "es": "la exposición"},
+    {"fi": "juhla (yksityinen)", "es": "la fiesta"},
+    {"fi": "pääsylippu", "es": "la entrada"},
+    {"fi": "yleisö", "es": "el público"}
+  ]
+}

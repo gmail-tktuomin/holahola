@@ -1,0 +1,33 @@
+{
+  "id": "23_elaimet",
+  "title": "Eläimet",
+  "subtitle": "Kotieläimiä ja villieläimiä",
+  "icon": "🦁",
+  "words": [
+    {"fi": "eläin", "es": "el animal"},
+    {"fi": "lemmikki", "es": "la mascota"},
+    {"fi": "sika", "es": "el cerdo"},
+    {"fi": "lammas", "es": "la oveja"},
+    {"fi": "vuohi", "es": "la cabra"},
+    {"fi": "aasi", "es": "el burro"},
+    {"fi": "kana (elävä)", "es": "la gallina"},
+    {"fi": "kukko", "es": "el gallo"},
+    {"fi": "ankka", "es": "el pato"},
+    {"fi": "kani", "es": "el conejo"},
+    {"fi": "hiiri", "es": "el ratón"},
+    {"fi": "karhu", "es": "el oso"},
+    {"fi": "susi", "es": "el lobo"},
+    {"fi": "kettu", "es": "el zorro"},
+    {"fi": "leijona", "es": "el león"},
+    {"fi": "tiikeri", "es": "el tigre"},
+    {"fi": "norsu", "es": "el elefante"},
+    {"fi": "apina", "es": "el mono"},
+    {"fi": "käärme", "es": "la serpiente"},
+    {"fi": "kilpikonna", "es": "la tortuga"},
+    {"fi": "sammakko", "es": "la rana"},
+    {"fi": "perhonen", "es": "la mariposa"},
+    {"fi": "mehiläinen", "es": "la abeja"},
+    {"fi": "hyttynen", "es": "el mosquito"},
+    {"fi": "hämähäkki", "es": "la araña"}
+  ]
+}

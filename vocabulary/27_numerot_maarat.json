@@ -1,0 +1,33 @@
+{
+  "id": "27_numerot_maarat",
+  "title": "Numerot ja määrät",
+  "subtitle": "Lisää lukuja, järjestyksiä ja määriä",
+  "icon": "🔢",
+  "words": [
+    {"fi": "kuusi (luku)", "es": "seis"},
+    {"fi": "seitsemän", "es": "siete"},
+    {"fi": "kahdeksan", "es": "ocho"},
+    {"fi": "yhdeksän", "es": "nueve"},
+    {"fi": "yksitoista", "es": "once"},
+    {"fi": "kaksitoista", "es": "doce"},
+    {"fi": "viisitoista", "es": "quince"},
+    {"fi": "kaksikymmentä", "es": "veinte"},
+    {"fi": "kolmekymmentä", "es": "treinta"},
+    {"fi": "viisikymmentä", "es": "cincuenta"},
+    {"fi": "viisisataa", "es": "quinientos / quinientas"},
+    {"fi": "miljoona", "es": "un millón"},
+    {"fi": "ensimmäinen", "es": "primero / primera"},
+    {"fi": "toinen (järjestys)", "es": "segundo / segunda"},
+    {"fi": "kolmas", "es": "tercero / tercera"},
+    {"fi": "viimeinen", "es": "último / última"},
+    {"fi": "puolikas", "es": "la mitad"},
+    {"fi": "puoli (tuntia, kiloa)", "es": "medio / media"},
+    {"fi": "tusina", "es": "una docena"},
+    {"fi": "pari (kaksi)", "es": "un par"},
+    {"fi": "paljon", "es": "mucho"},
+    {"fi": "vähän", "es": "poco"},
+    {"fi": "liikaa", "es": "demasiado"},
+    {"fi": "riittävästi", "es": "bastante / suficiente"},
+    {"fi": "ei mitään", "es": "nada"}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "28_adverbit_sidesanat",
+  "title": "Sidesanat ja adverbit",
+  "subtitle": "Pienet sanat, jotka sitovat lauseet yhteen",
+  "icon": "🔗",
+  "words": [
+    {"fi": "ja", "es": "y"},
+    {"fi": "tai", "es": "o"},
+    {"fi": "mutta", "es": "pero"},
+    {"fi": "koska", "es": "porque"},
+    {"fi": "jos", "es": "si"},
+    {"fi": "vaikka", "es": "aunque"},
+    {"fi": "siksi", "es": "por eso"},
+    {"fi": "kuitenkin", "es": "sin embargo"},
+    {"fi": "lisäksi", "es": "además"},
+    {"fi": "silloin kun", "es": "cuando"},
+    {"fi": "sillä aikaa kun", "es": "mientras"},
+    {"fi": "aina", "es": "siempre"},
+    {"fi": "ei koskaan", "es": "nunca / jamás"},
+    {"fi": "joskus", "es": "a veces"},
+    {"fi": "usein", "es": "a menudo"},
+    {"fi": "melkein", "es": "casi"},
+    {"fi": "vielä / yhä", "es": "todavía / aún"},
+    {"fi": "jo", "es": "ya"},
+    {"fi": "myös", "es": "también"},
+    {"fi": "ei myöskään", "es": "tampoco"},
+    {"fi": "vain", "es": "solo / solamente"},
+    {"fi": "täällä", "es": "aquí"},
+    {"fi": "siellä", "es": "allí"},
+    {"fi": "ilman", "es": "sin"},
+    {"fi": "kanssa", "es": "con"}
+  ]
+}

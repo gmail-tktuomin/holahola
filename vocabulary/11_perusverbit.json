@@ -1,0 +1,33 @@
+{
+  "id": "11_perusverbit",
+  "title": "Perusverbit",
+  "subtitle": "Tärkeimmät verbit perusmuodossa",
+  "icon": "🔑",
+  "words": [
+    {"fi": "olla (pysyvä ominaisuus)", "es": "ser"},
+    {"fi": "olla (tila tai sijainti)", "es": "estar"},
+    {"fi": "omistaa / olla jollakin", "es": "tener"},
+    {"fi": "tehdä", "es": "hacer"},
+    {"fi": "mennä", "es": "ir"},
+    {"fi": "tulla", "es": "venir"},
+    {"fi": "voida / pystyä", "es": "poder"},
+    {"fi": "haluta", "es": "querer"},
+    {"fi": "täytyä / olla velkaa", "es": "deber"},
+    {"fi": "tietää / osata", "es": "saber"},
+    {"fi": "tuntea (henkilö tai paikka)", "es": "conocer"},
+    {"fi": "sanoa", "es": "decir"},
+    {"fi": "antaa", "es": "dar"},
+    {"fi": "nähdä", "es": "ver"},
+    {"fi": "panna / laittaa", "es": "poner"},
+    {"fi": "ottaa (käteen)", "es": "coger / tomar"},
+    {"fi": "lähteä / mennä ulos", "es": "salir"},
+    {"fi": "saapua", "es": "llegar"},
+    {"fi": "palata", "es": "volver"},
+    {"fi": "jäädä", "es": "quedarse"},
+    {"fi": "löytää", "es": "encontrar"},
+    {"fi": "etsiä", "es": "buscar"},
+    {"fi": "tarvita", "es": "necesitar"},
+    {"fi": "käyttää", "es": "usar / utilizar"},
+    {"fi": "tuoda", "es": "traer"}
+  ]
+}

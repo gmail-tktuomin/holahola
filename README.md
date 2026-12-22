@@ -5,7 +5,7 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 ## Features
 
 - **Grammar quizzes**: 415 questions across 20 topics, each with a teaching section before the quiz
-- **Vocabulary flashcards**: Finnish → Spanish, 10 themed decks with 30 words each
+- **Vocabulary flashcards**: Finnish → Spanish, 800 words in 30 themed decks
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
 - Instant feedback with a Finnish explanation; missed letters are underlined
@@ -73,18 +73,38 @@ In long answers the 90 % rule can also accept a wrong verb form, such as `ha est
 
 ## Vocabulary decks
 
-| # | Deck |
-|---|---|
-| 1 | Perussanat ja fraasit |
-| 2 | Ruoka ja juoma |
-| 3 | Perhe ja ihmiset |
-| 4 | Koti ja asuminen |
-| 5 | Työ ja opiskelu |
-| 6 | Aika ja kalenteri |
-| 7 | Luonto ja sää |
-| 8 | Liikenne ja matkailu |
-| 9 | Terveys ja keho |
-| 10 | Adjektiivit |
+| # | Deck | Words |
+|---|---|---|
+| 1 | Perussanat ja fraasit | 30 |
+| 2 | Ruoka ja juoma | 30 |
+| 3 | Perhe ja ihmiset | 30 |
+| 4 | Koti ja asuminen | 30 |
+| 5 | Työ ja opiskelu | 30 |
+| 6 | Aika ja kalenteri | 30 |
+| 7 | Luonto ja sää | 30 |
+| 8 | Liikenne ja matkailu | 30 |
+| 9 | Terveys ja keho | 30 |
+| 10 | Adjektiivit | 30 |
+| 11 | Perusverbit | 25 |
+| 12 | Arjen verbit | 25 |
+| 13 | Ajattelu ja viestintä | 25 |
+| 14 | Vaatteet ja asusteet | 25 |
+| 15 | Tunteet ja luonne | 25 |
+| 16 | Keittiö ja ruokapöytä | 25 |
+| 17 | Vihannekset, hedelmät ja herkut | 25 |
+| 18 | Ostokset ja raha | 25 |
+| 19 | Kaupungilla | 25 |
+| 20 | Teknologia ja internet | 25 |
+| 21 | Harrastukset ja urheilu | 25 |
+| 22 | Kulttuuri ja media | 25 |
+| 23 | Eläimet | 25 |
+| 24 | Keho ja hyvinvointi | 25 |
+| 25 | Kodin tavarat | 25 |
+| 26 | Yhteiskunta | 25 |
+| 27 | Numerot ja määrät | 25 |
+| 28 | Sidesanat ja adverbit | 25 |
+| 29 | Arjen fraasit | 25 |
+| 30 | Liike-elämä | 25 |
 
 ## Adding questions
 

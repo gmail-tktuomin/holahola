@@ -1,0 +1,33 @@
+{
+  "id": "19_kaupunki",
+  "title": "Kaupungilla",
+  "subtitle": "Paikkoja ja palveluja kaupungissa",
+  "icon": "🏙️",
+  "words": [
+    {"fi": "katu", "es": "la calle"},
+    {"fi": "aukio", "es": "la plaza"},
+    {"fi": "puisto", "es": "el parque"},
+    {"fi": "keskusta", "es": "el centro"},
+    {"fi": "kaupunginosa", "es": "el barrio"},
+    {"fi": "silta", "es": "el puente"},
+    {"fi": "jalkakäytävä", "es": "la acera"},
+    {"fi": "liikennevalo", "es": "el semáforo"},
+    {"fi": "suojatie", "es": "el paso de peatones"},
+    {"fi": "rakennus", "es": "el edificio"},
+    {"fi": "tornitalo / pilvenpiirtäjä", "es": "el rascacielos"},
+    {"fi": "kirkko", "es": "la iglesia"},
+    {"fi": "tuomiokirkko", "es": "la catedral"},
+    {"fi": "kaupungintalo", "es": "el ayuntamiento"},
+    {"fi": "poliisiasema", "es": "la comisaría"},
+    {"fi": "postitoimisto", "es": "la oficina de correos"},
+    {"fi": "paloasema", "es": "el parque de bomberos"},
+    {"fi": "linna", "es": "el castillo"},
+    {"fi": "suihkulähde", "es": "la fuente"},
+    {"fi": "parkkipaikka", "es": "el aparcamiento"},
+    {"fi": "huoltoasema", "es": "la gasolinera"},
+    {"fi": "uimahalli / uima-allas", "es": "la piscina"},
+    {"fi": "maaseutu", "es": "el campo"},
+    {"fi": "kylä", "es": "el pueblo"},
+    {"fi": "asukas", "es": "el habitante / la habitante"}
+  ]
+}

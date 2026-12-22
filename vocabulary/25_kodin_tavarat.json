@@ -1,0 +1,33 @@
+{
+  "id": "25_kodin_tavarat",
+  "title": "Kodin tavarat",
+  "subtitle": "Esineitä ja kotitöitä",
+  "icon": "🧹",
+  "words": [
+    {"fi": "matto", "es": "la alfombra"},
+    {"fi": "verho", "es": "la cortina"},
+    {"fi": "peili", "es": "el espejo"},
+    {"fi": "tyyny", "es": "la almohada"},
+    {"fi": "peitto", "es": "la manta"},
+    {"fi": "lakana", "es": "la sábana"},
+    {"fi": "pyyhe", "es": "la toalla"},
+    {"fi": "saippua", "es": "el jabón"},
+    {"fi": "hammasharja", "es": "el cepillo de dientes"},
+    {"fi": "hammastahna", "es": "la pasta de dientes"},
+    {"fi": "suihku", "es": "la ducha"},
+    {"fi": "kylpyamme", "es": "la bañera"},
+    {"fi": "hana", "es": "el grifo"},
+    {"fi": "seinä", "es": "la pared"},
+    {"fi": "laatikko (huonekalun)", "es": "el cajón"},
+    {"fi": "huonekalut", "es": "los muebles"},
+    {"fi": "nojatuoli", "es": "el sillón"},
+    {"fi": "roskakori", "es": "el cubo de basura"},
+    {"fi": "roskat", "es": "la basura"},
+    {"fi": "luuta", "es": "la escoba"},
+    {"fi": "pölynimuri", "es": "la aspiradora"},
+    {"fi": "silitysrauta", "es": "la plancha"},
+    {"fi": "sakset", "es": "las tijeras"},
+    {"fi": "lämmitys", "es": "la calefacción"},
+    {"fi": "autotalli", "es": "el garaje"}
+  ]
+}

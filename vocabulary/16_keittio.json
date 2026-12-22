@@ -1,0 +1,33 @@
+{
+  "id": "16_keittio",
+  "title": "Keittiö ja ruokapöytä",
+  "subtitle": "Astiat, ateriat ja ruoanlaitto",
+  "icon": "🍳",
+  "words": [
+    {"fi": "lautanen", "es": "el plato"},
+    {"fi": "lasi", "es": "el vaso"},
+    {"fi": "viinilasi", "es": "la copa"},
+    {"fi": "kuppi", "es": "la taza"},
+    {"fi": "haarukka", "es": "el tenedor"},
+    {"fi": "veitsi", "es": "el cuchillo"},
+    {"fi": "lusikka", "es": "la cuchara"},
+    {"fi": "pikkulusikka", "es": "la cucharilla"},
+    {"fi": "lautasliina", "es": "la servilleta"},
+    {"fi": "pöytäliina", "es": "el mantel"},
+    {"fi": "pullo", "es": "la botella"},
+    {"fi": "kattila", "es": "la olla"},
+    {"fi": "paistinpannu", "es": "la sartén"},
+    {"fi": "mikroaaltouuni", "es": "el microondas"},
+    {"fi": "aamiainen", "es": "el desayuno"},
+    {"fi": "lounas", "es": "el almuerzo / la comida"},
+    {"fi": "illallinen", "es": "la cena"},
+    {"fi": "resepti (ruoka)", "es": "la receta de cocina"},
+    {"fi": "ainesosa", "es": "el ingrediente"},
+    {"fi": "keittää", "es": "hervir / cocer"},
+    {"fi": "paistaa (pannulla)", "es": "freír"},
+    {"fi": "leikata", "es": "cortar"},
+    {"fi": "sekoittaa", "es": "mezclar"},
+    {"fi": "herkullinen", "es": "delicioso / deliciosa"},
+    {"fi": "tarjoilija", "es": "el camarero / la camarera"}
+  ]
+}

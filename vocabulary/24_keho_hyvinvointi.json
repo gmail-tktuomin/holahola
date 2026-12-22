@@ -1,0 +1,33 @@
+{
+  "id": "24_keho_hyvinvointi",
+  "title": "Keho ja hyvinvointi",
+  "subtitle": "Lisää kehosta ja terveydestä",
+  "icon": "💪",
+  "words": [
+    {"fi": "hiukset", "es": "el pelo / el cabello"},
+    {"fi": "kaula / niska", "es": "el cuello"},
+    {"fi": "kurkku (keho)", "es": "la garganta"},
+    {"fi": "olkapää", "es": "el hombro"},
+    {"fi": "käsivarsi", "es": "el brazo"},
+    {"fi": "kyynärpää", "es": "el codo"},
+    {"fi": "polvi", "es": "la rodilla"},
+    {"fi": "nilkka", "es": "el tobillo"},
+    {"fi": "kynsi", "es": "la uña"},
+    {"fi": "iho", "es": "la piel"},
+    {"fi": "luu", "es": "el hueso"},
+    {"fi": "veri", "es": "la sangre"},
+    {"fi": "aivot", "es": "el cerebro"},
+    {"fi": "keuhkot", "es": "los pulmones"},
+    {"fi": "kieli (suussa)", "es": "la lengua"},
+    {"fi": "huulet", "es": "los labios"},
+    {"fi": "sairaus", "es": "la enfermedad"},
+    {"fi": "haava", "es": "la herida"},
+    {"fi": "sairaanhoitaja", "es": "el enfermero / la enfermera"},
+    {"fi": "hammaslääkäri", "es": "el dentista / la dentista"},
+    {"fi": "potilas", "es": "el paciente / la paciente"},
+    {"fi": "ajanvaraus / tapaaminen", "es": "la cita"},
+    {"fi": "ambulanssi", "es": "la ambulancia"},
+    {"fi": "raskaana", "es": "embarazada"},
+    {"fi": "parantua", "es": "curarse / recuperarse"}
+  ]
+}

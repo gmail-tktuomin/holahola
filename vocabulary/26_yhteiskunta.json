@@ -1,0 +1,33 @@
+{
+  "id": "26_yhteiskunta",
+  "title": "Yhteiskunta",
+  "subtitle": "Politiikka, oikeus ja yhteiset asiat",
+  "icon": "🏛️",
+  "words": [
+    {"fi": "hallitus", "es": "el gobierno"},
+    {"fi": "laki", "es": "la ley"},
+    {"fi": "vaalit", "es": "las elecciones"},
+    {"fi": "äänestää", "es": "votar"},
+    {"fi": "presidentti", "es": "el presidente / la presidenta"},
+    {"fi": "kuningas", "es": "el rey"},
+    {"fi": "kuningatar", "es": "la reina"},
+    {"fi": "puolue", "es": "el partido político"},
+    {"fi": "kansalainen", "es": "el ciudadano / la ciudadana"},
+    {"fi": "oikeus (etuus)", "es": "el derecho"},
+    {"fi": "vapaus", "es": "la libertad"},
+    {"fi": "tasa-arvo", "es": "la igualdad"},
+    {"fi": "rauha", "es": "la paz"},
+    {"fi": "sota", "es": "la guerra"},
+    {"fi": "köyhyys", "es": "la pobreza"},
+    {"fi": "rikos", "es": "el delito"},
+    {"fi": "varas", "es": "el ladrón / la ladrona"},
+    {"fi": "poliisi", "es": "la policía"},
+    {"fi": "vankila", "es": "la cárcel"},
+    {"fi": "tuomari", "es": "el juez / la jueza"},
+    {"fi": "vero", "es": "el impuesto"},
+    {"fi": "maahanmuuttaja", "es": "el inmigrante / la inmigrante"},
+    {"fi": "lakko", "es": "la huelga"},
+    {"fi": "mielenosoitus", "es": "la manifestación"},
+    {"fi": "ilmastonmuutos", "es": "el cambio climático"}
+  ]
+}

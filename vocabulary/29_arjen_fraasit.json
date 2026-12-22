@@ -1,0 +1,33 @@
+{
+  "id": "29_arjen_fraasit",
+  "title": "Arjen fraasit",
+  "subtitle": "Valmiita lauseita keskusteluun",
+  "icon": "🗣️",
+  "words": [
+    {"fi": "mitä kuuluu?", "es": "¿qué tal? / ¿cómo estás?"},
+    {"fi": "hauska tavata", "es": "encantado / encantada"},
+    {"fi": "mikä sinun nimesi on?", "es": "¿cómo te llamas?"},
+    {"fi": "nimeni on…", "es": "me llamo…"},
+    {"fi": "mistä olet kotoisin?", "es": "¿de dónde eres?"},
+    {"fi": "olen Suomesta", "es": "soy de Finlandia"},
+    {"fi": "en ymmärrä", "es": "no entiendo"},
+    {"fi": "en tiedä", "es": "no sé"},
+    {"fi": "voitko toistaa?", "es": "¿puedes repetir?"},
+    {"fi": "puhu hitaammin, kiitos", "es": "habla más despacio, por favor"},
+    {"fi": "paljonko tämä maksaa?", "es": "¿cuánto cuesta esto?"},
+    {"fi": "lasku, kiitos", "es": "la cuenta, por favor"},
+    {"fi": "missä on vessa?", "es": "¿dónde está el baño?"},
+    {"fi": "paljonko kello on?", "es": "¿qué hora es?"},
+    {"fi": "voitko auttaa minua?", "es": "¿me puedes ayudar?"},
+    {"fi": "minulla on nälkä", "es": "tengo hambre"},
+    {"fi": "minulla on jano", "es": "tengo sed"},
+    {"fi": "minulla on kiire", "es": "tengo prisa"},
+    {"fi": "ei se mitään", "es": "no pasa nada"},
+    {"fi": "totta kai", "es": "claro / por supuesto"},
+    {"fi": "onnea! / onnittelut!", "es": "¡felicidades!"},
+    {"fi": "hyvää ruokahalua", "es": "buen provecho"},
+    {"fi": "kippis!", "es": "¡salud!"},
+    {"fi": "nähdään huomenna", "es": "hasta mañana"},
+    {"fi": "hyvää matkaa", "es": "buen viaje"}
+  ]
+}

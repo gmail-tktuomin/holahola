@@ -1,0 +1,33 @@
+{
+  "id": "21_harrastukset_urheilu",
+  "title": "Harrastukset ja urheilu",
+  "subtitle": "Vapaa-aika ja liikunta",
+  "icon": "⚽",
+  "words": [
+    {"fi": "urheilu", "es": "el deporte"},
+    {"fi": "jalkapallo", "es": "el fútbol"},
+    {"fi": "koripallo", "es": "el baloncesto"},
+    {"fi": "uinti", "es": "la natación"},
+    {"fi": "juosta", "es": "correr"},
+    {"fi": "uida", "es": "nadar"},
+    {"fi": "hiihtää / lasketella", "es": "esquiar"},
+    {"fi": "pyöräillä", "es": "montar en bicicleta"},
+    {"fi": "tanssia", "es": "bailar"},
+    {"fi": "laulaa", "es": "cantar"},
+    {"fi": "pelata / leikkiä", "es": "jugar"},
+    {"fi": "soittaa (soitinta)", "es": "tocar un instrumento"},
+    {"fi": "matkustaa", "es": "viajar"},
+    {"fi": "valokuvata", "es": "sacar fotos"},
+    {"fi": "kuntosali", "es": "el gimnasio"},
+    {"fi": "joukkue", "es": "el equipo"},
+    {"fi": "pelaaja", "es": "el jugador / la jugadora"},
+    {"fi": "ottelu", "es": "el partido"},
+    {"fi": "pallo", "es": "la pelota / el balón"},
+    {"fi": "voittaa", "es": "ganar"},
+    {"fi": "hävitä", "es": "perder"},
+    {"fi": "valmentaja", "es": "el entrenador / la entrenadora"},
+    {"fi": "harjoitella / treenata", "es": "entrenar"},
+    {"fi": "vaellus", "es": "el senderismo"},
+    {"fi": "vapaa-aika", "es": "el tiempo libre"}
+  ]
+}

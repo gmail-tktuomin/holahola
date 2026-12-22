@@ -1,0 +1,33 @@
+{
+  "id": "17_ruokakauppa",
+  "title": "Vihannekset, hedelmät ja herkut",
+  "subtitle": "Lisää sanoja ruokakauppaan",
+  "icon": "🛒",
+  "words": [
+    {"fi": "salaatti", "es": "la ensalada"},
+    {"fi": "salaatti (lehtisalaatti)", "es": "la lechuga"},
+    {"fi": "kurkku (vihannes)", "es": "el pepino"},
+    {"fi": "porkkana", "es": "la zanahoria"},
+    {"fi": "paprika", "es": "el pimiento"},
+    {"fi": "munakoiso", "es": "la berenjena"},
+    {"fi": "kesäkurpitsa", "es": "el calabacín"},
+    {"fi": "pinaatti", "es": "las espinacas"},
+    {"fi": "sieni", "es": "el champiñón / la seta"},
+    {"fi": "pavut", "es": "las judías / los frijoles"},
+    {"fi": "linssit", "es": "las lentejas"},
+    {"fi": "kikherneet", "es": "los garbanzos"},
+    {"fi": "oliivi", "es": "la aceituna"},
+    {"fi": "sitruuna", "es": "el limón"},
+    {"fi": "mansikka", "es": "la fresa"},
+    {"fi": "viinirypäle", "es": "la uva"},
+    {"fi": "päärynä", "es": "la pera"},
+    {"fi": "persikka", "es": "el melocotón"},
+    {"fi": "vesimeloni", "es": "la sandía"},
+    {"fi": "ananas", "es": "la piña"},
+    {"fi": "kinkku", "es": "el jamón"},
+    {"fi": "makkara", "es": "la salchicha"},
+    {"fi": "katkaravut", "es": "las gambas"},
+    {"fi": "suklaa", "es": "el chocolate"},
+    {"fi": "jäätelö", "es": "el helado"}
+  ]
+}

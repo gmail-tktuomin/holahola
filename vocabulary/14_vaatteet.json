@@ -1,0 +1,33 @@
+{
+  "id": "14_vaatteet",
+  "title": "Vaatteet ja asusteet",
+  "subtitle": "Mitä puet päällesi",
+  "icon": "👗",
+  "words": [
+    {"fi": "vaatteet", "es": "la ropa"},
+    {"fi": "paita / kauluspaita", "es": "la camisa"},
+    {"fi": "t-paita", "es": "la camiseta"},
+    {"fi": "housut", "es": "los pantalones"},
+    {"fi": "farkut", "es": "los vaqueros"},
+    {"fi": "hame", "es": "la falda"},
+    {"fi": "mekko", "es": "el vestido"},
+    {"fi": "villapaita", "es": "el jersey"},
+    {"fi": "takki", "es": "el abrigo"},
+    {"fi": "pikkutakki / takki (lyhyt)", "es": "la chaqueta"},
+    {"fi": "sukat", "es": "los calcetines"},
+    {"fi": "kengät", "es": "los zapatos"},
+    {"fi": "saappaat", "es": "las botas"},
+    {"fi": "lenkkarit", "es": "las zapatillas de deporte"},
+    {"fi": "hattu", "es": "el sombrero"},
+    {"fi": "lippalakki", "es": "la gorra"},
+    {"fi": "kaulahuivi", "es": "la bufanda"},
+    {"fi": "käsineet", "es": "los guantes"},
+    {"fi": "vyö", "es": "el cinturón"},
+    {"fi": "uimapuku", "es": "el bañador"},
+    {"fi": "alusvaatteet", "es": "la ropa interior"},
+    {"fi": "silmälasit", "es": "las gafas"},
+    {"fi": "aurinkolasit", "es": "las gafas de sol"},
+    {"fi": "rannekello", "es": "el reloj"},
+    {"fi": "käsilaukku", "es": "el bolso"}
+  ]
+}

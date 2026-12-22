@@ -1,0 +1,33 @@
+{
+  "id": "15_tunteet_luonne",
+  "title": "Tunteet ja luonne",
+  "subtitle": "Miltä tuntuu ja millainen ihminen on",
+  "icon": "😊",
+  "words": [
+    {"fi": "vihainen", "es": "enfadado / enfadada"},
+    {"fi": "huolestunut", "es": "preocupado / preocupada"},
+    {"fi": "hermostunut", "es": "nervioso / nerviosa"},
+    {"fi": "rauhallinen", "es": "tranquilo / tranquila"},
+    {"fi": "yllättynyt", "es": "sorprendido / sorprendida"},
+    {"fi": "ylpeä", "es": "orgulloso / orgullosa"},
+    {"fi": "kateellinen / mustasukkainen", "es": "celoso / celosa"},
+    {"fi": "rakastunut", "es": "enamorado / enamorada"},
+    {"fi": "yksinäinen", "es": "solo / sola"},
+    {"fi": "tyytyväinen", "es": "contento / contenta"},
+    {"fi": "pettynyt", "es": "decepcionado / decepcionada"},
+    {"fi": "ystävällinen", "es": "amable"},
+    {"fi": "mukava (ihminen)", "es": "simpático / simpática"},
+    {"fi": "epämiellyttävä (ihminen)", "es": "antipático / antipática"},
+    {"fi": "ujo", "es": "tímido / tímida"},
+    {"fi": "hauska", "es": "divertido / divertida"},
+    {"fi": "vakava", "es": "serio / seria"},
+    {"fi": "älykäs", "es": "inteligente"},
+    {"fi": "ahkera", "es": "trabajador / trabajadora"},
+    {"fi": "laiska", "es": "perezoso / perezosa"},
+    {"fi": "antelias", "es": "generoso / generosa"},
+    {"fi": "itsekäs", "es": "egoísta"},
+    {"fi": "rohkea", "es": "valiente"},
+    {"fi": "vilpitön", "es": "sincero / sincera"},
+    {"fi": "kärsivällinen", "es": "paciente"}
+  ]
+}

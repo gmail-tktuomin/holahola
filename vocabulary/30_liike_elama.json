@@ -1,0 +1,33 @@
+{
+  "id": "30_liike_elama",
+  "title": "Liike-elämä",
+  "subtitle": "Yritykset, myynti ja projektit",
+  "icon": "📈",
+  "words": [
+    {"fi": "yritys", "es": "la empresa"},
+    {"fi": "myynti", "es": "las ventas"},
+    {"fi": "markkinointi", "es": "el marketing"},
+    {"fi": "myydä", "es": "vender"},
+    {"fi": "tarjous (hintatarjous)", "es": "el presupuesto"},
+    {"fi": "sopimuksen allekirjoittaminen", "es": "la firma del contrato"},
+    {"fi": "allekirjoittaa", "es": "firmar"},
+    {"fi": "neuvotella", "es": "negociar"},
+    {"fi": "neuvottelu", "es": "la negociación"},
+    {"fi": "hanke / projekti", "es": "el proyecto"},
+    {"fi": "määräaika", "es": "el plazo"},
+    {"fi": "tavoite", "es": "el objetivo"},
+    {"fi": "tulos", "es": "el resultado"},
+    {"fi": "voitto (raha)", "es": "el beneficio"},
+    {"fi": "tappio (raha)", "es": "la pérdida"},
+    {"fi": "sijoittaa / investoida", "es": "invertir"},
+    {"fi": "kasvu", "es": "el crecimiento"},
+    {"fi": "kilpailu (markkinoilla)", "es": "la competencia"},
+    {"fi": "palvelu", "es": "el servicio"},
+    {"fi": "tuote", "es": "el producto"},
+    {"fi": "toimittaja (tavarantoimittaja)", "es": "el proveedor / la proveedora"},
+    {"fi": "työntekijä", "es": "el empleado / la empleada"},
+    {"fi": "esitys", "es": "la presentación"},
+    {"fi": "raportti", "es": "el informe"},
+    {"fi": "työhaastattelu", "es": "la entrevista de trabajo"}
+  ]
+}

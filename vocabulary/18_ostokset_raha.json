@@ -1,0 +1,33 @@
+{
+  "id": "18_ostokset_raha",
+  "title": "Ostokset ja raha",
+  "subtitle": "Kaupassa ja pankissa asiointi",
+  "icon": "💶",
+  "words": [
+    {"fi": "raha", "es": "el dinero"},
+    {"fi": "hinta", "es": "el precio"},
+    {"fi": "käteinen", "es": "el efectivo"},
+    {"fi": "luottokortti", "es": "la tarjeta de crédito"},
+    {"fi": "kolikko", "es": "la moneda"},
+    {"fi": "seteli", "es": "el billete de banco"},
+    {"fi": "vaihtoraha", "es": "el cambio"},
+    {"fi": "kuitti", "es": "el recibo / el tique"},
+    {"fi": "lasku", "es": "la cuenta / la factura"},
+    {"fi": "alennus", "es": "el descuento"},
+    {"fi": "alennusmyynti", "es": "las rebajas"},
+    {"fi": "tarjous", "es": "la oferta"},
+    {"fi": "koko (vaate)", "es": "la talla"},
+    {"fi": "sovituskoppi", "es": "el probador"},
+    {"fi": "kassa", "es": "la caja"},
+    {"fi": "asiakas", "es": "el cliente / la clienta"},
+    {"fi": "kauppa (liike)", "es": "la tienda"},
+    {"fi": "supermarketti", "es": "el supermercado"},
+    {"fi": "tori", "es": "el mercado"},
+    {"fi": "kauppakeskus", "es": "el centro comercial"},
+    {"fi": "leipomo", "es": "la panadería"},
+    {"fi": "kirjakauppa", "es": "la librería"},
+    {"fi": "pankki", "es": "el banco"},
+    {"fi": "pankkiautomaatti", "es": "el cajero automático"},
+    {"fi": "ilmainen", "es": "gratis / gratuito"}
+  ]
+}

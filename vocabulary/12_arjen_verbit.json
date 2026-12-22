@@ -1,0 +1,33 @@
+{
+  "id": "12_arjen_verbit",
+  "title": "Arjen verbit",
+  "subtitle": "Mitä teemme joka päivä",
+  "icon": "⏰",
+  "words": [
+    {"fi": "herätä", "es": "despertarse"},
+    {"fi": "nousta sängystä", "es": "levantarse"},
+    {"fi": "käydä suihkussa", "es": "ducharse"},
+    {"fi": "pukeutua", "es": "vestirse"},
+    {"fi": "syödä aamiaista", "es": "desayunar"},
+    {"fi": "syödä lounasta", "es": "comer / almorzar"},
+    {"fi": "syödä illallista", "es": "cenar"},
+    {"fi": "juoda", "es": "beber"},
+    {"fi": "nukkua", "es": "dormir"},
+    {"fi": "mennä nukkumaan", "es": "acostarse"},
+    {"fi": "siivota", "es": "limpiar"},
+    {"fi": "pestä", "es": "lavar"},
+    {"fi": "laittaa ruokaa", "es": "cocinar"},
+    {"fi": "työskennellä", "es": "trabajar"},
+    {"fi": "opiskella", "es": "estudiar"},
+    {"fi": "levätä", "es": "descansar"},
+    {"fi": "ostaa", "es": "comprar"},
+    {"fi": "maksaa", "es": "pagar"},
+    {"fi": "avata", "es": "abrir"},
+    {"fi": "sulkea", "es": "cerrar"},
+    {"fi": "sytyttää / laittaa päälle", "es": "encender"},
+    {"fi": "sammuttaa", "es": "apagar"},
+    {"fi": "odottaa / toivoa", "es": "esperar"},
+    {"fi": "kävellä", "es": "caminar / andar"},
+    {"fi": "ajaa autoa", "es": "conducir"}
+  ]
+}

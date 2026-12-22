@@ -1,0 +1,33 @@
+{
+  "id": "20_teknologia",
+  "title": "Teknologia ja internet",
+  "subtitle": "Laitteet, verkko ja sovellukset",
+  "icon": "💻",
+  "words": [
+    {"fi": "matkapuhelin", "es": "el móvil"},
+    {"fi": "kannettava tietokone", "es": "el portátil"},
+    {"fi": "näyttö", "es": "la pantalla"},
+    {"fi": "näppäimistö", "es": "el teclado"},
+    {"fi": "hiiri (tietokone)", "es": "el ratón del ordenador"},
+    {"fi": "tulostin", "es": "la impresora"},
+    {"fi": "laturi", "es": "el cargador"},
+    {"fi": "akku", "es": "la batería"},
+    {"fi": "kuulokkeet", "es": "los auriculares"},
+    {"fi": "verkkosivu", "es": "la página web"},
+    {"fi": "sovellus", "es": "la aplicación"},
+    {"fi": "salasana", "es": "la contraseña"},
+    {"fi": "käyttäjä", "es": "el usuario / la usuaria"},
+    {"fi": "tiedosto", "es": "el archivo"},
+    {"fi": "kansio", "es": "la carpeta"},
+    {"fi": "linkki", "es": "el enlace"},
+    {"fi": "viesti", "es": "el mensaje"},
+    {"fi": "sosiaalinen media", "es": "las redes sociales"},
+    {"fi": "tekoäly", "es": "la inteligencia artificial"},
+    {"fi": "ohjelmoija", "es": "el programador / la programadora"},
+    {"fi": "ladata (netistä)", "es": "descargar"},
+    {"fi": "ladata (akku)", "es": "cargar la batería"},
+    {"fi": "tallentaa", "es": "guardar"},
+    {"fi": "poistaa (tiedosto)", "es": "borrar / eliminar"},
+    {"fi": "yhteys", "es": "la conexión"}
+  ]
+}
