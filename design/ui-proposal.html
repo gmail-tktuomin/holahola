@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hablamos-ulkoasuehdotus</title>
+<meta name="claude:search" content="Clickable UI proposal for Hablamos, a Spanish learning app for Finnish speakers. Topics are azulejo tiles that get painted as they are completed; the page has a topic list, a grammar quiz with inline feedback, flip flashcards and a results view, in three switchable colour palettes. App mockup, prototype, restyle.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#eaf0ff;--ink:#10204d;--muted:#51608c;--line:#b9c7ee;--band:#1642b8;--onband:#fff;--pri:#1642b8;--onpri:#fff;--sun:#ffc629;--ok:#0b7a55;--okbg:#dcf5ea;--near:#855800;--nearbg:#fff1c7;--bad:#c22a20;--badbg:#ffe5e1;--tile:#fff;--t1:#1642b8;--t2:#ffc629;--t3:#d8352a;--t4:#4f9be8}
+:root[data-p=sevilla]{--soft:#ffeede;--ink:#3b1030;--muted:#7d4a68;--line:#efc3ae;--band:#b81f63;--pri:#b81f63;--sun:#ffb52e;--t1:#b81f63;--t2:#ffb52e;--t3:#1d6fa5;--t4:#f0744a}
+:root[data-p=yo]{color-scheme:dark;--bg:#0e1838;--soft:#1a2856;--ink:#eef2ff;--muted:#a9b6e0;--line:#3b4c88;--band:#152a6e;--pri:#ffc629;--onpri:#10204d;--ok:#5fdcaa;--okbg:#123c3d;--near:#ffd566;--nearbg:#3d3a35;--bad:#ff9a8f;--badbg:#48243d;--tile:#eef2ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 "Alegreya Sans",Candara,"Trebuchet MS",sans-serif;overflow-x:clip;transition:background .3s,color .3s}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;text-wrap:balance}h2{font-size:26px;line-height:1.15;font-weight:800}h3{font-size:19px;line-height:1.2;font-weight:700}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+.pick{background:var(--soft);font-size:15px}.pick .in{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding-block:4px}
+.pick button{border:0;background:none;min-height:44px;padding:0 10px;border-radius:8px;display:flex;gap:7px;align-items:center}
+.pick button[aria-pressed=true]{background:var(--bg);font-weight:700}
+.pick i{width:14px;height:14px;border:1px solid var(--muted);transform:rotate(45deg)}
+header{background:var(--band);color:var(--onband)}
+header .in{display:flex;align-items:center;gap:6px;min-height:64px}
+header a{color:inherit;text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 12px;border-radius:8px;font-weight:700}
+header a.logo{font-size:25px;font-weight:800;margin-right:auto;padding-left:0}
+header a[aria-current]{box-shadow:inset 0 -3px var(--sun);border-radius:0}
+.btn{border:0;border-radius:10px;min-height:50px;padding:0 24px;font-weight:700;font-size:18px;background:var(--pri);color:var(--onpri);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px) scale(.98)}
+.btn.sun{background:var(--sun);color:#10204d}.btn.ghost{background:none;box-shadow:inset 0 0 0 2px var(--line);color:var(--ink)}
+.hero{background:var(--band);color:var(--onband)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(20px,4vw,48px)}
+.hero p{margin:14px 0 24px;font-size:19px;max-width:32em}.hero small{display:block;margin-top:16px;font-size:15px}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.wall button{border:0;padding:0;background:none;aspect-ratio:1;transition:transform .2s;position:relative;border-radius:3px}
+.wall button:hover,.wall button:focus-visible{transform:scale(1.09);z-index:1}
+.wall .next{outline:4px solid var(--sun);z-index:1;animation:pulse 2.4s ease-in-out 3}
+@keyframes pulse{50%{transform:scale(1.07)}}
+svg.t{display:block;width:100%;height:100%;border-radius:3px;background:var(--tile)}
+svg.t:not(.done){background:color-mix(in srgb,var(--tile) 78%,var(--band))}
+svg.t:not(.done) .p{fill:none!important;stroke:var(--t1);stroke-opacity:.45;stroke-width:1.5}
+:root[data-p=yo] .t{--t1:#1642b8}
+.paint .p{animation:paint .5s cubic-bezier(.3,1.5,.5,1) backwards;animation-delay:calc(var(--d)*110ms + .2s);transform-origin:50px 50px}
+@keyframes paint{from{transform:scale(0) rotate(-40deg)}}
+main{padding-block:32px 64px}
+.lv{margin-bottom:36px}.lv>div:first-child{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.lv>div:first-child span{color:var(--muted)}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:12px 0;transition:background .2s}
+.row:hover{background:var(--soft)}.row>span:first-child{width:56px;height:56px}
+.row small{display:block;font-size:15px;line-height:1.3;color:var(--muted)}.row b{font-size:17px;white-space:nowrap}
+.narrow{max-width:760px;margin:auto}
+.steps{display:flex;gap:5px;margin:20px 0 28px}.steps i{flex:1;height:10px;border-radius:3px;background:var(--soft);transition:background .3s}
+.steps i.ok{background:var(--ok)}.steps i.near{background:var(--sun)}.steps i.bad{background:var(--bad)}.steps i.now{box-shadow:inset 0 0 0 2px var(--pri)}
+.top{display:flex;justify-content:space-between;color:var(--muted)}
+.slide{animation:slide .35s ease-out}@keyframes slide{from{transform:translateX(36px);opacity:0}}
+.q{font-size:clamp(24px,3.6vw,32px);line-height:1.3;font-weight:700;margin:4px 0 6px}
+.muted{color:var(--muted)}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opts button{display:flex;gap:14px;align-items:center;text-align:left;min-height:56px;padding:8px 14px;border-radius:10px;border:2px solid var(--line);background:none;font-size:19px;transition:border-color .15s,transform .15s}
+.opts button:not(:disabled):hover{border-color:var(--pri);transform:translateX(4px)}.opts button:disabled{cursor:default}
+.opts kbd{font:700 15px/28px inherit;font-family:inherit;width:28px;height:28px;text-align:center;border-radius:6px;background:var(--soft)}
+.opts .ok{border-color:var(--ok);background:var(--okbg)}.opts .bad{border-color:var(--bad);background:var(--badbg)}
+.field{width:100%;min-height:58px;font-size:21px;padding:0 16px;margin-top:22px;border-radius:10px;border:2px solid var(--line);background:var(--bg)}
+.field:focus{border-color:var(--pri);outline:0}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}.keys button{width:44px;height:44px;border:0;border-radius:8px;background:var(--soft);font-size:20px;font-weight:700}
+.fb{position:relative;margin-top:22px;padding:20px;border-radius:12px;animation:up .4s cubic-bezier(.2,1.4,.4,1)}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.fb.ok{background:var(--okbg)}.fb.near{background:var(--nearbg)}.fb.bad{background:var(--badbg)}
+.fb.ok h2{color:var(--ok)}.fb.near h2{color:var(--near)}.fb.bad h2{color:var(--bad)}
+.fb p{margin:8px 0}.fb .btn{margin-top:10px;width:100%}.fb mark{background:none;color:inherit;text-decoration:underline 3px;text-underline-offset:4px}
+.ans{font-size:21px;font-weight:700}
+.bit{position:absolute;left:40px;top:20px;width:12px;height:12px;pointer-events:none}
+.shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+.deck{position:relative;height:300px;margin:24px 0;perspective:1100px}
+.deck::before,.deck::after{content:"";position:absolute;inset:0;border-radius:16px;background:var(--soft);border:2px solid var(--line);transform:translateY(12px) scale(.96)}
+.deck::before{transform:translateY(24px) scale(.92)}
+.card{position:absolute;inset:0;z-index:1;border:0;padding:0;background:none;width:100%;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.card.f{transform:rotateY(180deg)}
+.card>span{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-content:center;gap:8px;padding:24px;font-size:clamp(30px,6vw,44px);line-height:1.1;font-weight:800;overflow-wrap:anywhere;background:var(--bg);border:2px solid var(--line)}
+.card>span+span{transform:rotateY(180deg);background:var(--band);color:var(--onband);border-color:var(--band)}
+.card small{font-size:16px;font-weight:500}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:40px}
+.res{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,5vw,48px);align-items:center}
+.big{font-size:72px;line-height:1;font-weight:800;margin:10px 0}
+.miss{border-top:1px solid var(--line);padding:12px 0}.miss b{color:var(--ok)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+@media(max-width:700px){.hero .in,.rows,.res{grid-template-columns:minmax(0,1fr)}.res>div:first-child{max-width:180px}header a{padding:0 9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pick"><div class="in" id="pick"><span>Väriehdotus</span></div></div>
+<header><div class="in"><a class="logo" href="#aiheet">Hablamos</a><a href="#aiheet" data-v="aiheet">Aiheet</a><a href="#kortit" data-v="kortit">Sanakortit</a></div></header>
+<div id="app"></div>
+<script>
+{
+const DATA={"topics": [{"title": "Preesens: säännölliset verbit", "subtitle": "Preesensin taivutus ja yleisimmät epäsäännölliset", "level": "A1", "total": 18}, {"title": "Artikkelit ja substantiivien suku", "subtitle": "El/la, un/una ja monikot", "level": "A1", "total": 18}, {"title": "Adjektiivit ja kongruenssi", "subtitle": "Adjektiivit taipuvat substantiivin suvun ja luvun mukaan", "level": "A1", "total": 16}, {"title": "Refleksiiviset verbit", "subtitle": "Llamarse, levantarse, vestirse ja muut reflexiivos", "level": "A2", "total": 15}, {"title": "Indefinido: säännölliset verbit", "subtitle": "Yksinkertainen mennyt aikamuoto — tapahtumat ja teot", "level": "A2", "total": 16}, {"title": "Lähitulevaisuus: ir + a + infinitiivi", "subtitle": "Voy a estudiar — suunnitelmia ja aikomuksia", "level": "A2", "total": 15}, {"title": "Modaaliverbit", "subtitle": "Poder, querer, deber, tener que, hay que", "level": "A2", "total": 15}, {"title": "Indefinido vs. Imperfecto", "subtitle": "Menneen ajan hallinta", "level": "B1", "total": 28}, {"title": "Perfekti ja pluskvamperfekti", "subtitle": "Pretérito perfecto & pluscuamperfecto", "level": "B1", "total": 25}, {"title": "Futuuri ja konditionaali", "subtitle": "Futuro simple & condicional", "level": "B1", "total": 23}, {"title": "Subjunktiivin preesens", "subtitle": "Presente de subjuntivo — muodot ja perussäännöt", "level": "B1", "total": 26}, {"title": "Subjunktiivi: konjunktiot ja aika", "subtitle": "Para que, cuando, ojalá — kontekstuaalinen subjunktiivi", "level": "B1", "total": 25}, {"title": "Käskymuodot", "subtitle": "Imperativo afirmativo y negativo", "level": "B1", "total": 22}, {"title": "Por vs. para", "subtitle": "Kaksi prepositiota, täysin eri merkitys", "level": "B1", "total": 25}, {"title": "Ser vs. estar", "subtitle": "B2-tason vivahteet ja merkityserot", "level": "B1", "total": 25}, {"title": "Objektipronominit", "subtitle": "Suora ja epäsuora objekti — tuplakäyttö", "level": "B2", "total": 21}, {"title": "Relatiivipronominit", "subtitle": "Que, quien, lo que, cuyo, donde", "level": "B2", "total": 22}, {"title": "Si-lauseet", "subtitle": "Konditionaalilauseet tyypeittäin", "level": "B2", "total": 22}, {"title": "Gerundi ja verbiperifraasit", "subtitle": "Llevar + gerundio, acabar de, volver a, dejar de…", "level": "B2", "total": 22}, {"title": "Kokoava loppuharjoitus", "subtitle": "Kaikki aiheet yhdistettynä — käännä espanjaksi", "level": "B2", "total": 16}], "quizTitle": "Indefinido vs. Imperfecto", "questions": [{"type": "multiple_choice", "question": "Ayer ___ al cine con mi hermana.", "options": ["fui", "iba"], "answer": "fui", "explanation": "Indefinido: kertaluonteinen, päättynyt tapahtuma eilen. 'Ayer' on indefinidon signaalisana."}, {"type": "fill_blank", "question": "Anoche yo no ___ bien porque los vecinos hacían mucho ruido. (dormir)", "answer": "dormí", "explanation": "Indefinido: ei nukkunut yöllä — päättynyt, spesifi ajanjakso (anoche)."}, {"type": "multiple_choice", "question": "Cuando ___ pequeño, vivíamos en Sevilla.", "options": ["fui", "era"], "answer": "era", "explanation": "Imperfecto: kuvaus lapsuuden ajasta — jatkuva taustaolosuhde, ei kertaluonteinen tapahtuma."}, {"type": "fill_blank", "question": "Todos los veranos nosotros ___ a la playa. (ir)", "answer": "íbamos", "explanation": "Imperfecto: toistuva tapa menneisyydessä ('todos los veranos')."}, {"type": "fill_blank", "question": "Cuando ___ a casa, mi familia ya estaba cenando. (llegar, yo)", "answer": "llegué", "explanation": "Indefinido: saapuminen on selkeästi rajattu tapahtuma. Estaba cenando = imperfecto taustatoimintana."}, {"type": "multiple_choice", "question": "Cuando era pequeño, ___ en Sevilla.", "options": ["vivimos", "vivíamos"], "answer": "vivíamos", "explanation": "Imperfecto: jatkuva tila menneisyydessä. 'Cuando era pequeño' vihjaa taustoittavasta olosuhteesta."}], "deckTitle": "Ruoka ja juoma", "words": [{"fi": "leipä", "es": "el pan"}, {"fi": "liha", "es": "la carne"}, {"fi": "kala", "es": "el pescado"}, {"fi": "kana", "es": "el pollo"}, {"fi": "kananmuna", "es": "el huevo"}, {"fi": "juusto", "es": "el queso"}, {"fi": "maito", "es": "la leche"}, {"fi": "voi", "es": "la mantequilla"}, {"fi": "riisi", "es": "el arroz"}, {"fi": "pasta", "es": "la pasta"}]};
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Palettes
+const pals=[['azulejo','Azulejo (suositus)','#1642b8'],['sevilla','Sevilla','#b81f63'],['yo','Yö','#0e1838']];
+const setPal=p=>{document.documentElement.dataset.p=p;document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p))};
+$('#pick').insertAdjacentHTML('beforeend',pals.map(([p,n,c])=>`<button data-p="${p}"><i style="background:${c}"></i>${n}</button>`).join(''));
+$('#pick').onclick=e=>{const b=e.target.closest('button');if(b)setPal(b.dataset.p)};
+setPal('azulejo');
+
+// Tiles: five motifs, each a list of [svg shape, colour, rotations]
+const four=[0,90,180,270],eight=[0,45,90,135,180,225,270,315];
+const motifs=[
+ [['<circle cx="0" cy="0" r="24"/>',1,four],['<ellipse cx="50" cy="26" rx="8" ry="19"/>',2,eight],['<circle cx="50" cy="50" r="11"/>',3,[0]]],
+ [['<path d="M0 0H30L0 30Z"/>',4,four],['<rect x="24" y="24" width="52" height="52"/>',1,[0,45]],['<circle cx="50" cy="50" r="17"/>',2,[0]],['<circle cx="50" cy="50" r="7"/>',3,[0]]],
+ [['<circle cx="50" cy="27" r="19"/>',1,four],['<path d="M0 0H18L0 18Z"/>',3,four],['<path d="M50 26 74 50 50 74 26 50Z"/>',2,[0]],['<circle cx="50" cy="50" r="8"/>',1,[0]]],
+ [['<path d="M0 0H46A46 46 0 0 1 0 46Z"/>',1,four],['<path d="M0 0H28A28 28 0 0 1 0 28Z"/>',2,four],['<path d="M50 30 70 50 50 70 30 50Z"/>',3,[0]]],
+ [['<path d="M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z"/>',1,four],['<path d="M50 4 58 22 50 40 42 22Z"/>',2,four],['<circle cx="50" cy="50" r="9"/>',3,[0]]]];
+const tile=(i,done,cls='')=>{let d=0;const swap=Math.floor(i/5)%4;
+ return `<svg class="t ${done?'done':''} ${cls}" viewBox="0 0 100 100" aria-hidden="true">${motifs[i%5].map(([s,c,r])=>r.map(a=>`<g transform="rotate(${a} 50 50)">${s.replace('/>',` class="p" style="--d:${d++};fill:var(--t${(c-1+swap)%4+1})"/>`)}</g>`).join('')).join('')}</svg>`};
+
+// Sample progress: first seven topics done
+const T=DATA.topics.map((t,i)=>({...t,i,best:i<7?t.total-[1,0,3,2,0,4,1][i]:null}));
+const nextI=7;
+
+const views={
+ aiheet(){
+  const n=T[nextI],done=T.filter(t=>t.best!==null).length;
+  app.innerHTML=`<section class="hero"><div class="in"><div><h1>${esc(n.title)}</h1><p>${esc(n.subtitle)}. Seuraava aiheesi, ${n.total} kysymystä.</p><button class="btn sun" data-go="harjoitus">Aloita harjoitus</button><small>${done}/${T.length} laattaa maalattu. Esimerkkiedistyminen.</small></div><div class="wall">${T.map(t=>`<button data-go="harjoitus" class="${t.i===nextI?'next':''}" aria-label="${esc(t.title)}, ${t.best===null?'tekemättä':'valmis'}" title="${esc(t.title)}">${tile(t.i,t.best!==null)}</button>`).join('')}</div></div></section>
+  <main class="in">${[...new Set(T.map(t=>t.level))].map(l=>{const g=T.filter(t=>t.level===l);return `<section class="lv"><div><h2>${esc(l)}</h2><span>${g.filter(t=>t.best!==null).length}/${g.length} valmiina</span></div><div class="rows">${g.map(t=>`<button class="row" data-go="harjoitus"><span>${tile(t.i,t.best!==null)}</span><span><h3>${esc(t.title)}</h3><small>${esc(t.subtitle)}</small></span><b>${t.best===null?t.total+' kys.':t.best+'/'+t.total}</b></button>`).join('')}</div></section>`}).join('')}</main>`},
+ harjoitus(){run=DATA.questions;idx=0;res=[];quiz()},
+ kortit(){deck=DATA.words;left=[];cur=0;known=0;cards()},
+ tulos(){if(!res.length)res=run.map((q,i)=>({k:i===1?'bad':i===3?'near':'ok',u:''}));result()}
+};
+
+// Answer check mirrors app.py: accents and small typos keep the point
+const norm=s=>s.normalize('NFC').toLowerCase().replace(/[\p{P}\p{S}]/gu,' ').trim().replace(/\s+/g,' ');
+const bare=s=>s.normalize('NFD').replace(/\p{M}/gu,'');
+const dist=(a,b)=>{const d=[...Array(a.length+1)].map((_,i)=>[...Array(b.length+1)].map((_,j)=>i*j?0:i+j));
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}
+ return d[a.length][b.length]};
+const slip=(u,t)=>{if(t.length<4||dist(u,t)!==1)return false;if(u.length===t.length&&[...u].sort().join()===[...t].sort().join())return true;
+ let i=0;while(i<u.length&&i<t.length&&u[i]===t[i])i++;
+ if(u.length>t.length&&i&&u[i]===u[i-1]&&!/[aeiou]/.test(u[i]))return true;
+ return u.endsWith(t.slice(-3))&&!/[aeiou]/.test((u.length>=t.length?u[i]:'')+(u.length<=t.length?t[i]:''))};
+const close=(u,t)=>{const m=Math.max(u.length,t.length);if(dist(u,t)*10<=m)return true;const x=u.split(' '),y=t.split(' ');if(m>=10||x.length!==y.length)return false;const w=x.map((a,i)=>[a,y[i]]).filter(([a,b])=>a!==b);return w.length===1&&slip(...w[0])};
+const check=(q,u)=>{const A=[].concat(q.answer);if(q.options)return A.includes(u)?'ok':'bad';const n=norm(u);
+ if(A.some(a=>norm(a)===n))return 'ok';
+ if(A.some(a=>bare(norm(a))===bare(n)))return 'accent';
+ return A.some(a=>close(bare(n),bare(norm(a))))?'typo':'bad'};
+// Underline the letters of the right answer that the user missed
+const diff=(a,u)=>{const x=[...a],y=[...u.toLowerCase()],L=x.map(()=>[]);const l=(i,j)=>i>=x.length||j>=y.length?0:L[i][j]??=x[i].toLowerCase()===y[j]?1+l(i+1,j+1):Math.max(l(i+1,j),l(i,j+1));
+ let i=0,j=0,o='';while(i<x.length){if(j<y.length&&x[i].toLowerCase()===y[j]){o+=esc(x[i]);i++;j++}else if(j<y.length&&l(i,j+1)>=l(i+1,j))j++;else o+=`<mark>${esc(x[i++])}</mark>`}return o};
+
+let run=DATA.questions,idx=0,res=[],cur=0,known=0,busy=false,deck=DATA.words,left=[];
+const cls=k=>k==='accent'||k==='typo'?'near':k;
+const quiz=()=>{const q=run[idx];
+ app.innerHTML=`<main class="in"><div class="narrow"><div class="top"><span>${esc(DATA.quizTitle)}</span><span>${idx+1}/${run.length}</span></div><div class="steps">${run.map((_,i)=>`<i class="${res[i]?cls(res[i].k):i===idx?'now':''}"></i>`).join('')}</div>
+ <div class="slide"><p class="muted">${q.options?'Valitse oikea muoto':'Täydennä aukko'}</p><h1 class="q">${esc(q.question)}</h1>${q.context?`<p class="muted">${esc(q.context)}</p>`:''}
+ ${q.options?`<div class="opts">${q.options.map((o,i)=>`<button data-o="${i}"><kbd>${i+1}</kbd>${esc(o)}</button>`).join('')}</div>`
+ :`<form id="f"><input class="field" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Vastauksesi" placeholder="Kirjoita espanjaksi"><div class="keys">${[...'áéíóúüñ¿¡'].map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('')}</div>${q.hint?`<p class="muted" style="margin-bottom:16px">Vihje: ${esc(q.hint)}</p>`:''}<button class="btn" id="chk">Tarkista</button></form>`}</div><div id="fb" aria-live="polite"></div></div></main>`;
+ $('#ans')?.focus({preventScroll:true})};
+const answer=u=>{if(res[idx]||!u.trim())return;const q=run[idx],k=check(q,u);res[idx]={k,u};const A=[].concat(q.answer),c=cls(k);
+ const st=document.querySelectorAll('.steps i')[idx];st.className=c;
+ if(q.options)document.querySelectorAll('[data-o]').forEach(b=>{const o=q.options[b.dataset.o];b.disabled=true;if(A.includes(o))b.classList.add('ok');else if(o===u)b.classList.add('bad','shake')});
+ else{$('#ans').readOnly=true;$('.keys').remove();$('#chk').remove();if(k==='bad')$('#ans').classList.add('shake')}
+ const best=A.reduce((a,b)=>dist(norm(b),norm(u))<dist(norm(a),norm(u))?b:a);
+ $('#fb').innerHTML=`<div class="fb ${c}"><h2>${{ok:'¡Muy bien!',accent:'Oikein – tarkista aksentit',typo:'Oikein – pieni kirjoitusvirhe',bad:'Ei ihan vielä'}[k]}</h2>${k==='ok'?'':`<p class="ans">${q.options?esc(best):diff(best,u)}</p>`}<p>${esc(q.explanation||'')}</p><button class="btn" id="nx">${idx+1<run.length?'Seuraava':'Näytä tulos'}</button></div>`;
+ $('#nx').onclick=()=>{idx++;idx<run.length?quiz():location.hash='tulos'};$('#nx').focus({preventScroll:true});$('.fb').scrollIntoView({block:'nearest',behavior:calm()?'auto':'smooth'});
+ if(k!=='bad'&&!calm())for(let i=0;i<12;i++){const b=document.createElement('i');b.className='bit';b.style.background=`var(--t${i%4+1})`;$('.fb').append(b);const a=Math.PI*(1+i/11);b.animate([{transform:'rotate(45deg)',opacity:1},{transform:`translate(${Math.cos(a)*110+60}px,${Math.sin(a)*70}px) rotate(${200+i*30}deg)`,opacity:0}],{duration:750,easing:'ease-out',fill:'forwards'}).onfinish=()=>b.remove()}};
+
+const result=()=>{const right=res.filter(r=>r.k!=='bad').length,miss=run.map((q,i)=>({q,r:res[i]})).filter(x=>x.r.k==='bad');
+ app.innerHTML=`<main class="in"><div class="narrow"><div class="res"><div>${tile(7,true,'paint')}</div><div><h1>Laatta maalattu</h1><p class="big">${right}/${run.length}</p><p>${miss.length?'Kertaa vielä virheet, niin aihe jää muistiin.':'Kaikki oikein. Voit siirtyä seuraavaan aiheeseen.'}</p><div class="acts">${miss.length?'<button class="btn" id="again">Harjoittele virheet</button>':''}<button class="btn ghost" data-go="aiheet">Kaikki aiheet</button></div></div></div>
+ ${miss.length?`<h2 style="margin:36px 0 10px">Kerrattavaa</h2>${miss.map(({q})=>`<div class="miss"><p>${esc(q.question)}</p><p><b>${esc([].concat(q.answer)[0])}</b></p></div>`).join('')}`:''}</div></main>`;
+ if(miss.length)$('#again').onclick=()=>{run=miss.map(m=>m.q);idx=0;res=[];again=true;location.hash='harjoitus'}};
+let again=false;
+
+const cards=()=>{const W=deck;if(cur>=W.length){app.innerHTML=`<main class="in"><div class="narrow"><h1>Pakka käyty läpi</h1><p class="big">${known}/${W.length}</p><p>${left.length?'Seuraavalla kierroksella tulevat vain sanat, joita et tiennyt.':'Osasit kaikki sanat.'}</p><div class="acts"><button class="btn" id="re">${left.length?`Kertaa ${left.length} sanaa`:'Aloita alusta'}</button></div></div></main>`;$('#re').onclick=()=>{if(!left.length)return views.kortit();deck=left;left=[];cur=0;known=0;cards()};return}
+ const w=W[cur];busy=false;
+ app.innerHTML=`<main class="in"><div class="narrow"><div class="top"><span>${esc(DATA.deckTitle)}</span><span>${cur+1}/${W.length}, osattu ${known}</span></div><div class="deck"><button class="card" id="card"><span>${esc(w.fi)}<small>Käännä kortti</small></span><span lang="es">${esc(w.es)}</span></button></div><div class="two"><button class="btn ghost" data-k="0">En tiennyt</button><button class="btn" data-k="1">Tiesin</button></div><p class="muted" style="margin-top:16px">Näppäimistöllä: välilyönti kääntää, nuoli vasemmalle = en tiennyt, nuoli oikealle = tiesin.</p></div></main>`;
+ $('#card').onclick=()=>$('#card').classList.toggle('f');$('#card').focus({preventScroll:true})};
+const mark=k=>{if(busy)return;busy=true;known+=k;if(!k)left.push(deck[cur]);cur++;if(calm())return cards();const f=$('#card').classList.contains('f')?' rotateY(180deg)':'';
+ $('#card').animate([{transform:'translateX(0)'+f,opacity:1},{transform:`translateX(${k?70:-70}%) rotate(${k?10:-10}deg)`+f,opacity:0}],{duration:280,easing:'ease-in',fill:'forwards'}).onfinish=cards};
+
+app.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.go)location.hash=b.dataset.go;
+ else if(b.dataset.o)answer(run[idx].options[b.dataset.o]);
+ else if(b.dataset.k)mark(+b.dataset.k);
+ else if(b.dataset.c){const f=$('#ans');f.setRangeText(b.dataset.c,f.selectionStart,f.selectionEnd,'end');f.focus()}};
+app.onsubmit=e=>{e.preventDefault();if($('#ans'))answer($('#ans').value)};
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const v=location.hash.slice(1);
+ if(v==='kortit'&&$('#card')&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();mark(e.key==='ArrowRight'?1:0)}
+ if(v==='harjoitus'&&run[idx]?.options?.[e.key-1])answer(run[idx].options[e.key-1])});
+const route=()=>{const v=views[location.hash.slice(1)]?location.hash.slice(1):'aiheet';
+ document.querySelectorAll('header [data-v]').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(v==='harjoitus'&&again){again=false;quiz()}else views[v]();scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

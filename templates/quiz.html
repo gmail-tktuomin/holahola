@@ -1,93 +1,64 @@
 {% extends 'base.html' %}
-{% block title %}{{ topic.title }} — Hablamos{% endblock %}
+{% block title %}{{ topic.title }} — Harjoitus{% endblock %}
+{% set css = {'correct': 'ok', 'accent': 'near', 'typo': 'near', 'wrong': 'bad'} %}
 {% block content %}
-
-<div style="margin-bottom: 1.5rem;">
-    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
-        <a href="/" class="btn btn-outline" style="padding: 0.4rem 0.9rem; font-size: 0.85rem;">← Aiheet</a>
-        <div>
-            <h2 style="font-size: 1.2rem;">{{ topic.title }}</h2>
-            <p class="text-muted" style="font-size: 0.82rem;">{{ topic.subtitle }}</p>
-        </div>
+<div class="narrow">
+    <div class="top">
+        <a href="{{ url_for('topic_lesson', topic_id=topic.id) }}">{{ topic.title }}</a>
+        <span>{{ idx + 1 }}/{{ total }}</span>
     </div>
-    <div style="display: flex; align-items: center; gap: 1rem;">
-        <div class="progress-bar" style="flex: 1;">
-            <div class="progress-fill" style="width: {{ (idx / total * 100)|round|int }}%"></div>
-        </div>
-        <span class="text-muted" style="font-size: 0.85rem; white-space: nowrap;">{{ idx + 1 }}/{{ total }}</span>
-        <span class="text-gold" style="font-size: 0.9rem; white-space: nowrap;">★ {{ score }}</span>
+    <div class="steps" aria-hidden="true">
+        {% for i in range(total) %}<i class="{% if i < results | length %}{{ css[results[i]] }}{% if result and i == idx %} fresh{% endif %}{% elif i == idx %}now{% endif %}"></i>{% endfor %}
     </div>
-</div>
 
-<div class="card" style="margin-bottom: 1.5rem;">
-    <p style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 1rem;">
-        {% if question.type == 'multiple_choice' %}Valitse oikea muoto
-        {% elif question.type == 'fill_blank' %}Täydennä aukko
-        {% else %}Käännä espanjaksi
-        {% endif %}
-    </p>
+    <form id="quiz" method="post" autocomplete="off"{% if not result %} class="slide"{% endif %}>
+        <input type="hidden" name="idx" value="{{ idx }}">
+        <p class="muted">
+            {% if question.type == 'multiple_choice' %}Valitse oikea muoto
+            {% elif question.type == 'fill_blank' %}Täydennä aukko
+            {% else %}Käännä espanjaksi{% endif %}
+        </p>
+        <h1 class="question">{{ question.question }}</h1>
 
-    <p style="font-size: 1.15rem; line-height: 1.9; margin-bottom: {% if 'context' in question %}0.75rem{% else %}1.5rem{% endif %};">
-        {{ question.question }}
-    </p>
-
-    {% if 'context' in question %}
-    <p style="font-size: 0.88rem; color: var(--muted); font-style: italic; margin-bottom: 1.5rem;">
-        {{ question.context }}
-    </p>
-    {% endif %}
-
-    <form method="post" autocomplete="off">
         {% if question.type == 'multiple_choice' %}
-        <div style="display: flex; flex-direction: column; gap: 0.65rem;" id="options">
+        <div class="options">
             {% for opt in question.options %}
-            <label class="option-label">
-                <input type="radio" name="answer" value="{{ opt }}" required>
-                <span>{{ opt }}</span>
-            </label>
+            <button class="option{% if result and opt == best %} ok{% elif result and opt == user_answer %} bad shake{% endif %}"
+                    name="answer" value="{{ opt }}"{% if result %} disabled{% endif %}><kbd>{{ loop.index }}</kbd>{{ opt }}</button>
             {% endfor %}
         </div>
-
-        {% elif question.type == 'fill_blank' %}
-        <input type="text" name="answer" placeholder="Kirjoita vastauksesi..." autofocus spellcheck="false">
-        {% if 'hint' in question %}
-        <p style="font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem;">💡 {{ question.hint }}</p>
-        {% endif %}
-
         {% else %}
-        <textarea name="answer" placeholder="Kirjoita käännös espanjaksi..." autofocus spellcheck="false"></textarea>
-        {% if 'hint' in question %}
-        <p style="font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem;">💡 {{ question.hint }}</p>
+        {% if question.type == 'fill_blank' %}
+        <input class="field{% if result == 'wrong' %} shake{% endif %}" id="answer" name="answer" lang="es" aria-label="Vastauksesi"
+               placeholder="Kirjoita espanjaksi" autocapitalize="off" spellcheck="false" required
+               {% if result %}value="{{ user_answer }}" readonly{% endif %}>
+        {% else %}
+        <textarea class="field{% if result == 'wrong' %} shake{% endif %}" id="answer" name="answer" lang="es" aria-label="Vastauksesi" rows="2"
+                  placeholder="Kirjoita käännös espanjaksi" autocapitalize="off" spellcheck="false" required
+                  {% if result %}readonly{% endif %}>{{ user_answer if result else '' }}</textarea>
+        {% endif %}
+        {% if not result %}
+        <div class="keys">{% for c in 'áéíóúüñ¿¡' %}<button type="button">{{ c }}</button>{% endfor %}</div>
+        {% if question.hint %}<p class="muted">Vihje: {{ question.hint }}</p>{% endif %}
+        <div class="acts">
+            <button class="btn" id="check">Tarkista</button>
+            <button class="btn ghost" name="skip" value="1" formnovalidate>En tiedä</button>
+        </div>
         {% endif %}
         {% endif %}
-
-        <button type="submit" class="btn btn-primary" style="margin-top: 1.25rem; width: 100%; font-size: 1.05rem;">
-            Tarkista →
-        </button>
     </form>
-</div>
 
-<style>
-.option-label {
-    display: flex;
-    align-items: center;
-    gap: 0.85rem;
-    padding: 0.8rem 1.1rem;
-    border: 1.5px solid var(--border);
-    border-radius: 8px;
-    cursor: pointer;
-    transition: border-color 0.15s, background 0.15s;
-    font-size: 1rem;
-}
-.option-label:hover {
-    border-color: var(--red);
-    background: rgba(198, 11, 30, 0.05);
-}
-.option-label input[type="radio"] {
-    accent-color: var(--red);
-    width: 17px;
-    height: 17px;
-    flex-shrink: 0;
-}
-</style>
+    {% if result %}
+    <div class="feedback {{ css[result] }}" role="status">
+        <h2>{{ {'correct': '¡Muy bien!', 'accent': 'Oikein – tarkista aksentit', 'typo': 'Oikein – pieni kirjoitusvirhe', 'wrong': 'Ei ihan vielä'}[result] }}</h2>
+        {% if result != 'correct' %}
+        <p class="right" lang="es">{% for text, missed in diff %}{% if missed %}<mark>{{ text }}</mark>{% else %}{{ text }}{% endif %}{% endfor %}</p>
+        {% if others %}<p>Myös oikein: <span lang="es">{{ others | join(' / ') }}</span></p>{% endif %}
+        {% endif %}
+        {% if question.explanation %}<p>{{ question.explanation }}</p>{% endif %}
+        <a class="btn wide" id="next" href="{{ url_for('next_question', topic_id=topic.id) }}">{% if idx + 1 < total %}Seuraava{% else %}Näytä tulos{% endif %}</a>
+    </div>
+    {% endif %}
+</div>
 {% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='quiz.js') }}"></script>{% endblock %}

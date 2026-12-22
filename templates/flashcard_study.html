@@ -1,192 +1,37 @@
 {% extends 'base.html' %}
 {% block title %}{{ deck.title }} — Sanakortit{% endblock %}
 {% block content %}
-<style>
-    .flip-card {
-        perspective: 1000px;
-        width: 100%;
-        max-width: 520px;
-        margin: 0 auto;
-        height: 220px;
-        cursor: pointer;
-    }
-    .flip-inner {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        transition: transform 0.5s cubic-bezier(.4,0,.2,1);
-        transform-style: preserve-3d;
-    }
-    .flip-card.flipped .flip-inner {
-        transform: rotateY(180deg);
-    }
-    .flip-front, .flip-back {
-        position: absolute;
-        width: 100%;
-        height: 100%;
-        backface-visibility: hidden;
-        border-radius: var(--radius);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem;
-        text-align: center;
-        border: 2px solid var(--border);
-    }
-    .flip-front {
-        background: var(--card);
-    }
-    .flip-back {
-        background: #1a2e1a;
-        border-color: var(--success);
-        transform: rotateY(180deg);
-    }
-    .word-fi {
-        font-size: 2rem;
-        font-weight: 800;
-        color: var(--text);
-    }
-    .word-es {
-        font-size: 2rem;
-        font-weight: 800;
-        color: var(--success);
-    }
-    .hint-text {
-        color: var(--muted);
-        font-size: 0.9rem;
-        margin-top: 0.5rem;
-    }
-    .dot {
-        width: 10px; height: 10px;
-        border-radius: 50%;
-        background: var(--border);
-        display: inline-block;
-        cursor: pointer;
-        transition: background 0.2s;
-    }
-    .dot.known { background: var(--success); }
-    .dot.current { background: var(--gold); width: 12px; height: 12px; }
-</style>
-
-<div style="margin-bottom: 1.5rem;">
-    <a href="/flashcards" class="btn btn-outline" style="margin-bottom: 1rem; display: inline-block;">← Kansiot</a>
-    <h1>{{ deck.icon }} {{ deck.title }}</h1>
-    <p class="text-muted" style="margin-top: 0.3rem;">{{ deck.subtitle }}</p>
-</div>
-
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; font-size: 0.9rem;">
-    <span class="text-muted">Kortti <span id="cur-num">1</span> / {{ deck.words | length }}</span>
-    <span class="text-gold" id="known-count">{{ known_indices | length }} / {{ deck.words | length }} osattu</span>
-</div>
-
-<div class="flip-card" id="card" onclick="flip()">
-    <div class="flip-inner">
-        <div class="flip-front">
-            <div class="hint-text">suomi</div>
-            <div class="word-fi" id="fi-word"></div>
-            <div class="hint-text" style="margin-top:1rem;">Klikkaa nähdäksesi espanja →</div>
+<div class="narrow">
+    <h1>{{ deck.title }}</h1>
+    <div class="top" style="margin-top: 12px;"><span id="position"></span><span id="known"></span></div>
+    <div id="study">
+        <div class="deck">
+            <button class="flip" id="card">
+                <span><span id="fi"></span><small>Käännä kortti</small></span>
+                <span id="es" lang="es"></span>
+            </button>
         </div>
-        <div class="flip-back">
-            <div class="hint-text">espanja</div>
-            <div class="word-es" id="es-word"></div>
+        <div class="two">
+            <button class="btn ghost" id="no">En tiennyt</button>
+            <button class="btn" id="yes">Tiesin</button>
+        </div>
+        <p id="error" role="alert" hidden>Tallennus ei onnistunut. Tarkista, että sovellus on käynnissä, ja yritä uudelleen.</p>
+        <p class="muted">Näppäimistöllä: välilyönti kääntää kortin, nuoli vasemmalle = en tiennyt, nuoli oikealle = tiesin.</p>
+    </div>
+    <div id="finished" hidden>
+        <p class="big" id="total" style="margin-top: 28px;"></p>
+        <p id="summary"></p>
+        <div class="acts">
+            <button class="btn" id="again"></button>
+            <a class="btn ghost" href="{{ url_for('flashcards') }}">Kaikki pakat</a>
         </div>
     </div>
-</div>
-
-<div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1.5rem; flex-wrap: wrap;" id="action-buttons">
-    <button class="btn" style="background:#2a1a1a; color:var(--error); min-width:140px;" onclick="mark(false)">✗ En tiennyt</button>
-    <button class="btn" style="background:#1a2e1a; color:var(--success); min-width:140px;" onclick="mark(true)">✓ Tiesi!</button>
-</div>
-
-<div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap;">
-    <button class="btn btn-outline" onclick="prev()">← Edellinen</button>
-    <button class="btn btn-outline" onclick="next()">Seuraava →</button>
-</div>
-
-<div style="margin-top: 2rem; max-width: 520px; margin-left: auto; margin-right: auto;">
-    <div style="display: flex; flex-wrap: wrap; gap: 6px; justify-content: center;" id="dots"></div>
-</div>
-
-<div style="text-align:center; margin-top: 2rem;">
-    <form method="POST" action="/flashcards/{{ deck.id }}/reset" onsubmit="return confirm('Nollataanko edistyminen?')">
-        <button class="btn btn-outline" type="submit" style="font-size:0.8rem; padding: 0.4rem 1rem;">Nollaa edistyminen</button>
+    <form class="acts" method="post" action="{{ url_for('flashcard_reset', deck_id=deck_id) }}" onsubmit="return confirm('Nollataanko pakan edistyminen?')">
+        <button class="btn ghost">Nollaa edistyminen</button>
     </form>
 </div>
-
-<script>
-const words = {{ deck.words | tojson }};
-let knownSet = new Set({{ known_indices | list | tojson }});
-let current = 0;
-let flipped = false;
-
-function render() {
-    const w = words[current];
-    document.getElementById('fi-word').textContent = w.fi;
-    document.getElementById('es-word').textContent = w.es;
-    document.getElementById('cur-num').textContent = current + 1;
-    document.getElementById('known-count').textContent = knownSet.size + ' / ' + words.length + ' osattu';
-
-    const card = document.getElementById('card');
-    card.classList.remove('flipped');
-    flipped = false;
-
-    renderDots();
-}
-
-function renderDots() {
-    const container = document.getElementById('dots');
-    container.innerHTML = '';
-    words.forEach((_, i) => {
-        const d = document.createElement('span');
-        d.className = 'dot' + (knownSet.has(i) ? ' known' : '') + (i === current ? ' current' : '');
-        d.title = words[i].fi;
-        d.onclick = () => { current = i; render(); };
-        container.appendChild(d);
-    });
-}
-
-function flip() {
-    const card = document.getElementById('card');
-    if (flipped) {
-        card.classList.remove('flipped');
-    } else {
-        card.classList.add('flipped');
-    }
-    flipped = !flipped;
-}
-
-function mark(known) {
-    fetch('/flashcards/{{ deck.id }}/mark', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-        body: 'idx=' + current + '&known=' + (known ? '1' : '0')
-    });
-    if (known) {
-        knownSet.add(current);
-    } else {
-        knownSet.delete(current);
-    }
-    next();
-}
-
-function next() {
-    current = (current + 1) % words.length;
-    render();
-}
-
-function prev() {
-    current = (current - 1 + words.length) % words.length;
-    render();
-}
-
-document.addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); flipped ? next() : flip(); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
-    if (e.key === 'y' || e.key === 'Y') mark(true);
-    if (e.key === 'n' || e.key === 'N') mark(false);
-});
-
-render();
-</script>
+{% endblock %}
+{% block scripts %}
+<script type="application/json" id="deck-data">{{ {'words': deck.words, 'known': known_indices | list, 'markUrl': url_for('flashcard_mark', deck_id=deck_id)} | tojson }}</script>
+<script src="{{ url_for('static', filename='flashcards.js') }}"></script>
 {% endblock %}

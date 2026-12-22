@@ -1,10 +1,15 @@
-from flask import Flask, render_template, request, redirect, url_for, session
+from flask import Flask, abort, render_template, request, redirect, url_for, session
 import json
+import unicodedata
 from pathlib import Path
 from datetime import date
+from difflib import SequenceMatcher
+
+from tiles import tile
 
 app = Flask(__name__)
 app.secret_key = 'hablamos-espanja-2024'
+app.jinja_env.globals['tile'] = tile
 
 QUESTIONS_DIR = Path('questions')
 VOCAB_DIR = Path('vocabulary')
@@ -21,8 +26,14 @@ def save_progress(progress):
     PROGRESS_FILE.write_text(json.dumps(progress, ensure_ascii=False, indent=2), encoding='utf-8')
 
 
+def load_json_or_404(path):
+    if not path.is_file():
+        abort(404)
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
 def load_topic(topic_id):
-    data = json.loads((QUESTIONS_DIR / f'{topic_id}.json').read_text(encoding='utf-8'))
+    data = load_json_or_404(QUESTIONS_DIR / f'{topic_id}.json')
     data['id'] = topic_id
     return data
 
@@ -50,15 +61,118 @@ def list_topics():
 
 
 def normalize(s):
-    return ' '.join(s.strip().lower().split())
+    """Lowercase, compose Unicode, and ignore punctuation and extra whitespace."""
+    s = unicodedata.normalize('NFC', s).lower()
+    s = ''.join(' ' if unicodedata.category(c)[0] in 'PS' else c for c in s)
+    return ' '.join(s.split())
+
+
+def strip_accents(s):
+    return ''.join(unicodedata.normalize('NFD', c)[0] for c in s)
+
+
+def edit_distance(a, b):
+    """Levenshtein distance where swapping two adjacent letters is one edit."""
+    d = [[i + j if i * j == 0 else 0 for j in range(len(b) + 1)] for i in range(len(a) + 1)]
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def is_word_typo(typed, target):
+    """Accept one slip in a word unless it looks like another inflected form.
+
+    Spanish inflection lives in the ending and in vowel changes (hablo/habla,
+    pido/pedo), so only swapped letters and consonant slips before the last
+    three letters count as typos. A doubled consonant is always a typo.
+    """
+    if len(target) < 4 or edit_distance(typed, target) != 1:
+        return False
+    if len(typed) == len(target) and sorted(typed) == sorted(target):
+        return True
+    start = 0
+    while start < min(len(typed), len(target)) and typed[start] == target[start]:
+        start += 1
+    if len(typed) > len(target) and start and typed[start] == typed[start - 1] \
+            and typed[start] not in 'aeiou':
+        return True  # doubled consonant, e.g. ibamoss
+    ending = target[-3:]
+    changed = ''
+    if len(typed) >= len(target):
+        changed += typed[start]
+    if len(typed) <= len(target):
+        changed += target[start]
+    return typed.endswith(ending) and not set(changed) & set('aeiou')
+
+
+def is_close(typed, target):
+    """True if the answer matches at least 90 %, or has one typo in a short answer."""
+    longest = max(len(typed), len(target))
+    if edit_distance(typed, target) * 10 <= longest:
+        return True
+    pairs = list(zip(typed.split(), target.split()))
+    if longest >= 10 or len(typed.split()) != len(target.split()):
+        return False
+    different = [(a, b) for a, b in pairs if a != b]
+    return len(different) == 1 and is_word_typo(*different[0])
 
 
 def check_answer(question, user_answer):
-    ua = normalize(user_answer)
+    """Return 'correct', 'accent', 'typo' or 'wrong'. Only 'wrong' gives no point."""
     correct = question['answer']
-    if isinstance(correct, list):
-        return ua in [normalize(a) for a in correct]
-    return ua == normalize(correct)
+    accepted = correct if isinstance(correct, list) else [correct]
+
+    if question.get('type') == 'multiple_choice':
+        return 'correct' if user_answer.strip() in [a.strip() for a in accepted] else 'wrong'
+
+    ua = normalize(user_answer)
+    accepted = [normalize(a) for a in accepted]
+    if ua in accepted:
+        return 'correct'
+    ua = strip_accents(ua)
+    accepted = [strip_accents(a) for a in accepted]
+    if ua in accepted:
+        return 'accent'
+    if any(is_close(ua, a) for a in accepted):
+        return 'typo'
+    return 'wrong'
+
+
+def best_answer(question, user_answer):
+    """Return the accepted answer closest to what the user wrote."""
+    correct = question['answer']
+    accepted = correct if isinstance(correct, list) else [correct]
+    return min(accepted, key=lambda a: edit_distance(normalize(a), normalize(user_answer)))
+
+
+def diff_answer(answer, user_answer):
+    """Split the answer into (text, missed) parts to highlight what was missed."""
+    if not user_answer:
+        return [(answer, False)]
+    a = unicodedata.normalize('NFC', answer)
+    b = unicodedata.normalize('NFC', user_answer).lower()
+    parts = []
+    for op, start, end, _, _ in SequenceMatcher(None, a.lower(), b, autojunk=False).get_opcodes():
+        text = a[start:end]
+        if text:
+            # Punctuation is not graded, so do not highlight it either.
+            parts.append((text, op != 'equal' and any(c.isalnum() for c in text)))
+    return parts
+
+
+def topic_index(topic_id):
+    return [t['id'] for t in list_topics()].index(topic_id)
+
+
+def quiz_questions(topic, qz):
+    """Questions of the running quiz: the whole topic, or only the missed ones."""
+    questions = topic['questions']
+    if 'only' in qz:
+        return [questions[i] for i in qz['only'] if i < len(questions)]
+    return questions
 
 
 @app.route('/')
@@ -71,7 +185,10 @@ def index():
         t['score'] = tp.get('score', 0)
         t['pct'] = round(tp.get('completed', 0) / t['total'] * 100) if t['total'] else 0
         t['done'] = tp.get('completed', 0) >= t['total']
-    return render_template('index.html', topics=topics)
+    # Suggest the first unfinished topic, or the weakest one when all are done.
+    unfinished = [t for t in topics if not t['done']]
+    next_topic = unfinished[0] if unfinished else min(topics, key=lambda t: t['score'] / t['total'])
+    return render_template('index.html', topics=topics, next_topic=next_topic)
 
 
 @app.route('/topic/<topic_id>')
@@ -79,60 +196,82 @@ def topic_lesson(topic_id):
     topic = load_topic(topic_id)
     progress = load_progress()
     tp = progress.get(topic_id, {})
-    return render_template('lesson.html', topic=topic, prev_score=tp.get('score'), prev_total=tp.get('total'))
+    return render_template('lesson.html', topic=topic, tile_index=topic_index(topic_id),
+        prev_score=tp.get('score'), prev_total=tp.get('total'))
 
 
 @app.route('/topic/<topic_id>/start')
 def start_topic(topic_id):
-    session['quiz'] = {'topic_id': topic_id, 'index': 0, 'score': 0, 'answers': []}
+    load_topic(topic_id)
+    session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': []}
+    return redirect(url_for('quiz', topic_id=topic_id))
+
+
+@app.route('/topic/<topic_id>/retry', methods=['POST'])
+def retry_topic(topic_id):
+    """Start a practice round with the questions missed in the last round."""
+    topic = load_topic(topic_id)
+    qz = session.get('quiz', {})
+    if qz.get('topic_id') != topic_id:
+        return redirect(url_for('topic_lesson', topic_id=topic_id))
+
+    indices = qz.get('only', range(len(topic['questions'])))
+    missed = [i for i, q, a in zip(indices, quiz_questions(topic, qz), qz['answers'])
+              if check_answer(q, a) == 'wrong']
+    if not missed:
+        return redirect(url_for('topic_lesson', topic_id=topic_id))
+    session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': [], 'only': missed}
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
 @app.route('/quiz/<topic_id>', methods=['GET', 'POST'])
 def quiz(topic_id):
     topic = load_topic(topic_id)
-    questions = topic['questions']
     qz = session.get('quiz', {})
 
     if qz.get('topic_id') != topic_id:
         return redirect(url_for('topic_lesson', topic_id=topic_id))
 
-    idx = qz.get('index', 0)
+    questions = quiz_questions(topic, qz)
+    idx = qz['index']
     if idx >= len(questions):
         return redirect(url_for('complete', topic_id=topic_id))
 
     question = questions[idx]
+    answers = qz['answers']
 
     if request.method == 'POST':
-        user_answer = request.form.get('answer', '').strip()
-        correct = check_answer(question, user_answer)
-        if correct:
-            qz['score'] = qz.get('score', 0) + 1
-        qz['answers'].append({
-            'q': question['question'],
-            'user': user_answer,
-            'correct': correct,
-            'answer': question['answer'],
-            'explanation': question.get('explanation', ''),
-        })
-        session['quiz'] = qz
-        session.modified = True
-        return render_template('feedback.html',
-            topic=topic, question=question,
-            user_answer=user_answer, correct=correct,
-            idx=idx, total=len(questions), score=qz['score'])
+        # Only the first answer to the current question counts, so a resubmit
+        # or a form from an earlier question changes nothing.
+        if len(answers) == idx and request.form.get('idx') == str(idx):
+            skipped = 'skip' in request.form
+            answers.append('' if skipped else request.form.get('answer', '').strip())
+            session.modified = True
+        return redirect(url_for('quiz', topic_id=topic_id))
 
-    return render_template('quiz.html',
-        topic=topic, question=question,
-        idx=idx, total=len(questions), score=qz.get('score', 0))
+    context = {
+        'topic': topic, 'question': question, 'idx': idx, 'total': len(questions),
+        'results': [check_answer(q, a) for q, a in zip(questions, answers)],
+    }
+    if len(answers) > idx:
+        user_answer = answers[idx]
+        best = best_answer(question, user_answer)
+        accepted = question['answer'] if isinstance(question['answer'], list) else [question['answer']]
+        choice = question['type'] == 'multiple_choice'
+        context.update(
+            result=context['results'][idx], user_answer=user_answer, best=best,
+            diff=[(best, False)] if choice else diff_answer(best, user_answer),
+            others=[a for a in accepted if a != best])
+    return render_template('quiz.html', **context)
 
 
 @app.route('/next/<topic_id>')
 def next_question(topic_id):
     qz = session.get('quiz', {})
-    qz['index'] = qz.get('index', 0) + 1
-    session['quiz'] = qz
-    session.modified = True
+    # Advance only past an answered question, so a reload cannot skip one.
+    if qz.get('topic_id') == topic_id and len(qz['answers']) > qz['index']:
+        qz['index'] += 1
+        session.modified = True
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
@@ -140,21 +279,39 @@ def next_question(topic_id):
 def complete(topic_id):
     topic = load_topic(topic_id)
     qz = session.get('quiz', {})
-    score = qz.get('score', 0)
-    total = len(topic['questions'])
-    answers = qz.get('answers', [])
+    questions = quiz_questions(topic, qz)
+    total = len(questions)
 
-    progress = load_progress()
-    progress[topic_id] = {
-        'completed': total,
-        'score': score,
-        'total': total,
-        'last_played': date.today().isoformat(),
-    }
-    save_progress(progress)
+    if qz.get('topic_id') != topic_id or qz['index'] < total:
+        return redirect(url_for('quiz', topic_id=topic_id))
+
+    answers = [{
+        'q': q['question'],
+        'user': a,
+        'result': check_answer(q, a),
+        'best': best_answer(q, a),
+        'explanation': q.get('explanation', ''),
+    } for q, a in zip(questions, qz['answers'])]
+
+    score = sum(a['result'] != 'wrong' for a in answers)
+    best = score
+
+    # A practice round of missed questions does not change the saved result.
+    practice = 'only' in qz
+    if not practice:
+        progress = load_progress()
+        best = max(score, min(progress.get(topic_id, {}).get('score', 0), total))
+        progress[topic_id] = {
+            'completed': total,
+            'score': best,
+            'total': total,
+            'last_played': date.today().isoformat(),
+        }
+        save_progress(progress)
 
     return render_template('complete.html',
-        topic=topic, score=score, total=total, answers=answers)
+        topic=topic, tile_index=topic_index(topic_id), practice=practice,
+        score=score, best=best, total=total, answers=answers)
 
 
 def list_decks():
@@ -172,8 +329,7 @@ def list_decks():
 
 
 def load_deck(deck_id):
-    data = json.loads((VOCAB_DIR / f'{deck_id}.json').read_text(encoding='utf-8'))
-    return data
+    return load_json_or_404(VOCAB_DIR / f'{deck_id}.json')
 
 
 @app.route('/flashcards')
@@ -193,11 +349,12 @@ def flashcard_study(deck_id):
     progress = load_progress()
     dp = progress.get(f'flash_{deck_id}', {})
     known_indices = set(dp.get('known_indices', []))
-    return render_template('flashcard_study.html', deck=deck, known_indices=known_indices)
+    return render_template('flashcard_study.html', deck=deck, deck_id=deck_id, known_indices=known_indices)
 
 
 @app.route('/flashcards/<deck_id>/mark', methods=['POST'])
 def flashcard_mark(deck_id):
+    load_deck(deck_id)
     idx = int(request.form.get('idx', 0))
     known = request.form.get('known') == '1'
     progress = load_progress()
@@ -217,6 +374,7 @@ def flashcard_mark(deck_id):
 
 @app.route('/flashcards/<deck_id>/reset', methods=['POST'])
 def flashcard_reset(deck_id):
+    load_deck(deck_id)
     progress = load_progress()
     progress.pop(f'flash_{deck_id}', None)
     save_progress(progress)

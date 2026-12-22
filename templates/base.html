@@ -3,159 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Hablamos 🇪🇸{% endblock %}</title>
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-
-        :root {
-            --bg: #0f0f1a;
-            --surface: #1a1a2e;
-            --card: #22223a;
-            --border: #33335a;
-            --red: #c60b1e;
-            --gold: #ffc400;
-            --text: #f0f0f0;
-            --muted: #8888aa;
-            --success: #27ae60;
-            --error: #e74c3c;
-            --radius: 12px;
-        }
-
-        body {
-            background: var(--bg);
-            color: var(--text);
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif;
-            min-height: 100vh;
-            line-height: 1.6;
-        }
-
-        nav {
-            background: var(--surface);
-            border-bottom: 3px solid var(--red);
-            padding: 0.9rem 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        nav a.brand {
-            color: var(--text);
-            text-decoration: none;
-            font-size: 1.35rem;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-        }
-
-        nav a.brand:hover { color: var(--gold); }
-
-        nav .tagline {
-            color: var(--muted);
-            font-size: 0.85rem;
-        }
-
-        .container {
-            max-width: 880px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem;
-        }
-
-        .card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 1.5rem;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            border: none;
-            cursor: pointer;
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: opacity 0.15s, transform 0.1s;
-            text-align: center;
-        }
-
-        .btn:hover { opacity: 0.85; transform: translateY(-1px); }
-        .btn:active { transform: translateY(0); }
-
-        .btn-primary { background: var(--red); color: white; }
-        .btn-gold { background: var(--gold); color: #111; }
-        .btn-outline {
-            background: transparent;
-            color: var(--text);
-            border: 1.5px solid var(--border);
-        }
-        .btn-outline:hover { border-color: var(--red); }
-
-        .progress-bar {
-            height: 6px;
-            background: var(--border);
-            border-radius: 99px;
-            overflow: hidden;
-        }
-
-        .progress-fill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--red), var(--gold));
-            border-radius: 99px;
-            transition: width 0.4s ease;
-        }
-
-        h1 { font-size: 2rem; font-weight: 800; }
-        h2 { font-size: 1.4rem; font-weight: 700; }
-        h3 { font-size: 1.1rem; font-weight: 600; }
-
-        .text-muted { color: var(--muted); }
-        .text-success { color: var(--success); }
-        .text-error { color: var(--error); }
-        .text-gold { color: var(--gold); }
-
-        .badge {
-            display: inline-block;
-            padding: 0.2rem 0.6rem;
-            border-radius: 99px;
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .badge-level { background: #2a2a50; color: var(--gold); }
-        .badge-done { background: #1a3a2a; color: var(--success); }
-        .badge-a1 { background: #1a2a3a; color: #60aaff; }
-        .badge-b2 { background: #3a1a3a; color: #cc88ff; }
-
-        input[type="text"], textarea {
-            width: 100%;
-            padding: 0.85rem 1rem;
-            background: var(--surface);
-            border: 1.5px solid var(--border);
-            border-radius: 8px;
-            color: var(--text);
-            font-size: 1rem;
-            font-family: inherit;
-            transition: border-color 0.15s;
-        }
-
-        input[type="text"]:focus, textarea:focus {
-            outline: none;
-            border-color: var(--red);
-        }
-
-        textarea { resize: vertical; min-height: 80px; }
-    </style>
+    <title>{% block title %}Hablamos{% endblock %}</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <nav>
-        <a href="/" class="brand">🇪🇸 Hablamos</a>
-        <span class="tagline">Espanja A2 → B2</span>
-    </nav>
-    <div class="container">
+    {% set cards = request.path.startswith('/flashcards') %}
+    <header>
+        <div class="in">
+            <a class="logo" href="{{ url_for('index') }}">Hablamos</a>
+            <a href="{{ url_for('index') }}"{% if not cards %} aria-current="page"{% endif %}>Aiheet</a>
+            <a href="{{ url_for('flashcards') }}"{% if cards %} aria-current="page"{% endif %}>Sanakortit</a>
+        </div>
+    </header>
+    {% block hero %}{% endblock %}
+    <main class="in">
         {% block content %}{% endblock %}
-    </div>
+    </main>
+    {% block scripts %}{% endblock %}
 </body>
 </html>
