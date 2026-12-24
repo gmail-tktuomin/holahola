@@ -170,6 +170,28 @@
         "examples": []
       },
       {
+        "title": "Monikon muodostus",
+        "explanation": "Artikkeli ja substantiivi menevät molemmat monikkoon. Substantiivin monikko riippuu sanan lopusta.",
+        "table": {
+          "headers": ["Sana päättyy", "Lisää", "Esimerkki"],
+          "rows": [
+            ["vokaaliin", "-s", "el libro → los libros"],
+            ["konsonanttiin", "-es", "la ciudad → las ciudades"],
+            ["-z-kirjaimeen", "z → ces", "el lápiz → los lápices"],
+            ["painottomaan -s-kirjaimeen", "ei muutosta", "el lunes → los lunes"]
+          ]
+        }
+      },
+      {
+        "title": "Feminiinisana, mutta artikkeli el",
+        "explanation": "Kun feminiininen sana alkaa painollisella a-äänteellä (a- tai ha-), yksikössä käytetään artikkelia el tai un. Sana on silti feminiini, joten adjektiivi on feminiinissä ja monikko saa artikkelin las.",
+        "examples": [
+          {"es": "el agua fría", "fi": "kylmä vesi"},
+          {"es": "las aguas frías", "fi": "kylmät vedet"},
+          {"es": "el aula nueva", "fi": "uusi luokkahuone"}
+        ]
+      },
+      {
         "title": "Supistumat: al ja del",
         "explanation": "Kaksi pakollista supistumaa, joita ei voi välttää:",
         "examples": [

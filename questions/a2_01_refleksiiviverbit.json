@@ -103,8 +103,22 @@
     "intro": "Refleksiiviset verbit (verbos reflexivos) ovat verbejä, joissa toiminta kohdistuu tekijään itseensä. Niillä on refleksiivipronomini (me/te/se/nos/os/se), joka lisätään tavallisen taivutuksen eteen — tai infinitiiviin/gerundiin liitettynä loppuun.",
     "sections": [
       {
+        "title": "Näin taivutat refleksiivisen verbin",
+        "explanation": "Perusmuodon lopussa oleva -se kertoo, että verbi on refleksiivinen.",
+        "steps": [
+          "Irrota -se: levantarse → levantar + se.",
+          "Taivuta verbi normaalisti: levanto, levantas, levanta.",
+          "Lisää tekijän mukainen pronomini verbin eteen: me levanto, te levantas, se levanta."
+        ],
+        "examples": [
+          {"es": "Me ducho por la mañana.", "fi": "Käyn suihkussa aamulla."},
+          {"es": "¿A qué hora te acuestas?", "fi": "Mihin aikaan menet nukkumaan? (o → ue)"},
+          {"es": "No nos sentamos aquí.", "fi": "Emme istu tähän. (no tulee pronominin eteen)"}
+        ]
+      },
+      {
         "title": "Refleksiivipronominit",
-        "explanation": "Pronomini sopeutuu persoonaan ja tulee ENNEN taipunutta verbiä (tai liitetään infinitiiviin/gerundiin lopputuun).",
+        "explanation": "Pronomini sopeutuu persoonaan ja tulee ENNEN taipunutta verbiä (tai liitetään infinitiiviin/gerundiin loppuun).",
         "table": {
           "headers": ["Pronomini", "Refleksiivi", "Esimerkki (levantarse)"],
           "rows": [
@@ -142,8 +156,22 @@
         ]
       },
       {
+        "title": "Pronomini voi muuttaa merkityksen",
+        "explanation": "Samalla verbillä voi olla eri merkitys ilman pronominia ja sen kanssa.",
+        "table": {
+          "headers": ["Ilman pronominia", "Pronominin kanssa"],
+          "rows": [
+            ["llamar = soittaa, kutsua", "llamarse = olla nimeltään"],
+            ["ir = mennä", "irse = lähteä pois"],
+            ["dormir = nukkua", "dormirse = nukahtaa"],
+            ["poner = panna", "ponerse = pukea ylleen"],
+            ["lavar = pestä jotakin", "lavarse = peseytyä"]
+          ]
+        }
+      },
+      {
         "title": "Pronominin sijainti",
-        "explanation": "Taipuneen verbin EDELLÄ tai infinitiiviin/gerundiin LOPPUTUUN liitettynä — kumpikin on oikein.",
+        "explanation": "Taipuneen verbin EDELLÄ tai infinitiiviin/gerundiin LOPPUUN liitettynä — kumpikin on oikein.",
         "examples": [
           {"es": "Me quiero duchar. / Quiero ducharme.", "fi": "Haluan käydä suihkussa."},
           {"es": "Me estoy duchando. / Estoy duchándome.", "fi": "Käyn parhaillaan suihkussa."},

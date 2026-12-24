@@ -104,6 +104,19 @@
     "intro": "Modaaliverbit ilmaisevat kykyä, lupaa, halua tai velvollisuutta. Espanjassa niitä käytetään + infinitiivi -rakenteessa. Tärkeimmät ovat poder, querer, deber ja tener que.",
     "sections": [
       {
+        "title": "Näin rakennat lauseen",
+        "explanation": "Vain ensimmäinen verbi taipuu. Toinen verbi pysyy aina perusmuodossa.",
+        "steps": [
+          "Taivuta modaaliverbi tekijän mukaan: puedo, quieres, debe.",
+          "Lisää que, jos rakenne vaatii sen: tener que, hay que.",
+          "Lisää pääverbi perusmuodossa: Puedo venir. Tienes que comer."
+        ],
+        "examples": [
+          {"es": "No puedo salir hoy.", "fi": "En voi lähteä ulos tänään."},
+          {"es": "Tenemos que hablar.", "fi": "Meidän täytyy puhua."}
+        ]
+      },
+      {
         "title": "Poder — voida, osata, saada (lupa)",
         "explanation": "Poder on o→ue vartalovokaalinvaihtoinen (paitsi nosotros/vosotros).",
         "table": {
@@ -131,6 +144,21 @@
         ]
       },
       {
+        "title": "Quererin taivutus",
+        "explanation": "Vartalon e muuttuu muotoon ie kaikissa muissa persoonissa paitsi nosotros ja vosotros.",
+        "table": {
+          "headers": ["Pronomini", "Muoto"],
+          "rows": [
+            ["yo", "quiero"],
+            ["tú", "quieres"],
+            ["él/ella", "quiere"],
+            ["nosotros", "queremos"],
+            ["vosotros", "queréis"],
+            ["ellos/ellas", "quieren"]
+          ]
+        }
+      },
+      {
         "title": "Deber vs. tener que vs. hay que",
         "explanation": "Kaikki ilmaisevat velvollisuutta, mutta eri vahvuudella:",
         "table": {
@@ -145,6 +173,15 @@
           {"es": "Debes comer más verduras.", "fi": "Sinun pitäisi syödä enemmän vihanneksia."},
           {"es": "Tengo que ir al médico.", "fi": "Minun täytyy mennä lääkärille."},
           {"es": "Hay que reservar con antelación.", "fi": "Täytyy varata etukäteen."}
+        ]
+      },
+      {
+        "title": "Poder vai saber?",
+        "explanation": "Suomen osata on espanjassa saber, kun kyse on opitusta taidosta. Poder kertoo, onko jokin mahdollista tai luvallista.",
+        "examples": [
+          {"es": "Sé nadar.", "fi": "Osaan uida. (taito)"},
+          {"es": "Hoy no puedo nadar, estoy enfermo.", "fi": "En voi uida tänään, olen sairas. (mahdollisuus)"},
+          {"es": "¿Puedo entrar?", "fi": "Saanko tulla sisään? (lupa)"}
         ]
       }
     ],

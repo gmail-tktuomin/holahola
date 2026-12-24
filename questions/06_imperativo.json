@@ -245,6 +245,19 @@
         ]
       },
       {
+        "title": "Myöntö- ja kieltomuodot rinnakkain",
+        "explanation": "Tú- ja vosotros-muodot vaihtuvat kiellossa subjunktiiviksi. Usted ja ustedes ovat samat molemmissa.",
+        "table": {
+          "headers": ["Persoona", "Myöntö", "Kielto"],
+          "rows": [
+            ["tú", "habla / come / haz", "no hables / no comas / no hagas"],
+            ["usted", "hable / coma / haga", "no hable / no coma / no haga"],
+            ["vosotros", "hablad / comed / haced", "no habléis / no comáis / no hagáis"],
+            ["ustedes", "hablen / coman / hagan", "no hablen / no coman / no hagan"]
+          ]
+        }
+      },
+      {
         "title": "Pronominit käskymuodossa",
         "explanation": "Myöntömuodossa pronominit liitetään verbin PERÄÄN kiinni (yksi sana). Kieltomuodossa pronominit tulevat ERIKSEEN verbin ETEEN. Pitkiin muotoihin lisätään aksentti.",
         "examples": [
@@ -264,6 +277,15 @@
             "es": "No te levantes. = kielto + te erikseen",
             "fi": "Älä nouse!"
           }
+        ]
+      },
+      {
+        "title": "Refleksiiviset verbit käskymuodossa",
+        "explanation": "Pronomini liitetään myöntömuodon loppuun. Vosotros-muodosta putoaa -d ennen os-pronominia.",
+        "examples": [
+          {"es": "levántate / no te levantes", "fi": "nouse / älä nouse"},
+          {"es": "siéntese / no se siente", "fi": "istukaa / älkää istuko (usted)"},
+          {"es": "sentaos / no os sentéis", "fi": "istukaa / älkää istuko (vosotros)"}
         ]
       }
     ],

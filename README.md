@@ -4,12 +4,14 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 
 ## Features
 
-- **Grammar quizzes**: 415 questions across 20 topics, each with a teaching section before the quiz
+- **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
+- **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
 - **Vocabulary flashcards**: Finnish → Spanish, 800 words in 30 themed decks
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
 - Instant feedback with a Finnish explanation; missed letters are underlined
 - Practice rounds for missed questions and for words not yet known
+- An unfinished quiz continues where it was left, for example after checking the grammar
 - Best score saved per topic, known words saved per deck
 
 ## Setup
@@ -121,6 +123,20 @@ Each grammar topic is a JSON file in `questions/`. Add to the `questions` array:
 ```
 
 `type` is `multiple_choice`, `fill_blank` or `translation`. Open questions have no `options`, can have a `hint`, and `answer` can be a list of accepted answers.
+
+## Adding grammar
+
+The lesson is under `grammar` in the same topic file. Each item in `sections` has a `title` and an `explanation`, and can have `steps`, a `table` and `examples`:
+
+```json
+{
+  "title": "Näin taivutat verbin",
+  "explanation": "Taivutus etenee kolmessa vaiheessa.",
+  "steps": ["Poista pääte.", "Lisää persoonapääte."],
+  "table": { "headers": ["Pronomini", "Muoto"], "rows": [["yo", "hablo"]] },
+  "examples": [{ "es": "Hablo español.", "fi": "Puhun espanjaa." }]
+}
+```
 
 ## Adding vocabulary
 

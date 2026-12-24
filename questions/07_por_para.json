@@ -224,6 +224,15 @@
     "intro": "Por ja para ovat molemmat prepositioita, jotka vastaavat suomen 'varten', 'takia', 'kautta' ja muita merkityksiä. Ne sekoittuvat helposti, mutta niillä on selkeä logiikka.",
     "sections": [
       {
+        "title": "Näin valitset",
+        "explanation": "Kysy itseltäsi nämä kysymykset.",
+        "steps": [
+          "Mihin tarkoitukseen, kenelle tai mihin mennessä? → para.",
+          "Mistä syystä, minkä kautta, millä välineellä tai mitä vastaan? → por.",
+          "Seuraako perusmuotoinen verbi, ja voitko sanoa suomeksi jotta tai -kseen? → para: Estudio para aprender."
+        ]
+      },
+      {
         "title": "PARA — päämäärä, kohde, tarkoitus",
         "explanation": "Para katsoo ETEENPÄIN: mihin suuntaan, ketä varten, mitä varten, mihin mennessä. Käyttötavat: tarkoitus/päämäärä, vastaanottaja, määräaika, mielipide ('minun mielestäni'), työnantaja, suunta.",
         "table": {
@@ -331,6 +340,19 @@
             "es": "Para ser principiante, hablas bien.",
             "fi": "Ottaen huomioon, että olet aloittelija, puhut hyvin."
           }
+        ]
+      },
+      {
+        "title": "Kiinteitä ilmauksia",
+        "explanation": "Nämä kannattaa opetella sellaisenaan.",
+        "examples": [
+          {"es": "por favor", "fi": "ole hyvä, kiitos (pyydettäessä)"},
+          {"es": "por fin", "fi": "vihdoin"},
+          {"es": "por ejemplo", "fi": "esimerkiksi"},
+          {"es": "por supuesto", "fi": "totta kai"},
+          {"es": "gracias por", "fi": "kiitos jostakin"},
+          {"es": "para siempre", "fi": "ikuisesti"},
+          {"es": "para ser principiante", "fi": "aloittelijaksi"}
         ]
       }
     ],

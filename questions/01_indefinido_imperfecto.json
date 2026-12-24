@@ -24,11 +24,36 @@
         ]
       },
       {
+        "title": "Imperfekton muodostus",
+        "explanation": "Imperfecto on helppo muodostaa: -ar-verbit saavat päätteen -aba, -er- ja -ir-verbit päätteen -ía. Vain kolme verbiä on epäsäännöllisiä: ser, ir ja ver.",
+        "table": {
+          "headers": ["Pronomini", "hablar", "comer", "ser", "ir", "ver"],
+          "rows": [
+            ["yo", "hablaba", "comía", "era", "iba", "veía"],
+            ["tú", "hablabas", "comías", "eras", "ibas", "veías"],
+            ["él/ella", "hablaba", "comía", "era", "iba", "veía"],
+            ["nosotros", "hablábamos", "comíamos", "éramos", "íbamos", "veíamos"],
+            ["vosotros", "hablabais", "comíais", "erais", "ibais", "veíais"],
+            ["ellos/ellas", "hablaban", "comían", "eran", "iban", "veían"]
+          ]
+        }
+      },
+      {
         "title": "Yhdistelmä: imperfecto + indefinido",
         "explanation": "Klassinen rakenne: imperfecto kuvaa tilannetta (tausta), indefinido kertoo mitä tapahtui sen keskellä (tapahtuma). Ajattele: imperfecto = elokuvan taustamusiikki, indefinido = toiminta.",
         "examples": [
           {"es": "Estaba duchándome cuando sonó el teléfono.", "fi": "Olin suihkussa, kun puhelin soi."},
           {"es": "Mientras cocinaba, alguien llamó a la puerta.", "fi": "Kokatessani joku koputteli ovelle."}
+        ]
+      },
+      {
+        "title": "Näin valitset aikamuodon",
+        "explanation": "Kysy itseltäsi nämä kysymykset järjestyksessä.",
+        "steps": [
+          "Tapahtuiko asia kerran tai rajattuna aikana? → indefinido: Ayer fui al cine.",
+          "Toistuiko se tapana ilman rajaa? → imperfecto: Siempre iba al cine.",
+          "Kuvaatko olosuhteita, ikää, kellonaikaa tai tunnetta? → imperfecto: Eran las diez y tenía sueño.",
+          "Keskeyttikö jokin toisen tekemisen? → tausta imperfektossa, keskeytys indefinidossa: Dormía cuando sonó el teléfono."
         ]
       },
       {

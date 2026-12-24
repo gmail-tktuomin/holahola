@@ -110,6 +110,20 @@
     "intro": "Espanjassa adjektiivit sopeutuvat (kongruoivat) substantiivin sukuun ja lukuun. Toisin kuin suomessa, espanjassa adjektiivi yleensä tulee substantiivin JÄLKEEN (el coche rojo), mutta jotkut adjektiivit voivat tulla ennen.",
     "sections": [
       {
+        "title": "Näin valitset adjektiivin muodon",
+        "explanation": "Adjektiivin muoto määräytyy aina substantiivista, ei puhujasta.",
+        "steps": [
+          "Etsi substantiivi, jota adjektiivi kuvaa: las casas.",
+          "Tarkista sen suku ja luku: feminiini, monikko.",
+          "Valitse adjektiivista samaa sukua ja lukua oleva muoto: las casas blancas."
+        ],
+        "examples": [
+          {"es": "El coche es rojo.", "fi": "Auto on punainen."},
+          {"es": "Las flores son rojas.", "fi": "Kukat ovat punaisia."},
+          {"es": "Ana y Luis son altos.", "fi": "Ana ja Luis ovat pitkiä. (sekaryhmä → maskuliini)"}
+        ]
+      },
+      {
         "title": "Adjektiivien muodostus",
         "explanation": "Adjektiivit jaetaan kahteen ryhmään: ne joilla on 4 muotoa (-o/-a/-os/-as) ja ne joilla on 2 muotoa (-e tai konsonantti → sama mask. ja fem.).",
         "table": {
@@ -124,6 +138,19 @@
           {"es": "un coche rojo / una moto roja", "fi": "punainen auto / punainen mopo"},
           {"es": "un libro interesante / una película interesante", "fi": "mielenkiintoinen kirja / elokuva"}
         ]
+      },
+      {
+        "title": "Kansallisuudet ja muut erikoisryhmät",
+        "explanation": "Konsonanttiin päättyvillä kansallisuuksilla ja -dor-päätteisillä sanoilla on neljä muotoa. Päätteellä -ista on sama muoto molemmille suvuille.",
+        "table": {
+          "headers": ["Tyyppi", "Mask. yks.", "Fem. yks.", "Mask. mon.", "Fem. mon."],
+          "rows": [
+            ["Kansallisuus", "español", "española", "españoles", "españolas"],
+            ["Kansallisuus", "inglés", "inglesa", "ingleses", "inglesas"],
+            ["-dor", "trabajador", "trabajadora", "trabajadores", "trabajadoras"],
+            ["-ista", "optimista", "optimista", "optimistas", "optimistas"]
+          ]
+        }
       },
       {
         "title": "Adjektiivin sijainti",

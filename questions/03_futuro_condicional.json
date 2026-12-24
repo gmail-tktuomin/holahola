@@ -178,6 +178,26 @@
     "intro": "Espanjassa tulevaisuus ja hypoteesit ilmaistaan kahdella aikamuodolla: futuro simple (teen) ja condicional (tekisin). Molemmat muodostetaan samoista epäsäännöllisistä vartaloista.",
     "sections": [
       {
+        "title": "Näin muodostat futuurin ja konditionaalin",
+        "explanation": "Kummassakin pääte lisätään koko perusmuotoon. Päätteet ovat samat kaikille verbeille.",
+        "steps": [
+          "Ota koko perusmuoto: hablar, comer, vivir.",
+          "Tarkista, onko vartalo epäsäännöllinen: tener → tendr-, hacer → har-.",
+          "Lisää futuurin tai konditionaalin pääte: hablaré, tendría."
+        ],
+        "table": {
+          "headers": ["Pronomini", "Futuuri", "Konditionaali"],
+          "rows": [
+            ["yo", "hablaré", "hablaría"],
+            ["tú", "hablarás", "hablarías"],
+            ["él/ella", "hablará", "hablaría"],
+            ["nosotros", "hablaremos", "hablaríamos"],
+            ["vosotros", "hablaréis", "hablaríais"],
+            ["ellos/ellas", "hablarán", "hablarían"]
+          ]
+        }
+      },
+      {
         "title": "Futuro simple — tulevaisuus ja arvaus",
         "explanation": "Futuro simple ilmaisee tulevaisuuden suunnitelmia, lupauksia ja ennustuksia. Tärkeä B2-käyttö: arvaukset NYKYHETKESTÄ (lienee, taitaa olla). Muodostetaan infinitiivin perään lisäämällä päätteet: -é, -ás, -á, -emos, -éis, -án.",
         "examples": [
@@ -211,6 +231,14 @@
             "es": "Serían las diez cuando llegó.",
             "fi": "Lienee ollut kymmenen kun hän saapui. (arvaus menneestä)"
           }
+        ]
+      },
+      {
+        "title": "Konditionaali epäsuorassa esityksessä",
+        "explanation": "Kun kerrot, mitä joku lupasi tai sanoi tulevasta, futuuri muuttuu konditionaaliksi.",
+        "examples": [
+          {"es": "Dice que llegará a tiempo.", "fi": "Hän sanoo saapuvansa ajoissa."},
+          {"es": "Dijo que llegaría a tiempo.", "fi": "Hän sanoi saapuvansa ajoissa."}
         ]
       },
       {
@@ -271,6 +299,18 @@
               "querr-",
               "querré",
               "querría"
+            ],
+            [
+              "poner",
+              "pondr-",
+              "pondré",
+              "pondría"
+            ],
+            [
+              "haber",
+              "habr-",
+              "habré",
+              "habría"
             ]
           ]
         },

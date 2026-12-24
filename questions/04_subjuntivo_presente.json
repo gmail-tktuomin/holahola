@@ -208,6 +208,15 @@
     "intro": "Subjunktiivi on B1–B2-tason tärkein ja vaikein rakenne. Se on oma mooduksensa — ei aikamuoto — jota käytetään sivulauseessa ilmaisemaan epävarmuutta, tunnetta, toivetta tai tahtoa.",
     "sections": [
       {
+        "title": "Näin muodostat subjunktiivin",
+        "explanation": "Lähtökohta on aina preesensin yo-muoto.",
+        "steps": [
+          "Ota preesensin yo-muoto: hablo, tengo, conozco.",
+          "Poista -o: habl-, teng-, conozc-.",
+          "Lisää vastakkaisen ryhmän pääte: -ar → e (hable), -er ja -ir → a (tenga, conozca)."
+        ]
+      },
+      {
         "title": "Muodostus: yo-muodosta ristiin",
         "explanation": "Ota preesensin yo-muoto, poista -o, lisää 'ristiin menevät' päätteet: -ar verbit saavat -e-päätteet, -er/-ir verbit saavat -a-päätteet. Tämä tarkoittaa, että kaikki yo-muodon epäsäännöllisyydet periytyvät suoraan subjunktiiviin.",
         "table": {
@@ -266,6 +275,21 @@
             "fi": "Sama logiikka"
           }
         ]
+      },
+      {
+        "title": "Muutokset kirjoitusasussa ja vartalossa",
+        "explanation": "Kirjoitusasu muuttuu, jotta ääntämys säilyy. Vartalon vokaali muuttuu kuten preesensissä, mutta -ir-verbeillä muutos näkyy myös nosotros- ja vosotros-muodoissa.",
+        "table": {
+          "headers": ["Tyyppi", "Verbi", "yo", "nosotros"],
+          "rows": [
+            ["c → qu", "buscar", "busque", "busquemos"],
+            ["g → gu", "llegar", "llegue", "lleguemos"],
+            ["z → c", "empezar", "empiece", "empecemos"],
+            ["o → ue", "poder", "pueda", "podamos"],
+            ["o → ue, u", "dormir", "duerma", "durmamos"],
+            ["e → i", "pedir", "pida", "pidamos"]
+          ]
+        }
       },
       {
         "title": "Täysin epäsäännölliset",
@@ -331,6 +355,14 @@
             "es": "Creo que es verdad. (varmuus → indikatiivi)",
             "fi": "Uskon, että se on totta."
           }
+        ]
+      },
+      {
+        "title": "Subjunktiivi vai infinitiivi?",
+        "explanation": "Kun molemmissa lauseissa on sama tekijä, käytetään infinitiiviä ilman que-sanaa.",
+        "examples": [
+          {"es": "Quiero ir a España.", "fi": "Haluan mennä Espanjaan. (sama tekijä)"},
+          {"es": "Quiero que vayas a España.", "fi": "Haluan, että menet Espanjaan. (eri tekijä)"}
         ]
       }
     ],

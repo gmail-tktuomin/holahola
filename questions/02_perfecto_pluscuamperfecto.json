@@ -186,6 +186,29 @@
     "intro": "Espanjassa on kaksi tapaa kertoa menneistä tapahtumista, jotka liittyvät nykyhetkeen tai toiseen menneeseen tapahtumaan: pretérito perfecto (olen tehnyt) ja pluscuamperfecto (olin tehnyt).",
     "sections": [
       {
+        "title": "Näin muodostat perfektin ja pluskvamperfektin",
+        "explanation": "Molemmissa on apuverbi haber ja partisiippi. Vain haber taipuu, ja partisiippi päättyy aina -o-kirjaimeen.",
+        "steps": [
+          "Valitse haber-verbin muoto: perfektissä he, has, ha, pluskvamperfektissä había, habías, había.",
+          "Muodosta partisiippi: -ar → -ado (hablado), -er ja -ir → -ido (comido, vivido).",
+          "Yhdistä: he hablado, había comido. Apuverbin ja partisiipin väliin ei tule mitään."
+        ],
+        "table": {
+          "headers": ["Pronomini", "Perfekti", "Pluskvamperfekti"],
+          "rows": [
+            ["yo", "he hablado", "había hablado"],
+            ["tú", "has hablado", "habías hablado"],
+            ["él/ella", "ha hablado", "había hablado"],
+            ["nosotros", "hemos hablado", "habíamos hablado"],
+            ["vosotros", "habéis hablado", "habíais hablado"],
+            ["ellos/ellas", "han hablado", "habían hablado"]
+          ]
+        },
+        "examples": [
+          {"es": "No lo he visto.", "fi": "En ole nähnyt sitä. (no ja pronomini tulevat haber-verbin eteen)"}
+        ]
+      },
+      {
         "title": "Pretérito perfecto — nykyhetkeen liittyvä menneisyys",
         "explanation": "Perfekti kertoo tapahtuneesta, joka liittyy yhä nykyhetkeen: sama päivä, sama viikko, sama vuosi tai elämänkokemus. Muodostetaan: haber (he/has/ha/hemos/habéis/han) + partisiippi. Signaalisanoja: hoy, esta semana, este año, ya, todavía no, alguna vez, nunca.",
         "examples": [

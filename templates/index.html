@@ -1,19 +1,23 @@
 {% extends 'base.html' %}
-{% block title %}Hablamos — Aiheet{% endblock %}
+{% block title %}Hablamos — Kyselyt{% endblock %}
 {% block hero %}
 <section class="hero">
     <div class="in">
         <div>
             <h1>{{ next_topic.title }}</h1>
             <p>{{ next_topic.subtitle }}.
-                {% if next_topic.done %}Kaikki laatat on maalattu. Tässä aiheessa on eniten kerrattavaa.
+                {% if running %}Kysely on kesken, kysymys {{ running.index + 1 }}/{{ next_topic.total }}.
+                {% elif next_topic.done %}Kaikki laatat on maalattu. Tässä aiheessa on eniten kerrattavaa.
                 {% else %}Seuraava aiheesi, {{ next_topic.total }} kysymystä.{% endif %}</p>
-            <a class="btn sun" href="{{ url_for('topic_lesson', topic_id=next_topic.id) }}">{% if next_topic.done %}Kertaa aihe{% else %}Aloita aihe{% endif %}</a>
+            <div class="acts">
+                <a class="btn sun" href="{{ url_for('start_topic', topic_id=next_topic.id) }}">{% if running %}Jatka kyselyä{% else %}Aloita kysely{% endif %}</a>
+                <a class="btn outline" href="{{ url_for('topic_lesson', topic_id=next_topic.id) }}">Lue kielioppi</a>
+            </div>
             <small>{{ topics | selectattr('done') | list | length }}/{{ topics | length }} laattaa maalattu</small>
         </div>
         <div class="wall">
             {% for t in topics %}
-            <a href="{{ url_for('topic_lesson', topic_id=t.id) }}" title="{{ t.title }}"
+            <a href="{{ url_for('start_topic', topic_id=t.id) }}" title="{{ t.title }}"
                aria-label="{{ t.title }}, {{ 'valmis' if t.done else 'tekemättä' }}"
                {% if t.id == next_topic.id %}class="next"{% endif %}>{{ tile(loop.index0, t.done) }}</a>
             {% endfor %}
@@ -31,11 +35,15 @@
     </div>
     <div class="rows">
         {% for t in group %}
-        <a class="row" href="{{ url_for('topic_lesson', topic_id=t.id) }}">
+        <div class="row">
             <span class="row-tile">{{ tile(topics.index(t), t.done) }}</span>
-            <span><h3>{{ t.title }}</h3><small>{{ t.subtitle }}</small></span>
+            <span>
+                <h3><a class="row-link" href="{{ url_for('start_topic', topic_id=t.id) }}">{{ t.title }}</a></h3>
+                <small>{{ t.subtitle }}</small>
+                <a class="side-link" href="{{ url_for('topic_lesson', topic_id=t.id) }}" aria-label="Kielioppi: {{ t.title }}">Kielioppi</a>
+            </span>
             <b>{% if t.completed %}{{ t.score }}/{{ t.total }}{% else %}{{ t.total }} kys.{% endif %}</b>
-        </a>
+        </div>
         {% endfor %}
     </div>
 </section>

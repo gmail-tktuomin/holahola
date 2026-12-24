@@ -1,24 +1,25 @@
 {% extends 'base.html' %}
-{% block title %}{{ topic.title }} — Teoria{% endblock %}
+{% block title %}{{ topic.title }} — Kielioppi{% endblock %}
 {% block content %}
 {% set g = topic.grammar %}
 <div class="narrow">
     <div class="lesson-head">
-        {{ tile(tile_index, prev_score is not none) }}
+        {{ tile(tile_index, status.done) }}
         <div>
             <h1>{{ topic.title }}</h1>
-            <p class="muted">{{ topic.level }}, {{ topic.questions | length }} kysymystä{% if prev_score is not none %}, paras tulos {{ prev_score }}/{{ prev_total }}{% endif %}</p>
+            <p class="muted">Kielioppi, {{ topic.level }}{% if status.read %}, luettu{% endif %}.
+                <a href="{{ url_for('start_topic', topic_id=topic.id) }}">Siirry suoraan kyselyyn</a></p>
         </div>
     </div>
-    {% if g.intro %}<p>{{ g.intro }}</p>{% endif %}
-    <div class="acts" style="margin-bottom: 28px;">
-        <a class="btn" href="{{ url_for('start_topic', topic_id=topic.id) }}">Aloita harjoitukset</a>
-    </div>
+    {% if g.intro %}<p style="margin-bottom: 28px;">{{ g.intro }}</p>{% endif %}
 
     {% for section in g.sections %}
     <section class="section">
         <h2>{{ section.title }}</h2>
         <p>{{ section.explanation }}</p>
+        {% if section.steps %}
+        <ol class="rule-steps">{% for step in section.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+        {% endif %}
         {% if section.table %}
         <div class="scroll">
             <table>
@@ -44,6 +45,15 @@
     {% if g.tip %}
     <div class="tip"><h3>Muistisääntö</h3><p>{{ g.tip }}</p></div>
     {% endif %}
-    <a class="btn wide" href="{{ url_for('start_topic', topic_id=topic.id) }}">Aloita harjoitukset</a>
+    <form class="offer" method="post" action="{{ url_for('finish_lesson', topic_id=topic.id) }}">
+        <h2>{% if running %}Jatketaanko kyselyä?{% else %}Aloitetaanko kysely?{% endif %}</h2>
+        <p>{% if running %}Kysely on kesken, kysymys {{ running.index + 1 }}/{{ status.total }}.
+            {% else %}Aiheesta on {{ status.total }} kysymystä.{% if status.completed %} Paras tuloksesi on {{ status.score }}/{{ status.total }}.{% endif %}{% endif %}</p>
+        <div class="acts">
+            <button class="btn sun" name="next" value="quiz">{% if running %}Jatka kyselyä{% else %}Aloita kysely{% endif %}</button>
+            {% if next_lesson %}<button class="btn outline" name="next" value="lesson">Seuraava kielioppi</button>{% endif %}
+            <button class="btn outline" name="next" value="list">Ei vielä</button>
+        </div>
+    </form>
 </div>
 {% endblock %}

@@ -16,8 +16,9 @@
                 {% if missed %}
                 <form method="post" action="{{ url_for('retry_topic', topic_id=topic.id) }}"><button class="btn">Harjoittele virheet</button></form>
                 {% endif %}
-                <a class="btn{% if missed %} ghost{% endif %}" href="{{ url_for('index') }}">Kaikki aiheet</a>
-                <a class="btn ghost" href="{{ url_for('start_topic', topic_id=topic.id) }}">Aloita alusta</a>
+                <a class="btn{% if missed %} ghost{% endif %}" href="{{ url_for('index') }}">Kaikki kyselyt</a>
+                <a class="btn ghost" href="{{ url_for('topic_lesson', topic_id=topic.id) }}">Kertaa kielioppi</a>
+                <a class="btn ghost" href="{{ url_for('start_topic', topic_id=topic.id, restart=1) }}">Aloita alusta</a>
             </div>
         </div>
     </div>

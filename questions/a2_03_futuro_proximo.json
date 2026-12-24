@@ -103,6 +103,19 @@
     "intro": "Espanjan yleisin tapa ilmaista tulevaisuutta A2-tasolla on rakenne ir + a + infinitiivi. Se vastaa suomen 'aion tehdä' tai 'tulen tekemään' — suunnitelmat, aikomukset, ennusteet lähitulevaisuudessa.",
     "sections": [
       {
+        "title": "Näin rakennat lauseen",
+        "explanation": "Rakenteessa on aina kolme osaa, ja vain ensimmäinen taipuu.",
+        "steps": [
+          "Taivuta ir tekijän mukaan: voy, vas, va, vamos, vais, van.",
+          "Lisää a.",
+          "Lisää pääverbi perusmuodossa: Voy a estudiar."
+        ],
+        "examples": [
+          {"es": "Mañana voy a llamar a mi madre.", "fi": "Soitan huomenna äidilleni."},
+          {"es": "Van a comprar una casa.", "fi": "He aikovat ostaa talon."}
+        ]
+      },
+      {
         "title": "Rakenne: ir (taipunut) + a + infinitiivi",
         "explanation": "Ir taipuu normaalisti preesensissä, sitten 'a', sitten verbin infinitiivi muuttumattomana.",
         "table": {
@@ -120,7 +133,7 @@
       },
       {
         "title": "Kieltomuoto ja kysymys",
-        "explanation": "Kielto-ei tulee verbi 'ir' eteen. Kysymyksessä vain muutetaan intonaatio tai sanajärjestystä.",
+        "explanation": "Kieltosana no tulee verbi 'ir' eteen. Kysymyksessä vain muutetaan intonaatio tai sanajärjestystä.",
         "examples": [
           {"es": "No voy a salir esta noche.", "fi": "En aio lähteä tänä iltana."},
           {"es": "¿Vas a venir mañana?", "fi": "Aiotko tulla huomenna?"},
@@ -133,6 +146,17 @@
         "examples": [
           {"es": "Me voy a duchar. = Voy a ducharme.", "fi": "Aion käydä suihkussa."},
           {"es": "Se va a sentar. = Va a sentarse.", "fi": "Hän aikoo istua alas."}
+        ]
+      },
+      {
+        "title": "Tulevaisuuden ajanilmauksia",
+        "explanation": "Näillä kerrot, milloin jokin tapahtuu.",
+        "examples": [
+          {"es": "esta tarde", "fi": "tänään iltapäivällä"},
+          {"es": "mañana por la mañana", "fi": "huomenaamulla"},
+          {"es": "la semana que viene", "fi": "ensi viikolla"},
+          {"es": "el año que viene", "fi": "ensi vuonna"},
+          {"es": "dentro de dos días", "fi": "kahden päivän päästä"}
         ]
       }
     ],

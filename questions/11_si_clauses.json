@@ -189,6 +189,18 @@
     "intro": "Si-lauseet (oraciones condicionales) ilmaisevat ehtoja: 'jos X, niin Y'. Espanjassa on kolme päätyyppiä, joita erottaa todennäköisyys ja aikamuotojen yhdistelmä.",
     "sections": [
       {
+        "title": "Kolme tyyppiä yhdellä silmäyksellä",
+        "explanation": "Päätä ensin, onko ehto mahdollinen, kuviteltu vai jo mennyt.",
+        "table": {
+          "headers": ["Tyyppi", "Si-lause", "Päälause", "Esimerkki"],
+          "rows": [
+            ["1 mahdollinen", "preesens", "futuuri, preesens tai käsky", "Si llueve, me quedaré en casa."],
+            ["2 kuviteltu", "imperfektin subjunktiivi", "konditionaali", "Si tuviera tiempo, viajaría."],
+            ["3 mennyt", "hubiera + partisiippi", "habría + partisiippi", "Si hubiera sabido, habría venido."]
+          ]
+        }
+      },
+      {
         "title": "Tyyppi 1 — todennäköinen ehto",
         "explanation": "Ehto on mahdollinen tai todennäköinen. Si-lauseessa käytetään preesensiä, päälauseessa futuria, preesensiä tai käskymuotoa. SI-LAUSEESSA EI KOSKAAN futuuria eikä konditionaalia.",
         "examples": [
@@ -260,6 +272,21 @@
         ]
       },
       {
+        "title": "Imperfektin subjunktiivin päätteet",
+        "explanation": "Poista indefinidon ellos-muodosta -ron ja lisää päätteet. Nosotros-muotoon tulee aksentti. Päätteet -ra ja -se tarkoittavat samaa: hablara tai hablase.",
+        "table": {
+          "headers": ["Pronomini", "hablar", "tener", "ser / ir"],
+          "rows": [
+            ["yo", "hablara", "tuviera", "fuera"],
+            ["tú", "hablaras", "tuvieras", "fueras"],
+            ["él/ella", "hablara", "tuviera", "fuera"],
+            ["nosotros", "habláramos", "tuviéramos", "fuéramos"],
+            ["vosotros", "hablarais", "tuvierais", "fuerais"],
+            ["ellos/ellas", "hablaran", "tuvieran", "fueran"]
+          ]
+        }
+      },
+      {
         "title": "Tyyppi 3 — menneisyyden hypoteesi",
         "explanation": "Ehto olisi voinut toteutua menneisyydessä, mutta ei toteutunut. Si-lauseessa: pluskvamperfektin subjunktiivi (hubiera + partisiippi). Päälauseessa: konditionaalin perfekti (habría + partisiippi).",
         "examples": [
@@ -271,6 +298,13 @@
             "es": "Si lo hubiera sabido, te habría llamado.",
             "fi": "Jos olisin tiennyt, olisin soittanut sinulle."
           }
+        ]
+      },
+      {
+        "title": "Sekamuoto: mennyt ehto, seuraus nyt",
+        "explanation": "Tyypit voi yhdistää, kun menneisyyden ehto vaikuttaa nykyhetkeen.",
+        "examples": [
+          {"es": "Si hubiera dormido más, no estaría cansado.", "fi": "Jos olisin nukkunut enemmän, en olisi väsynyt."}
         ]
       }
     ],

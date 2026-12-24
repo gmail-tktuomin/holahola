@@ -188,7 +188,7 @@
     },
     {
       "type": "fill_blank",
-      "question": "Hoy ___ a martes. (ser/estar)",
+      "question": "Hoy ___ martes. (ser/estar)",
       "answer": "es",
       "explanation": "Päivä ja päivämäärä ilmaistaan ser-verbillä: Es lunes, es el 5 de mayo."
     },
@@ -240,6 +240,27 @@
     "intro": "Ser ja estar ovat molemmat 'olla'-verbi, mutta niitä käytetään eri tilanteissa. Perusjako: ser = pysyvä identiteetti, estar = tilapäinen tila. B2-tasolla tärkeää on tietää, miten sama adjektiivi muuttaa merkitystään verbin mukaan.",
     "sections": [
       {
+        "title": "Näin valitset",
+        "explanation": "Kysy itseltäsi nämä kysymykset.",
+        "steps": [
+          "Kerrotko, kuka tai mikä joku on, mistä hän on tai mistä jokin on tehty? → ser.",
+          "Kerrotko kellonajan, päivän tai tapahtuman paikan? → ser: La fiesta es en mi casa.",
+          "Kerrotko, missä henkilö, esine tai paikka sijaitsee? → estar: Madrid está en España.",
+          "Kerrotko voinnin, tilan tai muutoksen tuloksen? → estar: Estoy cansado. La puerta está cerrada."
+        ],
+        "table": {
+          "headers": ["Pronomini", "ser", "estar"],
+          "rows": [
+            ["yo", "soy", "estoy"],
+            ["tú", "eres", "estás"],
+            ["él/ella", "es", "está"],
+            ["nosotros", "somos", "estamos"],
+            ["vosotros", "sois", "estáis"],
+            ["ellos/ellas", "son", "están"]
+          ]
+        }
+      },
+      {
         "title": "SER — identiteetti ja pysyvyys",
         "explanation": "Ser ilmaisee pysyviä ominaisuuksia ja identiteettiä: kuka olet, mistä tulet, mitä teet, millaiseksi sinut kuvaillaan luonteeltasi, mistä materiaali on tehty, sekä tapahtumien aika ja sijainti.",
         "examples": [
@@ -277,6 +298,15 @@
             "es": "Estoy comiendo.",
             "fi": "Olen syömässä. (progressiivi)"
           }
+        ]
+      },
+      {
+        "title": "Päivämäärät kahdella tavalla",
+        "explanation": "Päivän voi sanoa ser-verbillä tai rakenteella estar a, joka on aina nosotros-muodossa.",
+        "examples": [
+          {"es": "Hoy es martes.", "fi": "Tänään on tiistai."},
+          {"es": "Estamos a martes.", "fi": "On tiistai."},
+          {"es": "Hoy es 5 de mayo.", "fi": "Tänään on toukokuun viides."}
         ]
       },
       {
@@ -343,6 +373,6 @@
         ]
       }
     ],
-    "tip": "Tapahtuman sijainti = SER (La reunión ES en la sala). Fyysinen sijainti pysyvällä paikalla = ESTAR (La sala ESTÁ en el tercer piso). Tämä on yleisin fallen."
+    "tip": "Tapahtuman sijainti = SER (La reunión ES en la sala). Fyysinen sijainti pysyvällä paikalla = ESTAR (La sala ESTÁ en el tercer piso). Tämä on yleisin kompastuskivi."
   }
 }

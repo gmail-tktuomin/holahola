@@ -229,6 +229,15 @@
     "intro": "Subjunktiivia käytetään myös tietyissä konjunktiorakenteissa sekä suhteellisissa lauseissa. Tässä osiossa opit tunnistamaan, milloin konjunktio vaatii aina subjunktiivin ja milloin modus riippuu merkityksestä.",
     "sections": [
       {
+        "title": "Näin valitset moduksen",
+        "explanation": "Tarkista konjunktio ja lauseen merkitys tässä järjestyksessä.",
+        "steps": [
+          "Onko konjunktio aina subjunktiivin vaativa, kuten para que tai antes de que? → subjunktiivi.",
+          "Viittaako cuando, hasta que tai en cuanto tulevaan, joka ei ole vielä tapahtunut? → subjunktiivi.",
+          "Kertooko lause tavasta tai jo tapahtuneesta? → indikatiivi."
+        ]
+      },
+      {
         "title": "Konjunktiot jotka vaativat AINA subjunktiivin",
         "explanation": "Nämä konjunktiot vaativat aina subjunktiivin riippumatta kontekstista. Opettele ne listana.",
         "table": {
@@ -293,6 +302,15 @@
             "es": "En cuanto sepas algo, dímelo. (tulevaisuus → subjunktiivi)",
             "fi": "Heti kun tiedät jotain, kerro minulle."
           }
+        ]
+      },
+      {
+        "title": "Aunque: fakta vai oletus?",
+        "explanation": "Aunque + indikatiivi esittää asian tosiasiana (vaikka on). Aunque + subjunktiivi esittää sen mahdollisena tai kuviteltuna (vaikka olisi).",
+        "examples": [
+          {"es": "Aunque tengo dinero, no compraré ese coche.", "fi": "Vaikka minulla on rahaa, en osta sitä autoa. (fakta)"},
+          {"es": "Aunque tenga dinero, no compraré ese coche.", "fi": "Vaikka minulla olisi rahaa, en osta sitä autoa. (mahdollinen)"},
+          {"es": "Aunque tuviera dinero, no compraría ese coche.", "fi": "Vaikka minulla olisi rahaa, en ostaisi sitä autoa. (kuviteltu)"}
         ]
       },
       {

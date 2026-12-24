@@ -231,6 +231,15 @@
         ]
       },
       {
+        "title": "El que, la que, los que, las que — preposition jälkeen",
+        "explanation": "Preposition jälkeen käytetään artikkelia ja que-sanaa. Artikkeli valitaan sen sanan mukaan, johon viitataan. Rakenne sopii sekä ihmisille että asioille.",
+        "examples": [
+          {"es": "La empresa para la que trabajo es grande.", "fi": "Yritys, jolle työskentelen, on suuri."},
+          {"es": "Los amigos con los que viajé son suecos.", "fi": "Ystävät, joiden kanssa matkustin, ovat ruotsalaisia."},
+          {"es": "La razón por la que te llamo es sencilla.", "fi": "Syy, jonka takia soitan, on yksinkertainen."}
+        ]
+      },
+      {
         "title": "Lo que — 'se mitä'",
         "explanation": "'Lo que' on neutraali relatiivipronomini, joka viittaa lausumaan, ajatukseen tai epämääräiseen asiaan — ei tiettyyn substantiiviin.",
         "examples": [
@@ -271,6 +280,21 @@
             "fi": "Hotelli, jossa majailimme, oli upea."
           }
         ]
+      },
+      {
+        "title": "Mikä pronomini milloin?",
+        "explanation": "Tarkista, mihin viittaat ja onko edessä prepositio.",
+        "table": {
+          "headers": ["Tilanne", "Pronomini", "Esimerkki"],
+          "rows": [
+            ["ihminen tai asia, ei prepositiota", "que", "el libro que leo"],
+            ["ihminen, prepositio edessä", "quien, el que", "la mujer con quien trabajo"],
+            ["asia, prepositio edessä", "el que, la que", "la casa en la que vivo"],
+            ["koko ajatus", "lo que", "no entiendo lo que dices"],
+            ["omistus", "cuyo, cuya", "un autor cuyos libros leo"],
+            ["paikka", "donde", "la ciudad donde nací"]
+          ]
+        }
       }
     ],
     "tip": "Aloita aina 'que':lla — se sopii useimpiin tilanteisiin. Vaihda 'quien/quienes':iin kun prepositio edeltää ja kyseessä on ihminen. Käytä 'lo que':ta kun ei ole selvää substantiivia, johon viitata."

@@ -175,35 +175,93 @@ def quiz_questions(topic, qz):
     return questions
 
 
-@app.route('/')
-def index():
+def running_quiz():
+    """Return the unfinished full quiz of this session, or None."""
+    qz = session.get('quiz', {})
+    if 'only' in qz or not qz.get('answers'):
+        return None
+    path = QUESTIONS_DIR / f"{qz['topic_id']}.json"
+    if not path.is_file() or qz['index'] >= len(load_topic(qz['topic_id'])['questions']):
+        return None
+    return qz
+
+
+def topics_with_progress():
     topics = list_topics()
     progress = load_progress()
     for t in topics:
         tp = progress.get(t['id'], {})
         t['completed'] = tp.get('completed', 0)
         t['score'] = tp.get('score', 0)
-        t['pct'] = round(tp.get('completed', 0) / t['total'] * 100) if t['total'] else 0
         t['done'] = tp.get('completed', 0) >= t['total']
-    # Suggest the first unfinished topic, or the weakest one when all are done.
+        t['read'] = f"grammar_{t['id']}" in progress
+    return topics
+
+
+@app.route('/')
+def index():
+    topics = topics_with_progress()
+    # Suggest the running quiz, then the first unfinished topic, or the
+    # weakest one when all are done.
+    running = running_quiz()
     unfinished = [t for t in topics if not t['done']]
-    next_topic = unfinished[0] if unfinished else min(topics, key=lambda t: t['score'] / t['total'])
-    return render_template('index.html', topics=topics, next_topic=next_topic)
+    if running:
+        next_topic = next(t for t in topics if t['id'] == running['topic_id'])
+    elif unfinished:
+        next_topic = unfinished[0]
+    else:
+        next_topic = min(topics, key=lambda t: t['score'] / t['total'])
+    return render_template('index.html', topics=topics, next_topic=next_topic, running=running)
+
+
+@app.route('/grammar')
+def grammar():
+    return render_template('grammar.html', topics=topics_with_progress())
+
+
+@app.route('/grammar/<topic_id>')
+def topic_lesson(topic_id):
+    topic = load_topic(topic_id)
+    topics = topics_with_progress()
+    position = [t['id'] for t in topics].index(topic_id)
+    running = running_quiz()
+    return render_template('lesson.html', topic=topic, tile_index=position,
+        status=topics[position],
+        next_lesson=topics[position + 1] if position + 1 < len(topics) else None,
+        running=running if running and running['topic_id'] == topic_id else None)
+
+
+@app.route('/grammar/<topic_id>/done', methods=['POST'])
+def finish_lesson(topic_id):
+    """Mark the lesson as read and go where the reader chose."""
+    load_topic(topic_id)
+    progress = load_progress()
+    progress[f'grammar_{topic_id}'] = {'read': date.today().isoformat()}
+    save_progress(progress)
+
+    choice = request.form.get('next')
+    if choice == 'quiz':
+        return redirect(url_for('start_topic', topic_id=topic_id))
+    if choice == 'lesson':
+        ids = [t['id'] for t in list_topics()]
+        following = ids[ids.index(topic_id) + 1:]
+        if following:
+            return redirect(url_for('topic_lesson', topic_id=following[0]))
+    return redirect(url_for('grammar'))
 
 
 @app.route('/topic/<topic_id>')
-def topic_lesson(topic_id):
-    topic = load_topic(topic_id)
-    progress = load_progress()
-    tp = progress.get(topic_id, {})
-    return render_template('lesson.html', topic=topic, tile_index=topic_index(topic_id),
-        prev_score=tp.get('score'), prev_total=tp.get('total'))
+def old_topic_link(topic_id):
+    return redirect(url_for('topic_lesson', topic_id=topic_id))
 
 
 @app.route('/topic/<topic_id>/start')
 def start_topic(topic_id):
+    """Start the quiz, or continue it if it is unfinished."""
     load_topic(topic_id)
-    session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': []}
+    running = running_quiz()
+    if 'restart' in request.args or not running or running['topic_id'] != topic_id:
+        session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': []}
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
@@ -230,7 +288,7 @@ def quiz(topic_id):
     qz = session.get('quiz', {})
 
     if qz.get('topic_id') != topic_id:
-        return redirect(url_for('topic_lesson', topic_id=topic_id))
+        return redirect(url_for('start_topic', topic_id=topic_id))
 
     questions = quiz_questions(topic, qz)
     idx = qz['index']

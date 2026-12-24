@@ -8,12 +8,13 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    {% set cards = request.path.startswith('/flashcards') %}
+    {% set page = request.path.split('/')[1] %}
     <header>
         <div class="in">
             <a class="logo" href="{{ url_for('index') }}">Hablamos</a>
-            <a href="{{ url_for('index') }}"{% if not cards %} aria-current="page"{% endif %}>Aiheet</a>
-            <a href="{{ url_for('flashcards') }}"{% if cards %} aria-current="page"{% endif %}>Sanakortit</a>
+            <a href="{{ url_for('grammar') }}"{% if page == 'grammar' %} aria-current="page"{% endif %}>Kielioppi</a>
+            <a href="{{ url_for('index') }}"{% if page not in ('grammar', 'flashcards') %} aria-current="page"{% endif %}>Kyselyt</a>
+            <a href="{{ url_for('flashcards') }}"{% if page == 'flashcards' %} aria-current="page"{% endif %}>Sanakortit</a>
         </div>
     </header>
     {% block hero %}{% endblock %}

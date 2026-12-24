@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Hablamos — Kielioppi{% endblock %}
+{% block content %}
+<h1>Kielioppi</h1>
+<p class="muted" style="margin: 8px 0 28px;">Säännöt, taulukot ja esimerkit aiheittain. {{ topics | selectattr('read') | list | length }}/{{ topics | length }} luettu.</p>
+{% for level in topics | map(attribute='level') | unique %}
+<section class="level">
+    <div class="level-head"><h2>{{ level }}</h2></div>
+    <div class="rows">
+        {% for t in topics if t.level == level %}
+        <a class="row" href="{{ url_for('topic_lesson', topic_id=t.id) }}">
+            <span class="row-tile">{{ tile(topics.index(t), t.done) }}</span>
+            <span><h3>{{ t.title }}</h3><small>{{ t.subtitle }}</small></span>
+            {% if t.read %}<b class="read">Luettu</b>{% else %}<b></b>{% endif %}
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endfor %}
+{% endblock %}

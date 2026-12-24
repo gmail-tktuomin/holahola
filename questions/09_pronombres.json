@@ -193,6 +193,20 @@
     "intro": "Espanjassa voi korvata sekä suoran objektin (minkä/kenen) että epäsuoran objektin (kenelle) pronomineilla. Kun molemmat esiintyvät yhdessä, järjestys on aina: epäsuora ensin, suora toisena.",
     "sections": [
       {
+        "title": "Näin korvaat objektit pronomineilla",
+        "explanation": "Esimerkkilauseena Doy el libro a Ana (annan kirjan Analle).",
+        "steps": [
+          "Etsi suora objekti (mitä?): el libro → lo.",
+          "Etsi epäsuora objekti (kenelle?): a Ana → le.",
+          "Laita epäsuora ensin ja suora toiseksi: le + lo.",
+          "Vaihda le tai les muotoon se, kun perässä on lo, la, los tai las: Se lo doy."
+        ],
+        "examples": [
+          {"es": "¿Me das el libro? — Sí, te lo doy.", "fi": "Annatko minulle kirjan? — Kyllä, annan sen sinulle."},
+          {"es": "Les explico la regla. → Se la explico.", "fi": "Selitän heille säännön. → Selitän sen heille."}
+        ]
+      },
+      {
         "title": "Pronominit erikseen",
         "explanation": "Suoran objektin pronominit (DO): me, te, lo/la, nos, os, los/las. Epäsuoran objektin pronominit (IO): me, te, le, nos, os, les. Yksikkö- ja monikko-muodot ovat samat me/te/nos/os — vain 3. persoonassa ero.",
         "table": {

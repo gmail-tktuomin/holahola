@@ -108,6 +108,19 @@
     "intro": "Indefinido (pretérito indefinido tai pretérito perfecto simple) on espanjan yksinkertainen mennyt aikamuoto. Se kertoo menneistä tapahtumista, jotka ovat päättyneet ja joihin liittyy selkeä ajankohta tai määrä. B1-kurssissa käsitellään tarkemmin indefinidon ja imperfekton ero.",
     "sections": [
       {
+        "title": "Näin muodostat indefinidon",
+        "explanation": "Säännöllinen indefinido muodostetaan samaan tapaan kuin preesens, mutta päätteet ovat toiset. Ryhmillä -er ja -ir on samat päätteet.",
+        "steps": [
+          "Poista perusmuodon pääte: hablar → habl-, comer → com-, vivir → viv-.",
+          "Lisää indefinidon pääte: hablé, comí, viví.",
+          "Muista aksentti yo- ja él/ella-muodoissa: hablé, habló, comí, comió."
+        ],
+        "examples": [
+          {"es": "Ayer compré pan.", "fi": "Ostin eilen leipää."},
+          {"es": "Anoche cenamos tarde.", "fi": "Söimme eilen illallista myöhään."}
+        ]
+      },
+      {
         "title": "Säännölliset päätteet",
         "explanation": "Säännölliset indefinido-päätteet:",
         "table": {
@@ -122,6 +135,21 @@
           ]
         },
         "examples": []
+      },
+      {
+        "title": "Muutokset kirjoitusasussa ja vartalossa",
+        "explanation": "Yo-muodossa kirjoitusasu muuttuu, jotta ääntämys säilyy. Joidenkin verbien vartalo muuttuu vain kolmannessa persoonassa.",
+        "table": {
+          "headers": ["Tyyppi", "Verbi", "yo", "él/ella", "ellos"],
+          "rows": [
+            ["c → qu", "buscar", "busqué", "buscó", "buscaron"],
+            ["g → gu", "llegar", "llegué", "llegó", "llegaron"],
+            ["z → c", "empezar", "empecé", "empezó", "empezaron"],
+            ["i → y", "leer", "leí", "leyó", "leyeron"],
+            ["e → i", "pedir", "pedí", "pidió", "pidieron"],
+            ["o → u", "dormir", "dormí", "durmió", "durmieron"]
+          ]
+        }
       },
       {
         "title": "Tärkeimmät epäsäännölliset",
@@ -142,6 +170,15 @@
         "examples": [
           {"es": "Ayer fui al médico.", "fi": "Eilen menin lääkärille."},
           {"es": "¿Qué hiciste el fin de semana?", "fi": "Mitä teit viikonloppuna?"}
+        ]
+      },
+      {
+        "title": "Vartalo päättyy j-kirjaimeen",
+        "explanation": "Kun epäsäännöllinen vartalo päättyy j-kirjaimeen, ellos-muodon pääte on -eron eikä -ieron.",
+        "examples": [
+          {"es": "Dijeron la verdad.", "fi": "He sanoivat totuuden. (decir)"},
+          {"es": "Trajeron el postre.", "fi": "He toivat jälkiruoan. (traer)"},
+          {"es": "Condujeron toda la noche.", "fi": "He ajoivat koko yön. (conducir)"}
         ]
       },
       {

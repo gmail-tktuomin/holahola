@@ -203,8 +203,28 @@
     }
   ],
   "grammar": {
-    "intro": "Verbiperifraasit ovat rakenteita, joissa kaksi verbiä yhdistyy ilmaisemaan aspektia: onko toiminta käynnissä, juuri päättynyt, jatkuva, toistuva vai olla juuri alkamaisillaan. Ne tekevät puheesta luontevaa ja tarkkaa.",
+    "intro": "Verbiperifraasit ovat rakenteita, joissa kaksi verbiä yhdistyy ilmaisemaan aspektia: onko toiminta käynnissä, juuri päättynyt, jatkuva, toistuva vai juuri alkamaisillaan. Ne tekevät puheesta luontevaa ja tarkkaa.",
     "sections": [
+      {
+        "title": "Näin muodostat gerundin",
+        "explanation": "Gerundi ei taivu tekijän mukaan. Vain edellä oleva verbi taipuu.",
+        "steps": [
+          "Poista perusmuodon pääte: hablar → habl-, comer → com-, vivir → viv-.",
+          "Lisää -ando (-ar) tai -iendo (-er ja -ir): hablando, comiendo, viviendo.",
+          "Kahden vokaalin välissä -iendo kirjoitetaan -yendo: leer → leyendo, oír → oyendo."
+        ],
+        "table": {
+          "headers": ["Pronomini", "estar + gerundi"],
+          "rows": [
+            ["yo", "estoy hablando"],
+            ["tú", "estás hablando"],
+            ["él/ella", "está hablando"],
+            ["nosotros", "estamos hablando"],
+            ["vosotros", "estáis hablando"],
+            ["ellos/ellas", "están hablando"]
+          ]
+        }
+      },
       {
         "title": "Gerundi — muodostus",
         "explanation": "Gerundi muodostetaan: -ar verbit → -ando, -er/-ir verbit → -iendo. Epäsäännölliset: decir → diciendo, poder → pudiendo, pedir → pidiendo, dormir → durmiendo, leer → leyendo.",
@@ -295,6 +315,19 @@
             "fi": "Olimme juuri lähtemäisillämme kun soitit."
           }
         ]
+      },
+      {
+        "title": "Gerundi vai infinitiivi?",
+        "explanation": "Ensimmäinen verbi ratkaisee, kumpi muoto seuraa. Jos rakenteessa on de, a tai que, perässä on aina infinitiivi.",
+        "table": {
+          "headers": ["Gerundi", "Infinitiivi"],
+          "rows": [
+            ["estar comiendo", "acabar de comer"],
+            ["seguir trabajando", "dejar de trabajar"],
+            ["llevar un año estudiando", "volver a estudiar"],
+            ["ir aprendiendo", "empezar a aprender"]
+          ]
+        }
       }
     ],
     "tip": "Llevar + gerundio on yksi käytetyimmistä rakenteista puhutussa espanjassa. '¿Cuánto tiempo llevas esperando?' = Kuinka kauan olet odottanut? Harjoittele tätä erityisesti!"

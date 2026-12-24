@@ -120,6 +120,20 @@
     "intro": "Espanjan preesens (presente de indicativo) on tärkein aikamuoto. Se ilmaisee nykyhetkeä, toistuvaa toimintaa ja yleisiä totuuksia. Säännölliset verbit taipuvat päätteiden mukaan kolmessa ryhmässä: -ar, -er ja -ir.",
     "sections": [
       {
+        "title": "Näin taivutat säännöllisen verbin",
+        "explanation": "Säännöllinen verbi taipuu aina samalla tavalla kolmessa vaiheessa.",
+        "steps": [
+          "Katso perusmuodon pääte: habl-ar, com-er, viv-ir.",
+          "Poista pääte, niin jäljelle jää vartalo: habl-, com-, viv-.",
+          "Lisää vartaloon tekijän mukainen pääte: yo hablo, tú comes, nosotros vivimos."
+        ],
+        "examples": [
+          {"es": "Trabajo en una oficina.", "fi": "Työskentelen toimistossa. (trabajar → trabaj- + -o)"},
+          {"es": "¿Lees muchos libros?", "fi": "Luetko paljon kirjoja? (leer → le- + -es)"},
+          {"es": "Escribimos un correo.", "fi": "Kirjoitamme sähköpostin. (escribir → escrib- + -imos)"}
+        ]
+      },
+      {
         "title": "Säännölliset verbit: -ar, -er, -ir",
         "explanation": "Jokaisella verbityypillä on omat päätteet. Vartaloon (infinitiivi ilman -ar/-er/-ir) lisätään persoonakohtainen pääte.",
         "table": {
@@ -139,6 +153,34 @@
         ]
       },
       {
+        "title": "Päätteistä tunnistaa tekijän",
+        "explanation": "Pääte kertoo, kuka tekee, joten persoonapronomini jätetään yleensä pois. Pronominia käytetään, kun tekijää halutaan korostaa. Ryhmät -er ja -ir eroavat toisistaan vain nosotros- ja vosotros-muodoissa.",
+        "table": {
+          "headers": ["Tekijä", "Tuntomerkki", "Esimerkit"],
+          "rows": [
+            ["yo", "-o", "hablo, como, vivo"],
+            ["tú", "-s", "hablas, comes, vives"],
+            ["nosotros", "-mos", "hablamos, comemos, vivimos"],
+            ["vosotros", "-is", "habláis, coméis, vivís"],
+            ["ellos/ellas", "-n", "hablan, comen, viven"]
+          ]
+        },
+        "examples": [
+          {"es": "Hablo español.", "fi": "Puhun espanjaa. (ei tarvita sanaa yo)"},
+          {"es": "Yo cocino y tú lavas los platos.", "fi": "Minä laitan ruokaa ja sinä tiskaat. (korostus)"}
+        ]
+      },
+      {
+        "title": "Milloin preesensiä käytetään?",
+        "explanation": "Preesens kertoo nykyhetkestä, tavoista ja yleisistä totuuksista. Sillä voi puhua myös sovitusta lähitulevaisuudesta.",
+        "examples": [
+          {"es": "Ahora vivo en Helsinki.", "fi": "Asun nyt Helsingissä. (nykyhetki)"},
+          {"es": "Todos los días desayuno a las siete.", "fi": "Syön joka päivä aamiaisen seitsemältä. (tapa)"},
+          {"es": "El agua hierve a cien grados.", "fi": "Vesi kiehuu sadassa asteessa. (yleinen totuus)"},
+          {"es": "Mañana trabajo hasta las seis.", "fi": "Huomenna työskentelen kuuteen. (sovittu tulevaisuus)"}
+        ]
+      },
+      {
         "title": "Tärkeimmät epäsäännölliset verbit",
         "explanation": "Nämä verbit on opeteltava ulkoa — ne esiintyvät joka lauseessa.",
         "table": {
@@ -153,6 +195,22 @@
           ]
         },
         "examples": []
+      },
+      {
+        "title": "Epäsäännöllinen vain yo-muodossa",
+        "explanation": "Joillakin yleisillä verbeillä vain yo-muoto poikkeaa. Muut persoonat taipuvat säännöllisesti.",
+        "table": {
+          "headers": ["Verbi", "yo", "tú", "Merkitys"],
+          "rows": [
+            ["salir", "salgo", "sales", "lähteä"],
+            ["poner", "pongo", "pones", "panna"],
+            ["traer", "traigo", "traes", "tuoda"],
+            ["conocer", "conozco", "conoces", "tuntea"],
+            ["saber", "sé", "sabes", "tietää"],
+            ["ver", "veo", "ves", "nähdä"],
+            ["dar", "doy", "das", "antaa"]
+          ]
+        }
       },
       {
         "title": "Vartalovokaalinvaihtoiset verbit",
