@@ -156,3 +156,7 @@ Each deck is a JSON file in `vocabulary/`. Add to the `words` array:
 | `static/` | Stylesheet and page scripts |
 | `questions/`, `vocabulary/` | Learning content |
 | `design/ui-proposal.html` | Clickable proposal the UI is based on |
+
+## License
+
+Released under the [MIT License](LICENSE).
