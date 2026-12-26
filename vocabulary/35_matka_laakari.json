@@ -1,0 +1,33 @@
+{
+  "id": "35_matka_laakari",
+  "title": "Matkalla: lääkärissä",
+  "subtitle": "Oireiden kertominen ja vastaanotolla asiointi",
+  "icon": "🩺",
+  "words": [
+    {"fi": "terveyskeskus", "es": "el centro de salud"},
+    {"fi": "odotushuone", "es": "la sala de espera"},
+    {"fi": "vastaanotto (lääkärin)", "es": "la consulta"},
+    {"fi": "haluaisin varata ajan", "es": "quisiera pedir cita"},
+    {"fi": "tarvitsen lääkäriä", "es": "necesito un médico"},
+    {"fi": "en voi hyvin", "es": "no me encuentro bien"},
+    {"fi": "mikä teitä vaivaa?", "es": "¿qué le pasa?"},
+    {"fi": "mihin sattuu?", "es": "¿dónde le duele?"},
+    {"fi": "tähän sattuu", "es": "me duele aquí"},
+    {"fi": "päähäni sattuu", "es": "me duele la cabeza"},
+    {"fi": "minulla on kuumetta", "es": "tengo fiebre"},
+    {"fi": "minua huimaa", "es": "estoy mareado / estoy mareada"},
+    {"fi": "minulla on pahoinvointia", "es": "tengo náuseas"},
+    {"fi": "olen oksentanut", "es": "he vomitado"},
+    {"fi": "kaaduin", "es": "me he caído"},
+    {"fi": "olen allerginen penisilliinille", "es": "soy alérgico a la penicilina / soy alérgica a la penicilina"},
+    {"fi": "minulla on diabetes", "es": "tengo diabetes / soy diabético / soy diabética"},
+    {"fi": "käytän tätä lääkettä", "es": "tomo este medicamento"},
+    {"fi": "kuinka kauan oireet ovat kestäneet?", "es": "¿desde cuándo tiene los síntomas?"},
+    {"fi": "hengittäkää syvään", "es": "respire hondo"},
+    {"fi": "murtuma", "es": "la fractura"},
+    {"fi": "tulehdus (bakteerin aiheuttama)", "es": "la infección"},
+    {"fi": "verikoe", "es": "el análisis de sangre"},
+    {"fi": "röntgenkuva", "es": "la radiografía"},
+    {"fi": "matkavakuutus", "es": "el seguro de viaje"}
+  ]
+}

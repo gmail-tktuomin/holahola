@@ -1,0 +1,33 @@
+{
+  "id": "36_matka_hotelli",
+  "title": "Matkalla: hotellissa",
+  "subtitle": "Sisäänkirjautuminen, huone ja ongelmat",
+  "icon": "🏨",
+  "words": [
+    {"fi": "minulla on varaus nimellä…", "es": "tengo una reserva a nombre de…"},
+    {"fi": "onko teillä vapaita huoneita?", "es": "¿tienen habitaciones libres?"},
+    {"fi": "yhden hengen huone", "es": "la habitación individual"},
+    {"fi": "kahden hengen huone", "es": "la habitación doble"},
+    {"fi": "parivuode", "es": "la cama de matrimonio"},
+    {"fi": "kahdeksi yöksi", "es": "para dos noches"},
+    {"fi": "paljonko yö maksaa?", "es": "¿cuánto cuesta por noche?"},
+    {"fi": "sisältyykö aamiainen hintaan?", "es": "¿está incluido el desayuno?"},
+    {"fi": "mihin aikaan aamiainen on?", "es": "¿a qué hora es el desayuno?"},
+    {"fi": "huoneen avain", "es": "la llave de la habitación"},
+    {"fi": "avainkortti", "es": "la tarjeta de la habitación"},
+    {"fi": "kerros", "es": "la planta"},
+    {"fi": "pohjakerros", "es": "la planta baja"},
+    {"fi": "merinäköala", "es": "las vistas al mar"},
+    {"fi": "ilmastointi", "es": "el aire acondicionado"},
+    {"fi": "ilmastointi ei toimi", "es": "el aire acondicionado no funciona"},
+    {"fi": "lämmintä vettä ei tule", "es": "no hay agua caliente"},
+    {"fi": "huoneessani on liikaa melua", "es": "hay demasiado ruido en mi habitación"},
+    {"fi": "mikä on wifin salasana?", "es": "¿cuál es la contraseña del wifi?"},
+    {"fi": "tarvitsen toisen pyyhkeen", "es": "necesito otra toalla"},
+    {"fi": "wc-paperi", "es": "el papel higiénico"},
+    {"fi": "matkalaukku", "es": "la maleta"},
+    {"fi": "voinko jättää matkatavarat tänne?", "es": "¿puedo dejar el equipaje aquí?"},
+    {"fi": "tallelokero", "es": "la caja fuerte"},
+    {"fi": "haluaisin luovuttaa huoneen", "es": "quisiera dejar la habitación"}
+  ]
+}

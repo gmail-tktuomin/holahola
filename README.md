@@ -6,7 +6,7 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
-- **Vocabulary flashcards**: Finnish → Spanish, 800 words in 30 themed decks
+- **Vocabulary flashcards**: Finnish → Spanish, 1000 words and phrases in 38 themed decks, including eight for travel situations
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
 - Instant feedback with a Finnish explanation; missed letters are underlined
@@ -107,6 +107,14 @@ In long answers the 90 % rule can also accept a wrong verb form, such as `ha est
 | 28 | Sidesanat ja adverbit | 25 |
 | 29 | Arjen fraasit | 25 |
 | 30 | Liike-elämä | 25 |
+| 31 | Matkalla: ravintolassa | 25 |
+| 32 | Matkalla: kaupassa | 25 |
+| 33 | Matkalla: apteekissa | 25 |
+| 34 | Matkalla: museossa ja nähtävyyksillä | 25 |
+| 35 | Matkalla: lääkärissä | 25 |
+| 36 | Matkalla: hotellissa | 25 |
+| 37 | Matkalla: lentokentällä ja liikenteessä | 25 |
+| 38 | Matkalla: hätätilanteet | 25 |
 
 ## Adding questions
 

@@ -1,0 +1,33 @@
+{
+  "id": "38_matka_hatatilanteet",
+  "title": "Matkalla: hätätilanteet",
+  "subtitle": "Avun pyytäminen, varkaudet ja kadonneet tavarat",
+  "icon": "🆘",
+  "words": [
+    {"fi": "apua!", "es": "¡socorro! / ¡ayuda!"},
+    {"fi": "soittakaa ambulanssi!", "es": "¡llame a una ambulancia!"},
+    {"fi": "soittakaa poliisi!", "es": "¡llame a la policía!"},
+    {"fi": "tämä on hätätapaus", "es": "es una emergencia"},
+    {"fi": "tulipalo!", "es": "¡fuego!"},
+    {"fi": "varokaa!", "es": "¡cuidado!"},
+    {"fi": "päivystys (sairaalassa)", "es": "las urgencias"},
+    {"fi": "hätänumero", "es": "el número de emergencias"},
+    {"fi": "hätäuloskäynti", "es": "la salida de emergencia"},
+    {"fi": "onnettomuus", "es": "el accidente"},
+    {"fi": "minut on ryöstetty", "es": "me han robado"},
+    {"fi": "lompakkoni on varastettu", "es": "me han robado la cartera"},
+    {"fi": "lompakko", "es": "la cartera"},
+    {"fi": "taskuvaras", "es": "el carterista / la carterista"},
+    {"fi": "olen kadottanut passini", "es": "he perdido el pasaporte"},
+    {"fi": "haluaisin tehdä rikosilmoituksen", "es": "quisiera poner una denuncia"},
+    {"fi": "löytötavaratoimisto", "es": "la oficina de objetos perdidos"},
+    {"fi": "Suomen suurlähetystö", "es": "la embajada de Finlandia"},
+    {"fi": "konsulaatti", "es": "el consulado"},
+    {"fi": "puhutteko englantia?", "es": "¿habla inglés?"},
+    {"fi": "en puhu hyvin espanjaa", "es": "no hablo bien español"},
+    {"fi": "voitteko kirjoittaa sen?", "es": "¿puede escribirlo, por favor?"},
+    {"fi": "saanko käyttää puhelintanne?", "es": "¿puedo usar su teléfono?"},
+    {"fi": "minun täytyy sulkea korttini", "es": "tengo que bloquear mi tarjeta"},
+    {"fi": "jättäkää minut rauhaan", "es": "déjeme en paz"}
+  ]
+}

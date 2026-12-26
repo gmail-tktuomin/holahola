@@ -1,0 +1,33 @@
+{
+  "id": "34_matka_museo",
+  "title": "Matkalla: museossa ja nähtävyyksillä",
+  "subtitle": "Liput, opastukset ja käytännöt",
+  "icon": "🖼️",
+  "words": [
+    {"fi": "kaksi lippua, kiitos", "es": "dos entradas, por favor"},
+    {"fi": "lipunmyynti / lippuluukku", "es": "la taquilla"},
+    {"fi": "opiskelija-alennus", "es": "el descuento para estudiantes"},
+    {"fi": "ilmainen sisäänpääsy", "es": "la entrada gratuita"},
+    {"fi": "aukioloajat", "es": "el horario de apertura"},
+    {"fi": "mihin aikaan museo avataan?", "es": "¿a qué hora abre el museo?"},
+    {"fi": "jono", "es": "la cola"},
+    {"fi": "opastettu kierros", "es": "la visita guiada"},
+    {"fi": "opas (henkilö)", "es": "el guía / la guía"},
+    {"fi": "ääniopas", "es": "la audioguía"},
+    {"fi": "onko teillä opastusta englanniksi?", "es": "¿hay visitas guiadas en inglés?"},
+    {"fi": "esite", "es": "el folleto"},
+    {"fi": "pääsisäänkäynti", "es": "la entrada principal"},
+    {"fi": "uloskäynti", "es": "la salida"},
+    {"fi": "näyttelysali", "es": "la sala de exposiciones"},
+    {"fi": "taideteos", "es": "la obra de arte"},
+    {"fi": "veistos", "es": "la escultura"},
+    {"fi": "muotokuva", "es": "el retrato"},
+    {"fi": "vuosisata", "es": "el siglo"},
+    {"fi": "nähtävyys", "es": "el lugar de interés"},
+    {"fi": "muistomerkki", "es": "el monumento"},
+    {"fi": "saako täällä valokuvata?", "es": "¿se pueden hacer fotos aquí?"},
+    {"fi": "ei saa koskea", "es": "no tocar"},
+    {"fi": "säilytyslokero", "es": "la taquilla para guardar objetos / la consigna"},
+    {"fi": "matkailuneuvonta", "es": "la oficina de turismo"}
+  ]
+}

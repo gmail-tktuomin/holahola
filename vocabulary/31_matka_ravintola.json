@@ -1,0 +1,33 @@
+{
+  "id": "31_matka_ravintola",
+  "title": "Matkalla: ravintolassa",
+  "subtitle": "Pöydän varaus, tilaaminen ja maksaminen",
+  "icon": "🍷",
+  "words": [
+    {"fi": "pöytä kahdelle, kiitos", "es": "una mesa para dos, por favor"},
+    {"fi": "minulla on varaus", "es": "tengo una reserva"},
+    {"fi": "haluaisin varata pöydän", "es": "quisiera reservar una mesa"},
+    {"fi": "ruokalista", "es": "la carta"},
+    {"fi": "päivän menu", "es": "el menú del día"},
+    {"fi": "saisimmeko ruokalistan?", "es": "¿nos trae la carta, por favor?"},
+    {"fi": "mitä suosittelette?", "es": "¿qué me recomienda?"},
+    {"fi": "haluaisin… (tilatessa)", "es": "quería… / quisiera…"},
+    {"fi": "minulle kahvi, kiitos", "es": "para mí un café, por favor"},
+    {"fi": "alkuruoka", "es": "el entrante / el primer plato"},
+    {"fi": "pääruoka", "es": "el segundo plato / el plato principal"},
+    {"fi": "lisuke", "es": "la guarnición"},
+    {"fi": "kivennäisvesi hiilihapolla", "es": "el agua con gas"},
+    {"fi": "kivennäisvesi ilman hiilihappoa", "es": "el agua sin gas"},
+    {"fi": "hanavesi", "es": "el agua del grifo"},
+    {"fi": "punaviini", "es": "el vino tinto"},
+    {"fi": "valkoviini", "es": "el vino blanco"},
+    {"fi": "olen allerginen pähkinöille", "es": "soy alérgico a los frutos secos / soy alérgica a los frutos secos"},
+    {"fi": "olen kasvissyöjä", "es": "soy vegetariano / soy vegetariana"},
+    {"fi": "gluteeniton", "es": "sin gluten"},
+    {"fi": "onko tässä maitoa?", "es": "¿esto lleva leche?"},
+    {"fi": "kypsä (pihvi)", "es": "muy hecho / muy hecha"},
+    {"fi": "puolikypsä (pihvi)", "es": "al punto"},
+    {"fi": "juomaraha", "es": "la propina"},
+    {"fi": "voiko kortilla maksaa?", "es": "¿se puede pagar con tarjeta?"}
+  ]
+}

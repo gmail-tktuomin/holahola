@@ -1,0 +1,33 @@
+{
+  "id": "37_matka_liikenne",
+  "title": "Matkalla: lentokentällä ja liikenteessä",
+  "subtitle": "Liput, aikataulut ja reitin kysyminen",
+  "icon": "🚆",
+  "words": [
+    {"fi": "menolippu", "es": "el billete de ida"},
+    {"fi": "menopaluulippu", "es": "el billete de ida y vuelta"},
+    {"fi": "lento", "es": "el vuelo"},
+    {"fi": "tarkastuskortti", "es": "la tarjeta de embarque"},
+    {"fi": "lähtöportti", "es": "la puerta de embarque"},
+    {"fi": "matkatavarat", "es": "el equipaje"},
+    {"fi": "käsimatkatavara", "es": "el equipaje de mano"},
+    {"fi": "turvatarkastus", "es": "el control de seguridad"},
+    {"fi": "tulli", "es": "la aduana"},
+    {"fi": "lähtö", "es": "la salida del vuelo / la salida del tren"},
+    {"fi": "saapuminen", "es": "la llegada"},
+    {"fi": "myöhästyminen (aikataulusta)", "es": "el retraso"},
+    {"fi": "peruutettu", "es": "cancelado / cancelada"},
+    {"fi": "aikataulu (liikenteen)", "es": "el horario"},
+    {"fi": "laituri (juna)", "es": "el andén"},
+    {"fi": "raide", "es": "la vía"},
+    {"fi": "mistä bussi keskustaan lähtee?", "es": "¿de dónde sale el autobús al centro?"},
+    {"fi": "mihin aikaan seuraava juna lähtee?", "es": "¿a qué hora sale el próximo tren?"},
+    {"fi": "pitääkö vaihtaa junaa?", "es": "¿hay que cambiar de tren?"},
+    {"fi": "jään pois tässä", "es": "me bajo aquí"},
+    {"fi": "missä on lähin metroasema?", "es": "¿dónde está la estación de metro más cercana?"},
+    {"fi": "miten pääsen keskustaan?", "es": "¿cómo llego al centro?"},
+    {"fi": "olen eksynyt", "es": "me he perdido / estoy perdido / estoy perdida"},
+    {"fi": "viekää minut tähän osoitteeseen", "es": "lléveme a esta dirección, por favor"},
+    {"fi": "vuokra-auto", "es": "el coche de alquiler"}
+  ]
+}

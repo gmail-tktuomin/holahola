@@ -1,0 +1,33 @@
+{
+  "id": "32_matka_kaupassa",
+  "title": "Matkalla: kaupassa",
+  "subtitle": "Asiointi, sovittaminen ja palauttaminen",
+  "icon": "🛍️",
+  "words": [
+    {"fi": "katselen vain, kiitos", "es": "solo estoy mirando, gracias"},
+    {"fi": "voinko auttaa?", "es": "¿le puedo ayudar en algo?"},
+    {"fi": "etsin lahjaa", "es": "busco un regalo"},
+    {"fi": "matkamuisto", "es": "el recuerdo"},
+    {"fi": "onko teillä…?", "es": "¿tiene…? / ¿tienen…?"},
+    {"fi": "voinko sovittaa tätä?", "es": "¿me lo puedo probar?"},
+    {"fi": "missä sovituskopit ovat?", "es": "¿dónde están los probadores?"},
+    {"fi": "onko tätä isompaa kokoa?", "es": "¿lo tiene en una talla más grande?"},
+    {"fi": "onko tätä pienempää kokoa?", "es": "¿lo tiene en una talla más pequeña?"},
+    {"fi": "onko tätä muun värisenä?", "es": "¿lo tiene en otro color?"},
+    {"fi": "kengänkoko", "es": "el número de zapato"},
+    {"fi": "se sopii minulle hyvin", "es": "me queda bien"},
+    {"fi": "se on liian kallis", "es": "es demasiado caro / es demasiado cara"},
+    {"fi": "otan tämän", "es": "me lo llevo"},
+    {"fi": "maksan kortilla", "es": "pago con tarjeta"},
+    {"fi": "maksan käteisellä", "es": "pago en efectivo"},
+    {"fi": "saisinko kuitin?", "es": "¿me da el tique, por favor?"},
+    {"fi": "muovikassi", "es": "la bolsa de plástico"},
+    {"fi": "ostoskori", "es": "la cesta"},
+    {"fi": "ostoskärry", "es": "el carrito"},
+    {"fi": "haluaisin palauttaa tämän", "es": "quisiera devolver esto"},
+    {"fi": "vaihtaa (ostos toiseen)", "es": "cambiar"},
+    {"fi": "mihin aikaan suljette?", "es": "¿a qué hora cierran?"},
+    {"fi": "avoinna", "es": "abierto / abierta"},
+    {"fi": "suljettu", "es": "cerrado / cerrada"}
+  ]
+}

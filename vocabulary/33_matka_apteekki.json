@@ -1,0 +1,33 @@
+{
+  "id": "33_matka_apteekki",
+  "title": "Matkalla: apteekissa",
+  "subtitle": "Lääkkeet, oireet ja hoitotarvikkeet",
+  "icon": "💊",
+  "words": [
+    {"fi": "missä on lähin apteekki?", "es": "¿dónde está la farmacia más cercana?"},
+    {"fi": "päivystävä apteekki", "es": "la farmacia de guardia"},
+    {"fi": "onko teillä jotain päänsärkyyn?", "es": "¿tiene algo para el dolor de cabeza?"},
+    {"fi": "tarvitsenko reseptin?", "es": "¿necesito receta?"},
+    {"fi": "särkylääke", "es": "el analgésico"},
+    {"fi": "tabletti / pilleri", "es": "la pastilla"},
+    {"fi": "yskänlääke", "es": "el jarabe para la tos"},
+    {"fi": "antibiootti", "es": "el antibiótico"},
+    {"fi": "silmätipat", "es": "las gotas para los ojos"},
+    {"fi": "voide", "es": "la pomada / la crema"},
+    {"fi": "laastari", "es": "la tirita"},
+    {"fi": "side", "es": "la venda"},
+    {"fi": "desinfiointiaine", "es": "el desinfectante"},
+    {"fi": "kuumemittari", "es": "el termómetro"},
+    {"fi": "aurinkovoide", "es": "la crema solar"},
+    {"fi": "aftersun-voide", "es": "la crema para después del sol"},
+    {"fi": "hyttyskarkote", "es": "el repelente de mosquitos"},
+    {"fi": "hyönteisenpisto", "es": "la picadura"},
+    {"fi": "auringonpolttama", "es": "la quemadura de sol"},
+    {"fi": "ripuli", "es": "la diarrea"},
+    {"fi": "ummetus", "es": "el estreñimiento"},
+    {"fi": "kuukautisside", "es": "la compresa"},
+    {"fi": "annos (lääke)", "es": "la dosis"},
+    {"fi": "kuinka monta kertaa päivässä?", "es": "¿cuántas veces al día?"},
+    {"fi": "ennen ruokaa vai ruoan jälkeen?", "es": "¿antes o después de las comidas?"}
+  ]
+}
