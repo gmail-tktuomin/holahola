@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Hablamos{% endblock %}</title>
+    <title>{% block title %}HolaHola{% endblock %}</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -11,7 +11,7 @@
     {% set page = request.path.split('/')[1] %}
     <header>
         <div class="in">
-            <a class="logo" href="{{ url_for('index') }}">Hablamos</a>
+            <a class="logo" href="{{ url_for('index') }}">HolaHola</a>
             <a href="{{ url_for('grammar') }}"{% if page == 'grammar' %} aria-current="page"{% endif %}>Kielioppi</a>
             <a href="{{ url_for('index') }}"{% if page not in ('grammar', 'flashcards') %} aria-current="page"{% endif %}>Kyselyt</a>
             <a href="{{ url_for('flashcards') }}"{% if page == 'flashcards' %} aria-current="page"{% endif %}>Sanakortit</a>

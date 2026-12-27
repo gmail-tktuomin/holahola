@@ -1,4 +1,41 @@
-# Hablamos — Spanish Learning Game
+# HolaHola
+
+*[In English](#in-english)*
+
+HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa omalla koneellasi, ja edistymisesi tallentuu automaattisesti. Käyttäjätiliä ei tarvita.
+
+- **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
+- **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi
+- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin
+- **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
+
+## Asennus
+
+Tarvitset [Pythonin](https://www.python.org/downloads/) (versio 3.9 tai uudempi) ja Gitin. Aja nämä komennot päätteessä (macOS ja Linux):
+
+```bash
+git clone https://github.com/gmail-tktuomin/holahola.git
+cd holahola
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python app.py
+```
+
+Avaa sitten selaimessa [http://localhost:8080](http://localhost:8080). Sovellus sammuu, kun painat päätteessä `Ctrl + C`.
+
+Seuraavalla kerralla riittää, että käynnistät sovelluksen `holahola`-kansiossa:
+
+```bash
+.venv/bin/python app.py
+```
+
+Windowsissa käytä komentoa `python` komennon `python3` sijaan ja polkua `.venv\Scripts\` polun `.venv/bin/` sijaan.
+
+Edistymisesi on tiedostossa `progress.json`. Sovellukseen pääsee vain omalta koneeltasi. Fontti ladataan Google Fontsista, mutta sovellus toimii myös ilman verkkoyhteyttä.
+
+---
+
+## In English
 
 Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to B2 and vocabulary with flashcards. Built with Flask, runs locally, progress saved automatically.
 
@@ -19,6 +56,8 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 Requires Python 3.9 or newer.
 
 ```bash
+git clone https://github.com/gmail-tktuomin/holahola.git
+cd holahola
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python app.py
@@ -26,7 +65,13 @@ python3 -m venv .venv
 
 Open [http://localhost:8080](http://localhost:8080)
 
-Progress is stored in `progress.json`, which is not committed. The app runs in debug mode and listens on all network interfaces, so use it only on a trusted network. The font is loaded from Google Fonts; without a connection the app falls back to a system font.
+Progress is stored in `progress.json`, which is not committed. The app listens only on `127.0.0.1`, so other devices cannot reach it. The font is loaded from Google Fonts; without a connection the app falls back to a system font.
+
+For development, start the app with automatic reload and the debugger:
+
+```bash
+.venv/bin/flask --app app run --debug --port 8080
+```
 
 ## Keyboard shortcuts
 
