@@ -54,10 +54,14 @@ class SiteFilesTest(unittest.TestCase):
         for name in files:
             self.assertTrue((SITE / name).is_file(), name)
 
-    def test_nothing_is_loaded_from_other_sites(self):
+    def test_nothing_else_is_loaded_from_other_sites(self):
+        analytics = 'https://static.cloudflareinsights.com/beacon.min.js'
         pages = [SITE / 'index.html', SITE / 'static/style.css', Path('templates/base.html')]
         for page in pages:
             text = page.read_text(encoding='utf-8')
+            if page.name == 'index.html':
+                self.assertEqual(text.count(analytics), 1)
+                text = text.replace(analytics, '')
             self.assertEqual(re.findall(r'<(?:link|script|img)[^>]*https?://|url\("?https?://', text), [], page)
 
     def test_only_public_files_are_published(self):

@@ -98,6 +98,8 @@ npx wrangler deploy
 
 Any other static host works too: publish the contents of `site/` and nothing else. The response headers in `site/_headers` are specific to Cloudflare.
 
+The page counts visits with Cloudflare Web Analytics. If you publish your own copy, replace the token in `site/index.html` or remove that script. The Python version has no analytics.
+
 The grading and review rules exist both in `app.py` and in `site/static/logic.js`. Change them together; the tests compare the two.
 
 ## Keyboard shortcuts
