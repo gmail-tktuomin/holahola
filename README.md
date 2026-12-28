@@ -2,7 +2,9 @@
 
 *[In English](#in-english)*
 
-HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa omalla koneellasi, ja edistymisesi tallentuu automaattisesti. Käyttäjätiliä ei tarvita.
+HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja edistymisesi tallentuu automaattisesti. Käyttäjätiliä ei tarvita.
+
+**Kokeile heti: [holahola.topi-tuominen.workers.dev](https://holahola.topi-tuominen.workers.dev/)**. Edistymisesi tallentuu vain omaan selaimeesi.
 
 - **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
 - **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi
@@ -11,7 +13,7 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa oma
 - **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset, jos laitteessasi on espanjankielinen puheääni
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
 
-## Asennus
+## Asennus omalle koneelle
 
 Tarvitset [Pythonin](https://www.python.org/downloads/) (versio 3.9 tai uudempi) ja Gitin. Aja nämä komennot päätteessä (macOS ja Linux):
 
@@ -78,6 +80,26 @@ For development, start the app with automatic reload and the debugger:
 .venv/bin/flask --app app run --debug --port 8080
 ```
 
+## Browser version
+
+The `site/` folder is a version that runs entirely in the browser: static files, no server and no build step. Progress is saved in the `localStorage` of the visitor. It shares the content, styles and page scripts with the Python version.
+
+Try it locally:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
+
+Publish it to Cloudflare Workers with the settings in `wrangler.jsonc`:
+
+```bash
+npx wrangler deploy
+```
+
+Any other static host works too: publish the contents of `site/` and nothing else. The response headers in `site/_headers` are specific to Cloudflare.
+
+The grading and review rules exist both in `app.py` and in `site/static/logic.js`. Change them together; the tests compare the two.
+
 ## Keyboard shortcuts
 
 | View | Key | Action |
@@ -117,7 +139,7 @@ The intervals are in `REVIEW_DAYS` in `app.py`.
 .venv/bin/python -m unittest
 ```
 
-The tests check the grading rules, the review schedule and the page flow. They also go through all questions, lessons and flashcards, so run them after editing content.
+The tests check the grading rules, the review schedule and the page flow. They also go through all questions, lessons and flashcards, so run them after editing content. The comparison of the Python and JavaScript rules needs Node.js and is skipped without it.
 
 ## Grammar topics
 
@@ -189,7 +211,7 @@ The tests check the grading rules, the review schedule and the page flow. They a
 
 ## Adding questions
 
-Each grammar topic is a JSON file in `questions/`. Add to the `questions` array:
+Each grammar topic is a JSON file in `site/questions/`. Add to the `questions` array:
 
 ```json
 {
@@ -219,21 +241,30 @@ The lesson is under `grammar` in the same topic file. Each item in `sections` ha
 
 ## Adding vocabulary
 
-Each deck is a JSON file in `vocabulary/`. Add to the `words` array:
+Each deck is a JSON file in `site/vocabulary/`. Add to the `words` array:
 
 ```json
 { "fi": "koira", "es": "el perro" }
+```
+
+After adding a topic or deck, or changing a title, level or the number of questions or words, update the list for the browser version:
+
+```bash
+.venv/bin/python update_index.py
 ```
 
 ## Project structure
 
 | Path | Contents |
 |---|---|
-| `app.py` | Routes, grading and progress |
+| `app.py` | Python version: routes, grading and progress |
 | `tiles.py` | SVG tiles for the topics |
-| `templates/` | HTML templates |
-| `static/` | Stylesheet and page scripts |
-| `questions/`, `vocabulary/` | Learning content |
+| `templates/` | HTML templates of the Python version |
+| `site/` | Browser version, published as it is |
+| `site/questions/`, `site/vocabulary/` | Learning content of both versions |
+| `site/static/` | Stylesheet and scripts; `app.js` and `logic.js` are for the browser version only |
+| `site/content.json` | List of topics and decks, written by `update_index.py` |
+| `wrangler.jsonc` | Cloudflare settings |
 | `tests/` | Automated tests |
 | `design/ui-proposal.html` | Clickable proposal the UI is based on |
 

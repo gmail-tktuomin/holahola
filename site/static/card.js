@@ -1,5 +1,6 @@
-// The flashcard itself: direction, flipping and listening.
-const Card = (() => {
+// The flashcard itself: direction, flipping and listening. The key listeners of
+// all page scripts end when the optional signal is aborted.
+function createCard(signal) {
     const card = document.querySelector('#card');
     const front = document.querySelector('#front');
     const back = document.querySelector('#back');
@@ -51,6 +52,6 @@ const Card = (() => {
     }));
     addEventListener('keydown', e => {
         if (!e.metaKey && !e.ctrlKey && !e.altKey && e.key.toLowerCase() === 'k') say();
-    });
+    }, { signal });
     return { el: card, show };
-})();
+}

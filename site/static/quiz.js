@@ -1,5 +1,5 @@
 // Quiz page: accent keys, keyboard shortcuts and the celebration on a right answer.
-{
+function startQuiz(signal) {
     const form = document.querySelector('#quiz');
     const field = document.querySelector('#answer');
     const next = document.querySelector('#next');
@@ -27,7 +27,7 @@
         addEventListener('keydown', e => {
             if (e.metaKey || e.ctrlKey || e.altKey) return;
             if (/^[1-9]$/.test(e.key)) document.querySelectorAll('.option')[e.key - 1]?.click();
-        });
+        }, { signal });
     }
 
     if (next) {

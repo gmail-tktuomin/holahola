@@ -1,0 +1,6 @@
+{
+  // Publishes the site folder as static files. There is no server code.
+  "name": "holahola",
+  "compatibility_date": "2026-12-28",
+  "assets": { "directory": "./site" }
+}

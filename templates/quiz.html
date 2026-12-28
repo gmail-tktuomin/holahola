@@ -21,4 +21,6 @@
     </p>
 </div>
 {% endblock %}
-{% block scripts %}<script src="{{ url_for('static', filename='quiz.js') }}"></script>{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='quiz.js') }}"></script>
+<script>startQuiz();</script>
+{% endblock %}

@@ -36,9 +36,10 @@
 {% block scripts %}
 {% if current and current.kind == 'q' %}
 <script src="{{ url_for('static', filename='quiz.js') }}"></script>
+<script>startQuiz();</script>
 {% elif current %}
-<script type="application/json" id="word-data">{{ current.item | tojson }}</script>
 <script src="{{ url_for('static', filename='card.js') }}"></script>
 <script src="{{ url_for('static', filename='review.js') }}"></script>
+<script>startWordReview({{ current.item | tojson }});</script>
 {% endif %}
 {% endblock %}

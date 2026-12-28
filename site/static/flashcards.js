@@ -1,9 +1,9 @@
 // Flashcard rounds: a round holds the words not yet known, or the whole deck.
-{
+// save(index, isKnown) stores one answer and rejects if that fails.
+function startFlashcards({ words, known: knownList, save }, signal) {
     const $ = s => document.querySelector(s);
-    const { words, known: knownList, markUrl } = JSON.parse($('#deck-data').textContent);
     const known = new Set(knownList);
-    const card = Card.el;
+    const { el: card, show } = createCard(signal);
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let round = [];
     let pos = 0;
@@ -27,7 +27,7 @@
             return;
         }
         $('#position').textContent = `Kortti ${pos + 1}/${round.length}`;
-        Card.show(words[round[pos]]);
+        show(words[round[pos]]);
     };
 
     const shuffle = list => {
@@ -51,11 +51,7 @@
         busy = true;
         const index = round[pos];
         try {
-            const response = await fetch(markUrl, {
-                method: 'POST',
-                body: new URLSearchParams({ idx: index, known: isKnown ? '1' : '0' }),
-            });
-            if (!response.ok) throw new Error(response.status);
+            await save(index, isKnown);
         } catch {
             $('#error').hidden = false;
             busy = false;
@@ -86,6 +82,6 @@
             e.preventDefault();
             mark(e.key === 'ArrowRight');
         }
-    });
+    }, { signal });
     start();
 }

@@ -10,12 +10,13 @@ from difflib import SequenceMatcher
 
 from tiles import tile
 
-app = Flask(__name__)
+# The content, styles and scripts are shared with the browser version in site/.
+app = Flask(__name__, static_folder='site/static', static_url_path='/static')
 app.secret_key = 'hablamos-espanja-2024'
 app.jinja_env.globals['tile'] = tile
 
-QUESTIONS_DIR = Path('questions')
-VOCAB_DIR = Path('vocabulary')
+QUESTIONS_DIR = Path('site/questions')
+VOCAB_DIR = Path('site/vocabulary')
 PROGRESS_FILE = Path('progress.json')
 
 

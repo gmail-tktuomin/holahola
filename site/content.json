@@ -1,0 +1,432 @@
+{
+ "topics": [
+  {
+   "id": "a1_01_preesens",
+   "title": "Preesens: säännölliset verbit",
+   "subtitle": "Preesensin taivutus ja yleisimmät epäsäännölliset",
+   "level": "A1",
+   "total": 18,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:0;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:1;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:2;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:3;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:4;fill:var(--t2)\"/></g><g transform=\"rotate(45 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:5;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:6;fill:var(--t2)\"/></g><g transform=\"rotate(135 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:7;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:8;fill:var(--t2)\"/></g><g transform=\"rotate(225 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:9;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:10;fill:var(--t2)\"/></g><g transform=\"rotate(315 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:11;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"11\" class=\"p\" style=\"--d:12;fill:var(--t3)\"/></g></svg>"
+  },
+  {
+   "id": "a1_02_artikkelit_suku",
+   "title": "Artikkelit ja substantiivien suku",
+   "subtitle": "El/la, un/una ja monikot",
+   "level": "A1",
+   "total": 18,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:0;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:1;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:2;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:3;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:4;fill:var(--t1)\"/></g><g transform=\"rotate(45 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:5;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"17\" class=\"p\" style=\"--d:6;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"7\" class=\"p\" style=\"--d:7;fill:var(--t3)\"/></g></svg>"
+  },
+  {
+   "id": "a1_03_adjektiivit_kongruenssi",
+   "title": "Adjektiivit ja kongruenssi",
+   "subtitle": "Adjektiivit taipuvat substantiivin suvun ja luvun mukaan",
+   "level": "A1",
+   "total": 16,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:0;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:1;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:2;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:3;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:4;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:5;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:6;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:7;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 26 74 50 50 74 26 50Z\" class=\"p\" style=\"--d:8;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"8\" class=\"p\" style=\"--d:9;fill:var(--t1)\"/></g></svg>"
+  },
+  {
+   "id": "a2_01_refleksiiviverbit",
+   "title": "Refleksiiviset verbit",
+   "subtitle": "Llamarse, levantarse, vestirse ja muut reflexiivos",
+   "level": "A2",
+   "total": 15,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:0;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:1;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:2;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:3;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:4;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:5;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:6;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:7;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 30 70 50 50 70 30 50Z\" class=\"p\" style=\"--d:8;fill:var(--t3)\"/></g></svg>"
+  },
+  {
+   "id": "a2_02_indefinido_saannolliset",
+   "title": "Indefinido: säännölliset verbit",
+   "subtitle": "Yksinkertainen mennyt aikamuoto — tapahtumat ja teot",
+   "level": "A2",
+   "total": 16,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:0;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:1;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:2;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:3;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:4;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:5;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:6;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:7;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"9\" class=\"p\" style=\"--d:8;fill:var(--t3)\"/></g></svg>"
+  },
+  {
+   "id": "a2_03_futuro_proximo",
+   "title": "Lähitulevaisuus: ir + a + infinitiivi",
+   "subtitle": "Voy a estudiar — suunnitelmia ja aikomuksia",
+   "level": "A2",
+   "total": 15,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:0;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:1;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:2;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:3;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:4;fill:var(--t3)\"/></g><g transform=\"rotate(45 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:5;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:6;fill:var(--t3)\"/></g><g transform=\"rotate(135 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:7;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:8;fill:var(--t3)\"/></g><g transform=\"rotate(225 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:9;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:10;fill:var(--t3)\"/></g><g transform=\"rotate(315 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:11;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"11\" class=\"p\" style=\"--d:12;fill:var(--t4)\"/></g></svg>"
+  },
+  {
+   "id": "a2_04_modaaliverbit",
+   "title": "Modaaliverbit",
+   "subtitle": "Poder, querer, deber, tener que, hay que",
+   "level": "A2",
+   "total": 15,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:0;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:1;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:2;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:3;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:4;fill:var(--t2)\"/></g><g transform=\"rotate(45 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:5;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"17\" class=\"p\" style=\"--d:6;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"7\" class=\"p\" style=\"--d:7;fill:var(--t4)\"/></g></svg>"
+  },
+  {
+   "id": "01_indefinido_imperfecto",
+   "title": "Indefinido vs. Imperfecto",
+   "subtitle": "Menneen ajan hallinta",
+   "level": "B1",
+   "total": 28,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:0;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:1;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:2;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:3;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:4;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:5;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:6;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:7;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 26 74 50 50 74 26 50Z\" class=\"p\" style=\"--d:8;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"8\" class=\"p\" style=\"--d:9;fill:var(--t2)\"/></g></svg>"
+  },
+  {
+   "id": "02_perfecto_pluscuamperfecto",
+   "title": "Perfekti ja pluskvamperfekti",
+   "subtitle": "Pretérito perfecto & pluscuamperfecto",
+   "level": "B1",
+   "total": 25,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:0;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:1;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:2;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:3;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:4;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:5;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:6;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:7;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 30 70 50 50 70 30 50Z\" class=\"p\" style=\"--d:8;fill:var(--t4)\"/></g></svg>"
+  },
+  {
+   "id": "03_futuro_condicional",
+   "title": "Futuuri ja konditionaali",
+   "subtitle": "Futuro simple & condicional",
+   "level": "B1",
+   "total": 23,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:0;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:1;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:2;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:3;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:4;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:5;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:6;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:7;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"9\" class=\"p\" style=\"--d:8;fill:var(--t4)\"/></g></svg>"
+  },
+  {
+   "id": "04_subjuntivo_presente",
+   "title": "Subjunktiivin preesens",
+   "subtitle": "Presente de subjuntivo — muodot ja perussäännöt",
+   "level": "B1",
+   "total": 26,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:0;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:1;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:2;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:3;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:4;fill:var(--t4)\"/></g><g transform=\"rotate(45 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:5;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:6;fill:var(--t4)\"/></g><g transform=\"rotate(135 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:7;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:8;fill:var(--t4)\"/></g><g transform=\"rotate(225 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:9;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:10;fill:var(--t4)\"/></g><g transform=\"rotate(315 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:11;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"11\" class=\"p\" style=\"--d:12;fill:var(--t1)\"/></g></svg>"
+  },
+  {
+   "id": "05_subjuntivo_conjunciones",
+   "title": "Subjunktiivi: konjunktiot ja aika",
+   "subtitle": "Para que, cuando, ojalá — kontekstuaalinen subjunktiivi",
+   "level": "B1",
+   "total": 25,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:0;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:1;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:2;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:3;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:4;fill:var(--t3)\"/></g><g transform=\"rotate(45 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:5;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"17\" class=\"p\" style=\"--d:6;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"7\" class=\"p\" style=\"--d:7;fill:var(--t1)\"/></g></svg>"
+  },
+  {
+   "id": "06_imperativo",
+   "title": "Käskymuodot",
+   "subtitle": "Imperativo afirmativo y negativo",
+   "level": "B1",
+   "total": 22,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:0;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:1;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:2;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:3;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:4;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:5;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:6;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:7;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 26 74 50 50 74 26 50Z\" class=\"p\" style=\"--d:8;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"8\" class=\"p\" style=\"--d:9;fill:var(--t3)\"/></g></svg>"
+  },
+  {
+   "id": "07_por_para",
+   "title": "Por vs. para",
+   "subtitle": "Kaksi prepositiota, täysin eri merkitys",
+   "level": "B1",
+   "total": 25,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:0;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:1;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:2;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:3;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:4;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:5;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:6;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:7;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 30 70 50 50 70 30 50Z\" class=\"p\" style=\"--d:8;fill:var(--t1)\"/></g></svg>"
+  },
+  {
+   "id": "08_ser_estar",
+   "title": "Ser vs. estar",
+   "subtitle": "B2-tason vivahteet ja merkityserot",
+   "level": "B1",
+   "total": 25,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:0;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:1;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:2;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:3;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:4;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:5;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:6;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:7;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"9\" class=\"p\" style=\"--d:8;fill:var(--t1)\"/></g></svg>"
+  },
+  {
+   "id": "09_pronombres",
+   "title": "Objektipronominit",
+   "subtitle": "Suora ja epäsuora objekti — tuplakäyttö",
+   "level": "B2",
+   "total": 21,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:0;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:1;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:2;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"0\" cy=\"0\" r=\"24\" class=\"p\" style=\"--d:3;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:4;fill:var(--t1)\"/></g><g transform=\"rotate(45 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:5;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:6;fill:var(--t1)\"/></g><g transform=\"rotate(135 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:7;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:8;fill:var(--t1)\"/></g><g transform=\"rotate(225 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:9;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:10;fill:var(--t1)\"/></g><g transform=\"rotate(315 50 50)\"><ellipse cx=\"50\" cy=\"26\" rx=\"8\" ry=\"19\" class=\"p\" style=\"--d:11;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"11\" class=\"p\" style=\"--d:12;fill:var(--t2)\"/></g></svg>"
+  },
+  {
+   "id": "10_relativos",
+   "title": "Relatiivipronominit",
+   "subtitle": "Que, quien, lo que, cuyo, donde",
+   "level": "B2",
+   "total": 22,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:0;fill:var(--t3)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:1;fill:var(--t3)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:2;fill:var(--t3)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H30L0 30Z\" class=\"p\" style=\"--d:3;fill:var(--t3)\"/></g><g transform=\"rotate(0 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:4;fill:var(--t4)\"/></g><g transform=\"rotate(45 50 50)\"><rect x=\"24\" y=\"24\" width=\"52\" height=\"52\" class=\"p\" style=\"--d:5;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"17\" class=\"p\" style=\"--d:6;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"7\" class=\"p\" style=\"--d:7;fill:var(--t2)\"/></g></svg>"
+  },
+  {
+   "id": "11_si_clauses",
+   "title": "Si-lauseet",
+   "subtitle": "Konditionaalilauseet tyypeittäin",
+   "level": "B2",
+   "total": 22,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:0;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:1;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:2;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><circle cx=\"50\" cy=\"27\" r=\"19\" class=\"p\" style=\"--d:3;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:4;fill:var(--t2)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:5;fill:var(--t2)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:6;fill:var(--t2)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H18L0 18Z\" class=\"p\" style=\"--d:7;fill:var(--t2)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 26 74 50 50 74 26 50Z\" class=\"p\" style=\"--d:8;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"8\" class=\"p\" style=\"--d:9;fill:var(--t4)\"/></g></svg>"
+  },
+  {
+   "id": "12_gerundio_perifrasis",
+   "title": "Gerundi ja verbiperifraasit",
+   "subtitle": "Llevar + gerundio, acabar de, volver a, dejar de…",
+   "level": "B2",
+   "total": 22,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:0;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:1;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:2;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H46A46 46 0 0 1 0 46Z\" class=\"p\" style=\"--d:3;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:4;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:5;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:6;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M0 0H28A28 28 0 0 1 0 28Z\" class=\"p\" style=\"--d:7;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 30 70 50 50 70 30 50Z\" class=\"p\" style=\"--d:8;fill:var(--t2)\"/></g></svg>"
+  },
+  {
+   "id": "13_loppuharjoitus",
+   "title": "Kokoava loppuharjoitus",
+   "subtitle": "Kaikki aiheet yhdistettynä — käännä espanjaksi",
+   "level": "B2",
+   "total": 16,
+   "tile": "<svg class=\"tile\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"rotate(0 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:0;fill:var(--t4)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:1;fill:var(--t4)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:2;fill:var(--t4)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 50C14 46 6 28 6 6 28 6 46 14 50 50Z\" class=\"p\" style=\"--d:3;fill:var(--t4)\"/></g><g transform=\"rotate(0 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:4;fill:var(--t1)\"/></g><g transform=\"rotate(90 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:5;fill:var(--t1)\"/></g><g transform=\"rotate(180 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:6;fill:var(--t1)\"/></g><g transform=\"rotate(270 50 50)\"><path d=\"M50 4 58 22 50 40 42 22Z\" class=\"p\" style=\"--d:7;fill:var(--t1)\"/></g><g transform=\"rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"9\" class=\"p\" style=\"--d:8;fill:var(--t2)\"/></g></svg>"
+  }
+ ],
+ "decks": [
+  {
+   "id": "01_perussanat",
+   "title": "Perussanat ja fraasit",
+   "subtitle": "Tervehdykset, numeroita, värejä ja arjen sanoja",
+   "icon": "👋",
+   "total": 30
+  },
+  {
+   "id": "02_ruoka",
+   "title": "Ruoka ja juoma",
+   "subtitle": "Ravintoloissa ja kaupassa tarvittavaa sanastoa",
+   "icon": "🍽️",
+   "total": 30
+  },
+  {
+   "id": "03_perhe",
+   "title": "Perhe ja ihmiset",
+   "subtitle": "Sukulaisuussanat ja ihmisistä puhuminen",
+   "icon": "👨‍👩‍👧",
+   "total": 30
+  },
+  {
+   "id": "04_koti",
+   "title": "Koti ja asuminen",
+   "subtitle": "Huoneet, huonekalut ja kodinkoneet",
+   "icon": "🏠",
+   "total": 30
+  },
+  {
+   "id": "05_tyo",
+   "title": "Työ ja opiskelu",
+   "subtitle": "Ammatit, toimisto ja koulutus",
+   "icon": "💼",
+   "total": 30
+  },
+  {
+   "id": "06_aika",
+   "title": "Aika ja kalenteri",
+   "subtitle": "Viikonpäivät, kuukaudet ja ajan ilmaisut",
+   "icon": "📅",
+   "total": 30
+  },
+  {
+   "id": "07_luonto",
+   "title": "Luonto ja sää",
+   "subtitle": "Maisemat, eläimet ja sääsanasto",
+   "icon": "🌿",
+   "total": 30
+  },
+  {
+   "id": "08_matkailu",
+   "title": "Liikenne ja matkailu",
+   "subtitle": "Kulkuvälineet, suunnat ja matkustaminen",
+   "icon": "✈️",
+   "total": 30
+  },
+  {
+   "id": "09_terveys",
+   "title": "Terveys ja keho",
+   "subtitle": "Kehonosat, oireet ja lääkärissä",
+   "icon": "🏥",
+   "total": 30
+  },
+  {
+   "id": "10_adjektiivit",
+   "title": "Adjektiivit",
+   "subtitle": "Tärkeimmät kuvailusanat ja vastakohtaparit",
+   "icon": "🎨",
+   "total": 30
+  },
+  {
+   "id": "11_perusverbit",
+   "title": "Perusverbit",
+   "subtitle": "Tärkeimmät verbit perusmuodossa",
+   "icon": "🔑",
+   "total": 25
+  },
+  {
+   "id": "12_arjen_verbit",
+   "title": "Arjen verbit",
+   "subtitle": "Mitä teemme joka päivä",
+   "icon": "⏰",
+   "total": 25
+  },
+  {
+   "id": "13_ajattelu_viestinta",
+   "title": "Ajattelu ja viestintä",
+   "subtitle": "Puhumisen ja ajattelemisen verbejä",
+   "icon": "💬",
+   "total": 25
+  },
+  {
+   "id": "14_vaatteet",
+   "title": "Vaatteet ja asusteet",
+   "subtitle": "Mitä puet päällesi",
+   "icon": "👗",
+   "total": 25
+  },
+  {
+   "id": "15_tunteet_luonne",
+   "title": "Tunteet ja luonne",
+   "subtitle": "Miltä tuntuu ja millainen ihminen on",
+   "icon": "😊",
+   "total": 25
+  },
+  {
+   "id": "16_keittio",
+   "title": "Keittiö ja ruokapöytä",
+   "subtitle": "Astiat, ateriat ja ruoanlaitto",
+   "icon": "🍳",
+   "total": 25
+  },
+  {
+   "id": "17_ruokakauppa",
+   "title": "Vihannekset, hedelmät ja herkut",
+   "subtitle": "Lisää sanoja ruokakauppaan",
+   "icon": "🛒",
+   "total": 25
+  },
+  {
+   "id": "18_ostokset_raha",
+   "title": "Ostokset ja raha",
+   "subtitle": "Kaupassa ja pankissa asiointi",
+   "icon": "💶",
+   "total": 25
+  },
+  {
+   "id": "19_kaupunki",
+   "title": "Kaupungilla",
+   "subtitle": "Paikkoja ja palveluja kaupungissa",
+   "icon": "🏙️",
+   "total": 25
+  },
+  {
+   "id": "20_teknologia",
+   "title": "Teknologia ja internet",
+   "subtitle": "Laitteet, verkko ja sovellukset",
+   "icon": "💻",
+   "total": 25
+  },
+  {
+   "id": "21_harrastukset_urheilu",
+   "title": "Harrastukset ja urheilu",
+   "subtitle": "Vapaa-aika ja liikunta",
+   "icon": "⚽",
+   "total": 25
+  },
+  {
+   "id": "22_kulttuuri_media",
+   "title": "Kulttuuri ja media",
+   "subtitle": "Musiikki, elokuvat, kirjat ja uutiset",
+   "icon": "🎭",
+   "total": 25
+  },
+  {
+   "id": "23_elaimet",
+   "title": "Eläimet",
+   "subtitle": "Kotieläimiä ja villieläimiä",
+   "icon": "🦁",
+   "total": 25
+  },
+  {
+   "id": "24_keho_hyvinvointi",
+   "title": "Keho ja hyvinvointi",
+   "subtitle": "Lisää kehosta ja terveydestä",
+   "icon": "💪",
+   "total": 25
+  },
+  {
+   "id": "25_kodin_tavarat",
+   "title": "Kodin tavarat",
+   "subtitle": "Esineitä ja kotitöitä",
+   "icon": "🧹",
+   "total": 25
+  },
+  {
+   "id": "26_yhteiskunta",
+   "title": "Yhteiskunta",
+   "subtitle": "Politiikka, oikeus ja yhteiset asiat",
+   "icon": "🏛️",
+   "total": 25
+  },
+  {
+   "id": "27_numerot_maarat",
+   "title": "Numerot ja määrät",
+   "subtitle": "Lisää lukuja, järjestyksiä ja määriä",
+   "icon": "🔢",
+   "total": 25
+  },
+  {
+   "id": "28_adverbit_sidesanat",
+   "title": "Sidesanat ja adverbit",
+   "subtitle": "Pienet sanat, jotka sitovat lauseet yhteen",
+   "icon": "🔗",
+   "total": 25
+  },
+  {
+   "id": "29_arjen_fraasit",
+   "title": "Arjen fraasit",
+   "subtitle": "Valmiita lauseita keskusteluun",
+   "icon": "🗣️",
+   "total": 25
+  },
+  {
+   "id": "30_liike_elama",
+   "title": "Liike-elämä",
+   "subtitle": "Yritykset, myynti ja projektit",
+   "icon": "📈",
+   "total": 25
+  },
+  {
+   "id": "31_matka_ravintola",
+   "title": "Matkalla: ravintolassa",
+   "subtitle": "Pöydän varaus, tilaaminen ja maksaminen",
+   "icon": "🍷",
+   "total": 25
+  },
+  {
+   "id": "32_matka_kaupassa",
+   "title": "Matkalla: kaupassa",
+   "subtitle": "Asiointi, sovittaminen ja palauttaminen",
+   "icon": "🛍️",
+   "total": 25
+  },
+  {
+   "id": "33_matka_apteekki",
+   "title": "Matkalla: apteekissa",
+   "subtitle": "Lääkkeet, oireet ja hoitotarvikkeet",
+   "icon": "💊",
+   "total": 25
+  },
+  {
+   "id": "34_matka_museo",
+   "title": "Matkalla: museossa ja nähtävyyksillä",
+   "subtitle": "Liput, opastukset ja käytännöt",
+   "icon": "🖼️",
+   "total": 25
+  },
+  {
+   "id": "35_matka_laakari",
+   "title": "Matkalla: lääkärissä",
+   "subtitle": "Oireiden kertominen ja vastaanotolla asiointi",
+   "icon": "🩺",
+   "total": 25
+  },
+  {
+   "id": "36_matka_hotelli",
+   "title": "Matkalla: hotellissa",
+   "subtitle": "Sisäänkirjautuminen, huone ja ongelmat",
+   "icon": "🏨",
+   "total": 25
+  },
+  {
+   "id": "37_matka_liikenne",
+   "title": "Matkalla: lentokentällä ja liikenteessä",
+   "subtitle": "Liput, aikataulut ja reitin kysyminen",
+   "icon": "🚆",
+   "total": 25
+  },
+  {
+   "id": "38_matka_hatatilanteet",
+   "title": "Matkalla: hätätilanteet",
+   "subtitle": "Avun pyytäminen, varkaudet ja kadonneet tavarat",
+   "icon": "🆘",
+   "total": 25
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HolaHola — Opi espanjaa suomeksi</title>
+    <meta name="description" content="Ilmainen espanjan opiskelusovellus suomenkielisille: kielioppia, kyselyitä ja sanakortteja tasoilla A1–B2.">
+    <meta property="og:title" content="HolaHola — Opi espanjaa suomeksi">
+    <meta property="og:description" content="Kielioppia, kyselyitä ja sanakortteja tasoilla A1–B2. Ilmainen, ei kirjautumista.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="static/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header>
+        <div class="in">
+            <a class="logo" href="#/">HolaHola</a>
+            <a href="#/grammar" data-nav="grammar">Kielioppi</a>
+            <a href="#/" data-nav="quiz">Kyselyt</a>
+            <a href="#/cards" data-nav="cards">Sanakortit</a>
+        </div>
+    </header>
+    <div id="hero"></div>
+    <main class="in" id="main" tabindex="-1">
+        <noscript>HolaHola tarvitsee JavaScriptin. Ota se käyttöön selaimen asetuksista.</noscript>
+    </main>
+    <footer>
+        <div class="in">
+            <span>Edistymisesi tallentuu vain tähän selaimeen.</span>
+            <button type="button" id="clear">Poista edistyminen</button>
+            <a href="https://github.com/gmail-tktuomin/holahola">Lähdekoodi GitHubissa</a>
+        </div>
+    </footer>
+    <script src="static/speech.js"></script>
+    <script src="static/card.js"></script>
+    <script src="static/quiz.js"></script>
+    <script src="static/flashcards.js"></script>
+    <script src="static/review.js"></script>
+    <script src="static/logic.js"></script>
+    <script src="static/app.js"></script>
+</body>
+</html>

@@ -27,7 +27,19 @@
 </div>
 {% endblock %}
 {% block scripts %}
-<script type="application/json" id="deck-data">{{ {'words': deck.words, 'known': known_indices | list, 'markUrl': url_for('flashcard_mark', deck_id=deck_id)} | tojson }}</script>
 <script src="{{ url_for('static', filename='card.js') }}"></script>
 <script src="{{ url_for('static', filename='flashcards.js') }}"></script>
+<script>
+startFlashcards({
+    words: {{ deck.words | tojson }},
+    known: {{ known_indices | list | tojson }},
+    save: async (index, isKnown) => {
+        const response = await fetch({{ url_for('flashcard_mark', deck_id=deck_id) | tojson }}, {
+            method: 'POST',
+            body: new URLSearchParams({ idx: index, known: isKnown ? '1' : '0' }),
+        });
+        if (!response.ok) throw new Error(response.status);
+    },
+});
+</script>
 {% endblock %}
