@@ -5,18 +5,13 @@
     <h1>{{ deck.title }}</h1>
     <div class="top" style="margin-top: 12px;"><span id="position"></span><span id="known"></span></div>
     <div id="study">
-        <div class="deck">
-            <button class="flip" id="card">
-                <span><span id="fi"></span><small>Käännä kortti</small></span>
-                <span id="es" lang="es"></span>
-            </button>
-        </div>
+        {% include '_card.html' %}
         <div class="two">
             <button class="btn ghost" id="no">En tiennyt</button>
             <button class="btn" id="yes">Tiesin</button>
         </div>
         <p id="error" role="alert" hidden>Tallennus ei onnistunut. Tarkista, että sovellus on käynnissä, ja yritä uudelleen.</p>
-        <p class="muted">Näppäimistöllä: välilyönti kääntää kortin, nuoli vasemmalle = en tiennyt, nuoli oikealle = tiesin.</p>
+        <p class="muted">Näppäimistöllä: välilyönti kääntää kortin, nuoli vasemmalle = en tiennyt, nuoli oikealle = tiesin, K = kuuntele.</p>
     </div>
     <div id="finished" hidden>
         <p class="big" id="total" style="margin-top: 28px;"></p>
@@ -33,5 +28,6 @@
 {% endblock %}
 {% block scripts %}
 <script type="application/json" id="deck-data">{{ {'words': deck.words, 'known': known_indices | list, 'markUrl': url_for('flashcard_mark', deck_id=deck_id)} | tojson }}</script>
+<script src="{{ url_for('static', filename='card.js') }}"></script>
 <script src="{{ url_for('static', filename='flashcards.js') }}"></script>
 {% endblock %}

@@ -84,7 +84,7 @@
     {
       "type": "multiple_choice",
       "question": "Tenemos ___ exámenes mañana.",
-      "options": ["unos", "unos", "uno"],
+      "options": ["unos", "unas", "un"],
       "answer": "unos",
       "explanation": "Monikko epämääräinen maskuliini: unos. Examen → exámenes (maskuliini monikko)."
     },

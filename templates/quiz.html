@@ -11,54 +11,10 @@
         {% for i in range(total) %}<i class="{% if i < results | length %}{{ css[results[i]] }}{% if result and i == idx %} fresh{% endif %}{% elif i == idx %}now{% endif %}"></i>{% endfor %}
     </div>
 
-    <form id="quiz" method="post" autocomplete="off"{% if not result %} class="slide"{% endif %}>
-        <input type="hidden" name="idx" value="{{ idx }}">
-        <p class="muted">
-            {% if question.type == 'multiple_choice' %}Valitse oikea muoto
-            {% elif question.type == 'fill_blank' %}Täydennä aukko
-            {% else %}Käännä espanjaksi{% endif %}
-        </p>
-        <h1 class="question">{{ question.question }}</h1>
-
-        {% if question.type == 'multiple_choice' %}
-        <div class="options">
-            {% for opt in question.options %}
-            <button class="option{% if result and opt == best %} ok{% elif result and opt == user_answer %} bad shake{% endif %}"
-                    name="answer" value="{{ opt }}"{% if result %} disabled{% endif %}><kbd>{{ loop.index }}</kbd>{{ opt }}</button>
-            {% endfor %}
-        </div>
-        {% else %}
-        {% if question.type == 'fill_blank' %}
-        <input class="field{% if result == 'wrong' %} shake{% endif %}" id="answer" name="answer" lang="es" aria-label="Vastauksesi"
-               placeholder="Kirjoita espanjaksi" autocapitalize="off" spellcheck="false" required
-               {% if result %}value="{{ user_answer }}" readonly{% endif %}>
-        {% else %}
-        <textarea class="field{% if result == 'wrong' %} shake{% endif %}" id="answer" name="answer" lang="es" aria-label="Vastauksesi" rows="2"
-                  placeholder="Kirjoita käännös espanjaksi" autocapitalize="off" spellcheck="false" required
-                  {% if result %}readonly{% endif %}>{{ user_answer if result else '' }}</textarea>
-        {% endif %}
-        {% if not result %}
-        <div class="keys">{% for c in 'áéíóúüñ¿¡' %}<button type="button">{{ c }}</button>{% endfor %}</div>
-        {% if question.hint %}<p class="muted">Vihje: {{ question.hint }}</p>{% endif %}
-        <div class="acts">
-            <button class="btn" id="check">Tarkista</button>
-            <button class="btn ghost" name="skip" value="1" formnovalidate>En tiedä</button>
-        </div>
-        {% endif %}
-        {% endif %}
-    </form>
-
-    {% if result %}
-    <div class="feedback {{ css[result] }}" role="status">
-        <h2>{{ {'correct': '¡Muy bien!', 'accent': 'Oikein – tarkista aksentit', 'typo': 'Oikein – pieni kirjoitusvirhe', 'wrong': 'Ei ihan vielä'}[result] }}</h2>
-        {% if result != 'correct' %}
-        <p class="right" lang="es">{% for text, missed in diff %}{% if missed %}<mark>{{ text }}</mark>{% else %}{{ text }}{% endif %}{% endfor %}</p>
-        {% if others %}<p>Myös oikein: <span lang="es">{{ others | join(' / ') }}</span></p>{% endif %}
-        {% endif %}
-        {% if question.explanation %}<p>{{ question.explanation }}</p>{% endif %}
-        <a class="btn wide" id="next" href="{{ url_for('next_question', topic_id=topic.id) }}">{% if idx + 1 < total %}Seuraava{% else %}Näytä tulos{% endif %}</a>
-    </div>
-    {% endif %}
+    {% set hidden = ('idx', idx) %}
+    {% set next_url = url_for('next_question', topic_id=topic.id) %}
+    {% set next_label = 'Seuraava' if idx + 1 < total else 'Näytä tulos' %}
+    {% include '_question.html' %}
     <p class="quiz-links">
         <a href="{{ url_for('topic_lesson', topic_id=topic.id) }}">Katso kielioppi</a>
         {% if idx %}<a href="{{ url_for('start_topic', topic_id=topic.id, restart=1) }}">Aloita alusta</a>{% endif %}

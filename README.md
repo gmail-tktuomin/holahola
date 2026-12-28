@@ -6,7 +6,9 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa oma
 
 - **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
 - **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi
-- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin
+- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin
+- **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä
+- **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset, jos laitteessasi on espanjankielinen puheääni
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
 
 ## Asennus
@@ -43,12 +45,15 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
-- **Vocabulary flashcards**: Finnish → Spanish, 1000 words and phrases in 38 themed decks, including eight for travel situations
+- **Daily review**: missed questions and words come back after 1, 3 and 7 days
+- **Pronunciation**: listen to words, examples and right answers with the speech synthesis of the browser
+- **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 1000 words and phrases in 38 themed decks, including eight for travel situations
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
 - Instant feedback with a Finnish explanation; missed letters are underlined
 - Practice rounds for missed questions and for words not yet known
 - An unfinished quiz continues where it was left, for example after checking the grammar
+- Questions, options and flashcards come in random order
 - Best score saved per topic, known words saved per deck
 
 ## Setup
@@ -81,6 +86,7 @@ For development, start the app with automatic reload and the debugger:
 | Quiz | `Enter` | Check the answer, then go to the next question |
 | Flashcards | `Space` | Flip the card |
 | Flashcards | `←` / `→` | Didn't know / knew the word |
+| Flashcards | `K` | Listen to the Spanish side |
 
 ## How answers are graded
 
@@ -88,10 +94,30 @@ Multiple choice answers must match exactly. For open answers:
 
 - Case, punctuation and extra spaces are ignored
 - Missing or wrong accents still give a point, and the feedback shows the correct spelling
-- An answer that matches at least 90 % gives a point
+- Spelling mistakes still give a point when at least 90 % of the answer matches
+- A wrong word or an inflected form (`ha estudiado` for `he estudiado`) gives no point, also in long answers
+- In long answers a single missing or extra article is accepted
 - In short answers a single typo gives a point, unless it looks like another inflected form (`habla` for `hablo` is wrong)
 
-In long answers the 90 % rule can also accept a wrong verb form, such as `ha estudiado` for `he estudiado`. The rules are in `check_answer` in `app.py`.
+Because accents never cost a point, `hablo` is also accepted for `habló`. The rules are in `check_answer` in `app.py`.
+
+## How the daily review works
+
+- A missed question or an unknown word comes back the next day, then after 3 and 7 days. After three right answers in a row it leaves the review.
+- A wrong answer starts the schedule again.
+- A flashcard known at first sight is checked once more after 7 days.
+- Practising an item before it is due does not move its schedule forward.
+- Both flashcard directions share the same progress.
+
+The intervals are in `REVIEW_DAYS` in `app.py`.
+
+## Tests
+
+```bash
+.venv/bin/python -m unittest
+```
+
+The tests check the grading rules, the review schedule and the page flow. They also go through all questions, lessons and flashcards, so run them after editing content.
 
 ## Grammar topics
 
@@ -208,6 +234,7 @@ Each deck is a JSON file in `vocabulary/`. Add to the `words` array:
 | `templates/` | HTML templates |
 | `static/` | Stylesheet and page scripts |
 | `questions/`, `vocabulary/` | Learning content |
+| `tests/` | Automated tests |
 | `design/ui-proposal.html` | Clickable proposal the UI is based on |
 
 ## License

@@ -35,7 +35,10 @@
         {% if section.examples %}
         <div class="examples">
             {% for ex in section.examples %}
-            <p><b lang="es">{{ ex.es }}</b><span class="muted">{{ ex.fi }}</span></p>
+            <div class="example">
+                <p><b lang="es">{{ ex.es }}</b><span class="muted">{{ ex.fi }}</span></p>
+                <button class="say icon" type="button" data-say="{{ ex.es }}" aria-label="Kuuntele: {{ ex.es }}">{% include '_speaker.svg' %}</button>
+            </div>
             {% endfor %}
         </div>
         {% endif %}

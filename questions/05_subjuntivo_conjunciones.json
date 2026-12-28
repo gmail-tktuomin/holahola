@@ -190,17 +190,10 @@
     },
     {
       "type": "multiple_choice",
-      "question": "Aunque ___ dinero, no compraría ese coche.",
-      "options": [
-        "tengo",
-        "tenga"
-      ],
-      "answer": [
-        "tengo",
-        "tenga"
-      ],
-      "hint": "Molemmat voivat olla oikein! Kirjoita 'tenga' (subjunktiivi = hypoteettinen).",
-      "explanation": "Aunque + indikatiivi = vaikka (tosiasiallisesti). Aunque + subjunktiivi = vaikka (hypoteettisesti). Tenga = 'vaikka olisi rahaa' (hypoteettinen)."
+      "question": "Aunque ___ dinero, no compraré ese coche. (fakta: minulla on rahaa)",
+      "options": ["tengo", "tenga"],
+      "answer": "tengo",
+      "explanation": "Aunque + indikatiivi = tosiasia (vaikka minulla on rahaa). Aunque tenga dinero = vaikka minulla olisi rahaa (mahdollinen)."
     },
     {
       "type": "fill_blank",

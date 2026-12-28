@@ -1,8 +1,11 @@
 from flask import Flask, abort, render_template, request, redirect, url_for, session
 import json
+import random
+import re
 import unicodedata
+import zlib
 from pathlib import Path
-from datetime import date
+from datetime import date, timedelta
 from difflib import SequenceMatcher
 
 from tiles import tile
@@ -82,42 +85,60 @@ def edit_distance(a, b):
     return d[-1][-1]
 
 
+ARTICLES = {'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas'}
+VOWELS = set('aeiou')
+
+
 def is_word_typo(typed, target):
     """Accept one slip in a word unless it looks like another inflected form.
 
     Spanish inflection lives in the ending and in vowel changes (hablo/habla,
-    pido/pedo), so only swapped letters and consonant slips before the last
-    three letters count as typos. A doubled consonant is always a typo.
+    pido/pedo, he/ha). So consonant slips count as typos only before the last
+    three letters, and vowel slips only in long words before the last four.
+    Swapped letters and a doubled consonant are always typos.
     """
-    if len(target) < 4 or edit_distance(typed, target) != 1:
+    if len(target) < 3 or edit_distance(typed, target) != 1:
         return False
     if len(typed) == len(target) and sorted(typed) == sorted(target):
         return True
+    if len(target) < 4:
+        return False
     start = 0
     while start < min(len(typed), len(target)) and typed[start] == target[start]:
         start += 1
     if len(typed) > len(target) and start and typed[start] == typed[start - 1] \
-            and typed[start] not in 'aeiou':
+            and typed[start] not in VOWELS:
         return True  # doubled consonant, e.g. ibamoss
-    ending = target[-3:]
-    changed = ''
+    changed = set()
     if len(typed) >= len(target):
-        changed += typed[start]
+        changed.add(typed[start])
     if len(typed) <= len(target):
-        changed += target[start]
-    return typed.endswith(ending) and not set(changed) & set('aeiou')
+        changed.add(target[start])
+    if changed & VOWELS:
+        return len(target) >= 7 and typed.endswith(target[-4:])
+    return typed.endswith(target[-3:])
 
 
 def is_close(typed, target):
-    """True if the answer matches at least 90 %, or has one typo in a short answer."""
-    longest = max(len(typed), len(target))
-    if edit_distance(typed, target) * 10 <= longest:
+    """True if every difference is a typo and at least 90 % matches.
+
+    A short answer may have one typo even if that is over 10 % of it. A missing
+    or extra article is accepted in long answers, but other words must be there.
+    """
+    if typed.replace(' ', '') == target.replace(' ', ''):
         return True
-    pairs = list(zip(typed.split(), target.split()))
-    if longest >= 10 or len(typed.split()) != len(target.split()):
+    a, b = typed.split(), target.split()
+    matches_90 = edit_distance(typed, target) * 10 <= max(len(typed), len(target))
+    if abs(len(a) - len(b)) == 1:
+        longer, shorter = (a, b) if len(a) > len(b) else (b, a)
+        return matches_90 and any(
+            word in ARTICLES and all(x == y or is_word_typo(x, y)
+                                     for x, y in zip(longer[:i] + longer[i + 1:], shorter))
+            for i, word in enumerate(longer))
+    if len(a) != len(b):
         return False
-    different = [(a, b) for a, b in pairs if a != b]
-    return len(different) == 1 and is_word_typo(*different[0])
+    different = [(x, y) for x, y in zip(a, b) if x != y]
+    return all(is_word_typo(x, y) for x, y in different) and (matches_90 or len(different) == 1)
 
 
 def check_answer(question, user_answer):
@@ -163,16 +184,141 @@ def diff_answer(answer, user_answer):
     return parts
 
 
+def spoken_text(question, answer):
+    """Spanish text to read aloud: the full sentence when the blank can be filled."""
+    text = question['question']
+    blanks = text.count('___')
+    parts = answer.split(' / ') if blanks > 1 else [answer]
+    if question['type'] == 'translation' or not blanks or len(parts) != blanks \
+            or '→' in text or text.startswith(('Käännä', 'Muodosta')):
+        return answer
+    for part in parts:
+        text = text.replace('___', part, 1)
+    # Drop the hint in parentheses and any Finnish note after it.
+    text = re.sub(r'\s*\([^)]*\)(\s*—.*)?', '', text)
+    # Some answers repeat a word of the question: "No ___" + "no hagáis".
+    text = re.sub(r'\b(\w+(?: \w+){0,3}) \1\b', r'\1', text, flags=re.IGNORECASE)
+    return text.replace('¿¿', '¿').replace('¡¡', '¡').strip()
+
+
+def answer_feedback(question, user_answer):
+    """Template values that describe how the answer was graded."""
+    best = best_answer(question, user_answer)
+    accepted = question['answer'] if isinstance(question['answer'], list) else [question['answer']]
+    choice = question['type'] == 'multiple_choice'
+    return {
+        'result': check_answer(question, user_answer),
+        'user_answer': user_answer,
+        'best': best,
+        'diff': [(best, False)] if choice else diff_answer(best, user_answer),
+        'others': [a for a in accepted if a != best],
+        'spoken': spoken_text(question, best),
+    }
+
+
+def shuffled_options(question, seed):
+    """Options in random order that stays the same when the page is reloaded."""
+    options = list(question.get('options', []))
+    random.Random(str(seed)).shuffle(options)
+    return options
+
+
+# Spaced repetition. Missed questions and words come back after 1, 3 and 7 days.
+# Entries are keyed by the text itself, so adding content does not mix them up.
+REVIEW_DAYS = [1, 3, 7]
+
+
+def today():
+    return date.today()
+
+
+def question_key(topic_id, question):
+    return f"q/{topic_id}/{question['question']}"
+
+
+def word_key(deck_id, word):
+    return f"w/{deck_id}/{word['fi']}"
+
+
+def record_review(progress, key, right, first_step=None):
+    """Update the schedule after an answer.
+
+    A wrong answer always starts the schedule again. A right answer moves an
+    item forward only when it is due, so practising twice a day does not count
+    twice. first_step is the step for an item that was right the first time.
+    """
+    items = progress.setdefault('review', {})
+    entry = items.get(key)
+    if not right:
+        step = 0
+    elif entry is None:
+        step = first_step
+    elif entry['due'] <= today().isoformat():
+        step = entry['step'] + 1
+    else:
+        return
+    if step is None:
+        return
+    if step >= len(REVIEW_DAYS):
+        del items[key]
+        return
+    due = today() + timedelta(days=REVIEW_DAYS[step])
+    items[key] = {'step': step, 'due': due.isoformat()}
+
+
+def find_review_item(key):
+    """Return the question or word of a schedule key, or None if it is gone."""
+    kind, source_id, text = key.split('/', 2)
+    path = (QUESTIONS_DIR if kind == 'q' else VOCAB_DIR) / f'{source_id}.json'
+    if not path.is_file():
+        return None
+    source = json.loads(path.read_text(encoding='utf-8'))
+    items, field = (source['questions'], 'question') if kind == 'q' else (source['words'], 'fi')
+    for i, item in enumerate(items):
+        if item[field] == text:
+            return {'key': key, 'kind': kind, 'source_id': source_id, 'index': i,
+                    'title': source['title'], 'item': item}
+    return None
+
+
+def due_reviews(progress):
+    """Items to review today, oldest first and otherwise mixed."""
+    due = [(entry['due'], zlib.crc32(key.encode()), key)
+           for key, entry in progress.get('review', {}).items()
+           if entry['due'] <= today().isoformat()]
+    return [item for item in (find_review_item(key) for _, _, key in sorted(due)) if item]
+
+
+def next_review_day(progress):
+    """The next day with something to review, in Finnish, or None."""
+    days = [e['due'] for e in progress.get('review', {}).values() if e['due'] > today().isoformat()]
+    if not days:
+        return None
+    day = date.fromisoformat(min(days))
+    return 'huomenna' if day == today() + timedelta(days=1) else f'{day.day}.{day.month}.'
+
+
 def topic_index(topic_id):
     return [t['id'] for t in list_topics()].index(topic_id)
 
 
+def new_quiz(topic_id, **extra):
+    return {'topic_id': topic_id, 'index': 0, 'answers': [],
+            'seed': random.randrange(1, 10 ** 6), **extra}
+
+
+def quiz_indices(topic, qz):
+    """Question indices of the running quiz in the order they are asked."""
+    indices = [i for i in qz.get('only', range(len(topic['questions'])))
+               if i < len(topic['questions'])]
+    if 'seed' in qz:
+        random.Random(qz['seed']).shuffle(indices)
+    return indices
+
+
 def quiz_questions(topic, qz):
     """Questions of the running quiz: the whole topic, or only the missed ones."""
-    questions = topic['questions']
-    if 'only' in qz:
-        return [questions[i] for i in qz['only'] if i < len(questions)]
-    return questions
+    return [topic['questions'][i] for i in quiz_indices(topic, qz)]
 
 
 def running_quiz():
@@ -201,6 +347,7 @@ def topics_with_progress():
 @app.route('/')
 def index():
     topics = topics_with_progress()
+    progress = load_progress()
     # Suggest the running quiz, then the first unfinished topic, or the
     # weakest one when all are done.
     running = running_quiz()
@@ -211,7 +358,8 @@ def index():
         next_topic = unfinished[0]
     else:
         next_topic = min(topics, key=lambda t: t['score'] / t['total'])
-    return render_template('index.html', topics=topics, next_topic=next_topic, running=running)
+    return render_template('index.html', topics=topics, next_topic=next_topic, running=running,
+        due=len(due_reviews(progress)), next_review=next_review_day(progress))
 
 
 @app.route('/grammar')
@@ -236,7 +384,7 @@ def finish_lesson(topic_id):
     """Mark the lesson as read and go where the reader chose."""
     load_topic(topic_id)
     progress = load_progress()
-    progress[f'grammar_{topic_id}'] = {'read': date.today().isoformat()}
+    progress[f'grammar_{topic_id}'] = {'read': today().isoformat()}
     save_progress(progress)
 
     choice = request.form.get('next')
@@ -261,7 +409,7 @@ def start_topic(topic_id):
     load_topic(topic_id)
     running = running_quiz()
     if 'restart' in request.args or not running or running['topic_id'] != topic_id:
-        session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': []}
+        session['quiz'] = new_quiz(topic_id)
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
@@ -273,12 +421,11 @@ def retry_topic(topic_id):
     if qz.get('topic_id') != topic_id:
         return redirect(url_for('topic_lesson', topic_id=topic_id))
 
-    indices = qz.get('only', range(len(topic['questions'])))
-    missed = [i for i, q, a in zip(indices, quiz_questions(topic, qz), qz['answers'])
-              if check_answer(q, a) == 'wrong']
+    missed = [i for i, a in zip(quiz_indices(topic, qz), qz['answers'])
+              if check_answer(topic['questions'][i], a) == 'wrong']
     if not missed:
         return redirect(url_for('topic_lesson', topic_id=topic_id))
-    session['quiz'] = {'topic_id': topic_id, 'index': 0, 'answers': [], 'only': missed}
+    session['quiz'] = new_quiz(topic_id, only=missed)
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
@@ -303,23 +450,22 @@ def quiz(topic_id):
         # or a form from an earlier question changes nothing.
         if len(answers) == idx and request.form.get('idx') == str(idx):
             skipped = 'skip' in request.form
-            answers.append('' if skipped else request.form.get('answer', '').strip())
+            answer = '' if skipped else request.form.get('answer', '').strip()
+            answers.append(answer)
             session.modified = True
+            progress = load_progress()
+            record_review(progress, question_key(topic_id, question),
+                          check_answer(question, answer) != 'wrong')
+            save_progress(progress)
         return redirect(url_for('quiz', topic_id=topic_id))
 
     context = {
         'topic': topic, 'question': question, 'idx': idx, 'total': len(questions),
         'results': [check_answer(q, a) for q, a in zip(questions, answers)],
+        'options': shuffled_options(question, f"{qz.get('seed')}-{idx}"),
     }
     if len(answers) > idx:
-        user_answer = answers[idx]
-        best = best_answer(question, user_answer)
-        accepted = question['answer'] if isinstance(question['answer'], list) else [question['answer']]
-        choice = question['type'] == 'multiple_choice'
-        context.update(
-            result=context['results'][idx], user_answer=user_answer, best=best,
-            diff=[(best, False)] if choice else diff_answer(best, user_answer),
-            others=[a for a in accepted if a != best])
+        context.update(answer_feedback(question, answers[idx]))
     return render_template('quiz.html', **context)
 
 
@@ -363,13 +509,52 @@ def complete(topic_id):
             'completed': total,
             'score': best,
             'total': total,
-            'last_played': date.today().isoformat(),
+            'last_played': today().isoformat(),
         }
         save_progress(progress)
 
     return render_template('complete.html',
         topic=topic, tile_index=topic_index(topic_id), practice=practice,
         score=score, best=best, total=total, answers=answers)
+
+
+@app.route('/review', methods=['GET', 'POST'])
+def review():
+    """Daily review: one due question or word at a time."""
+    progress = load_progress()
+    due = due_reviews(progress)
+
+    if request.method == 'POST':
+        # A resubmitted form is ignored, because the item is no longer due.
+        current = next((d for d in due if d['key'] == request.form.get('key')), None)
+        if current and current['kind'] == 'w':
+            right = request.form.get('known') == '1'
+            record_review(progress, current['key'], right)
+            set_word_known(progress, current['source_id'], current['index'], right)
+            save_progress(progress)
+        elif current:
+            answer = '' if 'skip' in request.form else request.form.get('answer', '').strip()
+            record_review(progress, current['key'], check_answer(current['item'], answer) != 'wrong')
+            save_progress(progress)
+            session['reviewed'] = {'key': current['key'], 'answer': answer}
+        return redirect(url_for('review'))
+
+    reviewed = session.get('reviewed')
+    answered = find_review_item(reviewed['key']) if reviewed else None
+    current = answered or (due[0] if due else None)
+    context = {'current': current, 'left': len(due), 'next_review': next_review_day(progress)}
+    if current and current['kind'] == 'q':
+        context.update(question=current['item'],
+                       options=shuffled_options(current['item'], f"{today()}{current['key']}"))
+    if answered:
+        context.update(answer_feedback(current['item'], reviewed['answer']))
+    return render_template('review.html', **context)
+
+
+@app.route('/review/next')
+def next_review():
+    session.pop('reviewed', None)
+    return redirect(url_for('review'))
 
 
 def list_decks():
@@ -410,22 +595,28 @@ def flashcard_study(deck_id):
     return render_template('flashcard_study.html', deck=deck, deck_id=deck_id, known_indices=known_indices)
 
 
+def set_word_known(progress, deck_id, idx, known):
+    entry = progress.setdefault(f'flash_{deck_id}', {})
+    indices = set(entry.get('known_indices', []))
+    if known:
+        indices.add(idx)
+    else:
+        indices.discard(idx)
+    entry['known_indices'] = sorted(indices)
+    entry['known'] = len(indices)
+
+
 @app.route('/flashcards/<deck_id>/mark', methods=['POST'])
 def flashcard_mark(deck_id):
-    load_deck(deck_id)
-    idx = int(request.form.get('idx', 0))
+    words = load_deck(deck_id)['words']
+    idx = request.form.get('idx', type=int)
+    if idx is None or not 0 <= idx < len(words):
+        abort(400)
     known = request.form.get('known') == '1'
     progress = load_progress()
-    key = f'flash_{deck_id}'
-    dp = progress.get(key, {'known_indices': []})
-    known_indices = set(dp.get('known_indices', []))
-    if known:
-        known_indices.add(idx)
-    else:
-        known_indices.discard(idx)
-    dp['known_indices'] = list(known_indices)
-    dp['known'] = len(known_indices)
-    progress[key] = dp
+    set_word_known(progress, deck_id, idx, known)
+    # A word known at first sight is checked once more after the longest interval.
+    record_review(progress, word_key(deck_id, words[idx]), known, first_step=len(REVIEW_DAYS) - 1)
     save_progress(progress)
     return ('', 204)
 
@@ -435,6 +626,8 @@ def flashcard_reset(deck_id):
     load_deck(deck_id)
     progress = load_progress()
     progress.pop(f'flash_{deck_id}', None)
+    progress['review'] = {k: v for k, v in progress.get('review', {}).items()
+                          if not k.startswith(f'w/{deck_id}/')}
     save_progress(progress)
     return redirect(url_for('flashcard_study', deck_id=deck_id))
 

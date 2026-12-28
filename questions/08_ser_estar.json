@@ -147,17 +147,10 @@
     },
     {
       "type": "multiple_choice",
-      "question": "El examen ___ muy difícil, según los estudiantes.",
-      "options": [
-        "es",
-        "está"
-      ],
-      "answer": [
-        "es",
-        "está"
-      ],
-      "hint": "Kirjoita 'es' (pysyvä ominaisuus) — molemmat mahdollisia, mutta es on yleisempi.",
-      "explanation": "'Ser difícil' = on vaikea (pysyvä ominaisuus tentille). 'Estar difícil' = tuntuu vaikealta (subjektiivinen kokemus). Molemmat mahdollisia!"
+      "question": "El examen final ___ en el aula 3. (tapahtuman paikka)",
+      "options": ["es", "está"],
+      "answer": "es",
+      "explanation": "Tapahtuman paikka = ser: El examen es en el aula 3. Esineen tai rakennuksen sijainti = estar: El aula está en la segunda planta."
     },
     {
       "type": "fill_blank",
@@ -211,7 +204,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "La situación ___ muy grave ahora mismo.",
+      "question": "El paciente ___ muy grave ahora mismo.",
       "options": [
         "es",
         "está"
@@ -221,7 +214,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "La mesa ___ hecha de madera.",
+      "question": "La mesa ___ de madera.",
       "options": [
         "es",
         "está"

@@ -43,7 +43,7 @@
     {
       "type": "fill_blank",
       "question": "¿___ tú a llamarle? (ir + a + llamar)",
-      "answer": "Vas a llamarle",
+      "answer": ["Vas", "Vas a llamarle"],
       "explanation": "Vas a + infinitiivi. Myös: ¿Le vas a llamar? — pronomini voidaan siirtää eteen."
     },
     {
@@ -75,8 +75,8 @@
     },
     {
       "type": "fill_blank",
-      "question": "Käännä: 'He aikoo soittaa sinulle.' → Él ___",
-      "answer": "va a llamarte",
+      "question": "Käännä: 'Hän aikoo soittaa sinulle.' → Él ___",
+      "answer": ["va a llamarte", "te va a llamar"],
       "explanation": "Va a llamarte tai te va a llamar — molemmat oikein."
     },
     {

@@ -26,6 +26,15 @@
 </section>
 {% endblock %}
 {% block content %}
+<section class="review">
+    <div>
+        <h2>Päivän kertaus</h2>
+        <p>{% if due %}{{ due }} {{ 'kerrattava' if due == 1 else 'kerrattavaa' }} tänään.
+            {% elif next_review %}Ei kerrattavaa tänään. Seuraava kertaus on {{ next_review }}{% if next_review == 'huomenna' %}.{% endif %}
+            {% else %}Väärin menneet kysymykset ja sanat palaavat tähän 1, 3 ja 7 päivän päästä.{% endif %}</p>
+    </div>
+    {% if due %}<a class="btn" href="{{ url_for('review') }}">Aloita kertaus</a>{% endif %}
+</section>
 {% for level in topics | map(attribute='level') | unique %}
 {% set group = topics | selectattr('level', 'equalto', level) | list %}
 <section class="level">

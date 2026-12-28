@@ -141,14 +141,10 @@
     },
     {
       "type": "multiple_choice",
-      "question": "El bebé ___ de llorar. No sé qué le pasa.",
-      "options": [
-        "sigue",
-        "acaba",
-        "vuelve"
-      ],
+      "question": "El bebé ___ llorando. No sé qué le pasa.",
+      "options": ["sigue", "acaba", "vuelve"],
       "answer": "sigue",
-      "explanation": "'Seguir + gerundio' = jatkaa edelleen. Bebé sigue llorando = vauva jatkaa itkemistä."
+      "explanation": "'Seguir + gerundi' = jatkaa edelleen. El bebé sigue llorando = vauva itkee yhä. Acabar de ja volver a vaativat infinitiivin."
     },
     {
       "type": "fill_blank",
@@ -159,18 +155,10 @@
     },
     {
       "type": "multiple_choice",
-      "question": "Estaba estudiando cuando de repente ___ de entender todo.",
-      "options": [
-        "empecé",
-        "dejé",
-        "volví"
-      ],
-      "answer": [
-        "empecé",
-        "dejé"
-      ],
-      "hint": "Kirjoita 'empecé' (aloin ymmärtää) — molemmat voisivat toimia kontekstista riippuen",
-      "explanation": "Kontekstikohtainen. 'Empecé a entender' = aloin ymmärtää. 'Dejé de entender' = loin ymmärtämisen. Molemmat kieliopillisesti oikein."
+      "question": "Estaba leyendo cuando de repente ___ a entenderlo todo.",
+      "options": ["empecé", "dejé", "acabé"],
+      "answer": "empecé",
+      "explanation": "'Empezar a + infinitiivi' = alkaa tehdä jotakin. Dejar ja acabar vaativat preposition de: dejé de entender, acabé de leer."
     },
     {
       "type": "fill_blank",

@@ -36,7 +36,7 @@
     {
       "type": "multiple_choice",
       "question": "Los niños ___ rápido. (vestirse) — e→i",
-      "options": ["se visten", "se veste", "se visten"],
+      "options": ["se visten", "se vesten", "se viste"],
       "answer": "se visten",
       "explanation": "Vestirse e→i, ellos: se visten."
     },
@@ -88,7 +88,7 @@
     },
     {
       "type": "fill_blank",
-      "question": "___ tranquilo, todo va a salir bien. (calmarse — käskymuoto tú)",
+      "question": "___, todo va a salir bien. (calmarse — käskymuoto tú)",
       "answer": "Cálmate",
       "explanation": "Refleksiiviset verbit käskymuodossa: cálma + te = cálmate. Pronomini liitetään loppuun."
     },

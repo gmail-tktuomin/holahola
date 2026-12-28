@@ -8,7 +8,9 @@
       "question": "Kun olin lapsi, kävimme joka kesä mummolassa, mutta vuonna 2015 myimme talon.",
       "answer": [
         "cuando era niño, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa",
-        "cuando era pequeño, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa"
+        "cuando era pequeño, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa",
+        "cuando era niña, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa",
+        "cuando era pequeña, íbamos todos los veranos a casa de mi abuela, pero en 2015 vendimos la casa"
       ],
       "hint": "Imperfecto (tapa) + indefinido (tapahtuma). Era niño/pequeño.",
       "explanation": "Cuando era niño/pequeño = imperfecto. Íbamos = imperfecto (toistuva tapa). Vendimos = indefinido (kertaluonteinen muutos)."
@@ -88,7 +90,8 @@
       "question": "Olen puhunut hänen kanssaan, mutta hän ei ymmärtänyt, mitä hänelle selitettiin.",
       "answer": [
         "he hablado con él/ella, pero no entendió lo que le explicaron",
-        "he hablado con él, pero no entendió lo que le explicaron"
+        "he hablado con él, pero no entendió lo que le explicaron",
+        "he hablado con ella, pero no entendió lo que le explicaron"
       ],
       "hint": "Perfekti + indefinido. Lo que = se mitä. Selitettiin = selitytti passiivi.",
       "explanation": "He hablado (perfekti, nykyhetkeen liittyvä). No entendió (indefinido, spesifi tapahtuma). Lo que le explicaron = se mitä hänelle selitettiin."
@@ -98,7 +101,9 @@
       "question": "Neuvoisin sinua puhumaan hänen kanssaan ennen kuin hän saa tietää muilta.",
       "answer": [
         "te aconsejaría hablar con él antes de que lo sepa por otros",
-        "te recomendaría que hablaras con él antes de que lo sepa por otros"
+        "te recomendaría que hablaras con él antes de que lo sepa por otros",
+        "te aconsejaría hablar con ella antes de que lo sepa por otros",
+        "te recomendaría que hablaras con ella antes de que lo sepa por otros"
       ],
       "hint": "Konditionaali (neuvo) + antes de que + subjunktiivi.",
       "explanation": "Te aconsejaría = konditionaali (kohteliaisuus). Antes de que lo sepa = antes de que + subjunktiivi."
@@ -138,7 +143,9 @@
       "question": "Jos olisin tiennyt, että hän oli sairas, olisin käynyt hänen luonaan.",
       "answer": [
         "si hubiera sabido que estaba enfermo, le habría visitado",
-        "si hubiera sabido que estaba enferma, la habría visitado"
+        "si hubiera sabido que estaba enferma, la habría visitado",
+        "si hubiera sabido que estaba enfermo, lo habría visitado",
+        "si hubiera sabido que estaba enferma, le habría visitado"
       ],
       "hint": "Tyyppi 3: si + pluskvamperfektin subjunktiivi, konditionaalin perfekti.",
       "explanation": "Tyyppi 3 (menneisyyden hypoteesi): si hubiera sabido = jos olisin tiennyt. Le habría visitado = olisin käynyt."

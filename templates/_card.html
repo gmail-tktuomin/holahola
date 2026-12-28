@@ -1,0 +1,12 @@
+{# Flashcard that static/card.js fills in. #}
+<div class="switch" role="group" aria-label="Kortin suunta">
+    <button type="button" data-direction="fi-es">Suomi → espanja</button>
+    <button type="button" data-direction="es-fi">Espanja → suomi</button>
+</div>
+<div class="deck">
+    <button class="flip" id="card" type="button">
+        <span><span id="front"></span><small>Käännä kortti</small></span>
+        <span id="back"></span>
+    </button>
+</div>
+<button class="say" id="say" type="button">{% include '_speaker.svg' %}Kuuntele</button>

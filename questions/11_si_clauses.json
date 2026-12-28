@@ -163,7 +163,7 @@
     },
     {
       "type": "fill_blank",
-      "question": "Si el tiempo ___ bueno mañana, vamos a la playa. (hacer, impersonal)",
+      "question": "Si mañana ___ buen tiempo, vamos a la playa. (hacer)",
       "answer": "hace",
       "explanation": "Tyyppi 1: si + preesens → preesens/futuuri. Si hace buen tiempo = jos säätä on hyvä."
     },

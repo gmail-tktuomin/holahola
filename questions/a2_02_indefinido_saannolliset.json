@@ -61,7 +61,7 @@
     {
       "type": "multiple_choice",
       "question": "El año pasado ___ mucho. (llover — epäpers.)",
-      "options": ["llovió", "llovó", "llovió"],
+      "options": ["llovió", "llovó", "llueve"],
       "answer": "llovió",
       "explanation": "Llover on epäpersoonallinen, käytetään vain 3. persoonassa: llovió."
     },
@@ -80,7 +80,7 @@
     {
       "type": "multiple_choice",
       "question": "¿Quién ___ esa canción? (cantar, él)",
-      "options": ["cantó", "cantó", "canto"],
+      "options": ["cantó", "canté", "canto"],
       "answer": "cantó",
       "explanation": "-ar él indefinido: -ó (aksentti!). Canto (yo preesens) vs cantó (él indefinido)."
     },

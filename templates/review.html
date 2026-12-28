@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block title %}HolaHola — Päivän kertaus{% endblock %}
+{% set css = {'correct': 'ok', 'accent': 'near', 'typo': 'near', 'wrong': 'bad'} %}
+{% block content %}
+<div class="narrow">
+    {% if current %}
+    <div class="top" style="margin-bottom: 20px;">
+        <span>Päivän kertaus: {{ current.title }}</span>
+        <span>{{ left }} jäljellä</span>
+    </div>
+    {% if current.kind == 'q' %}
+    {% set hidden = ('key', current.key) %}
+    {% set next_url = url_for('next_review') %}
+    {% set next_label = 'Seuraava' if left else 'Valmis' %}
+    {% include '_question.html' %}
+    {% else %}
+    {% include '_card.html' %}
+    <form method="post" class="two">
+        <input type="hidden" name="key" value="{{ current.key }}">
+        <button class="btn ghost" id="no" name="known" value="0">En tiennyt</button>
+        <button class="btn" id="yes" name="known" value="1">Tiesin</button>
+    </form>
+    <p class="muted">Näppäimistöllä: välilyönti kääntää kortin, nuoli vasemmalle = en tiennyt, nuoli oikealle = tiesin, K = kuuntele.</p>
+    {% endif %}
+    {% else %}
+    <h1>Ei kerrattavaa tänään</h1>
+    <p style="margin-top: 14px;">{% if next_review %}Seuraava kertaus on {{ next_review }}{% if next_review == 'huomenna' %}.{% endif %}
+        {% else %}Väärin menneet kysymykset ja sanat tulevat tänne kerrattaviksi 1, 3 ja 7 päivän päästä.{% endif %}</p>
+    <div class="acts">
+        <a class="btn" href="{{ url_for('index') }}">Kyselyt</a>
+        <a class="btn ghost" href="{{ url_for('flashcards') }}">Sanakortit</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}
+{% if current and current.kind == 'q' %}
+<script src="{{ url_for('static', filename='quiz.js') }}"></script>
+{% elif current %}
+<script type="application/json" id="word-data">{{ current.item | tojson }}</script>
+<script src="{{ url_for('static', filename='card.js') }}"></script>
+<script src="{{ url_for('static', filename='review.js') }}"></script>
+{% endif %}
+{% endblock %}

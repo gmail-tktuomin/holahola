@@ -83,9 +83,9 @@
     },
     {
       "type": "fill_blank",
-      "question": "Hoy ___ tres veces al gimnasio esta semana. (ir, yo)",
+      "question": "___ tres veces al gimnasio esta semana. (ir, yo)",
       "answer": "he ido",
-      "explanation": "'Esta semana' — viikko on auki → perfekti. Myös 'hoy' on perfektin konteksti."
+      "explanation": "'Esta semana' — viikko on auki → perfekti."
     },
     {
       "type": "fill_blank",
@@ -117,7 +117,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "¿___ de comer? Hay comida en el frigorífico. (tú)",
+      "question": "¿___ ya? Hay comida en el frigorífico. (tú)",
       "options": [
         "Has comido",
         "Comiste"
@@ -145,7 +145,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "Los alumnos ___ muy bien en el examen de ayer.",
+      "question": "Los alumnos lo ___ muy bien en el examen de ayer.",
       "options": [
         "han hecho",
         "hicieron"

@@ -3,7 +3,7 @@
     const $ = s => document.querySelector(s);
     const { words, known: knownList, markUrl } = JSON.parse($('#deck-data').textContent);
     const known = new Set(knownList);
-    const card = $('#card');
+    const card = Card.el;
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let round = [];
     let pos = 0;
@@ -26,21 +26,22 @@
             $('#again').focus({ preventScroll: true });
             return;
         }
-        const word = words[round[pos]];
-        // Turn back without animation, so the next answer never shows.
-        card.classList.add('still');
-        card.classList.remove('flipped');
-        $('#fi').textContent = word.fi;
-        $('#es').textContent = word.es;
         $('#position').textContent = `Kortti ${pos + 1}/${round.length}`;
-        void card.offsetWidth;
-        card.classList.remove('still');
-        card.focus({ preventScroll: true });
+        Card.show(words[round[pos]]);
+    };
+
+    const shuffle = list => {
+        for (let i = list.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [list[i], list[j]] = [list[j], list[i]];
+        }
+        return list;
     };
 
     const start = () => {
         round = unknown();
         if (!round.length) round = words.map((_, i) => i);
+        shuffle(round);
         pos = 0;
         render();
     };
@@ -76,7 +77,6 @@
         render();
     };
 
-    card.addEventListener('click', () => card.classList.toggle('flipped'));
     $('#no').addEventListener('click', () => mark(false));
     $('#yes').addEventListener('click', () => mark(true));
     $('#again').addEventListener('click', start);

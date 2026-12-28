@@ -2,7 +2,7 @@
 {% block title %}HolaHola — Sanakortit{% endblock %}
 {% block content %}
 <h1>Sanakortit</h1>
-<p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi. Valitse aihepiiri.</p>
+<p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
 <div class="rows">
     {% for deck in decks %}
     <a class="row" href="{{ url_for('flashcard_study', deck_id=deck.id) }}">

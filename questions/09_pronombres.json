@@ -162,7 +162,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "¿Le has contado la historia a los niños? — No, no ___ he contado todavía.",
+      "question": "¿Les has contado la historia a los niños? — No, no ___ he contado todavía.",
       "options": [
         "se la",
         "les la",
