@@ -40,7 +40,7 @@
 
     {% if result %}
     <div class="feedback {{ css[result] }}" role="status">
-        <h2>{{ {'correct': '¡Muy bien!', 'accent': 'Oikein – tarkista aksentit', 'typo': 'Oikein – pieni kirjoitusvirhe', 'wrong': 'Ei ihan vielä'}[result] }}</h2>
+        <h2>{{ {'correct': '¡Muy bien!', 'accent': 'Oikein – tarkista aksentit', 'typo': 'Oikein – pieni kirjoitusvirhe', 'wrong': 'Väärin – oikea vastaus on' if user_answer else 'Oikea vastaus on'}[result] }}</h2>
         {% if result != 'correct' %}
         <p class="right" lang="es">{% for text, missed in diff %}{% if missed %}<mark>{{ text }}</mark>{% else %}{{ text }}{% endif %}{% endfor %}</p>
         {% if others %}<p>Myös oikein: <span lang="es">{{ others | join(' / ') }}</span></p>{% endif %}

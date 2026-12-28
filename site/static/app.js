@@ -7,7 +7,7 @@
     const CSS = { correct: 'ok', accent: 'near', typo: 'near', wrong: 'bad' };
     const HEADINGS = {
         correct: '¡Muy bien!', accent: 'Oikein – tarkista aksentit',
-        typo: 'Oikein – pieni kirjoitusvirhe', wrong: 'Ei ihan vielä',
+        typo: 'Oikein – pieni kirjoitusvirhe', wrong: 'Väärin – oikea vastaus on', skipped: 'Oikea vastaus on',
     };
     const SPEAKER = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
 
@@ -159,7 +159,7 @@
             </form>
             ${result ? `
             <div class="feedback ${CSS[result]}" role="status">
-                <h2>${HEADINGS[result]}</h2>
+                <h2>${HEADINGS[result === 'wrong' && !answer ? 'skipped' : result]}</h2>
                 ${result === 'correct' ? '' : `
                 <p class="right" lang="es">${each(diff, ([text, missed]) => (missed ? `<mark>${esc(text)}</mark>` : esc(text)))}</p>
                 ${others.length ? `<p>Myös oikein: <span lang="es">${esc(others.join(' / '))}</span></p>` : ''}`}
