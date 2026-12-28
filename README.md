@@ -35,7 +35,7 @@ Seuraavalla kerralla riittää, että käynnistät sovelluksen `holahola`-kansio
 
 Windowsissa käytä komentoa `python` komennon `python3` sijaan ja polkua `.venv\Scripts\` polun `.venv/bin/` sijaan.
 
-Edistymisesi on tiedostossa `progress.json`. Sovellukseen pääsee vain omalta koneeltasi. Fontti ladataan Google Fontsista, mutta sovellus toimii myös ilman verkkoyhteyttä.
+Edistymisesi on tiedostossa `progress.json`. Sovellukseen pääsee vain omalta koneeltasi. Sovellus toimii myös ilman verkkoyhteyttä.
 
 ---
 
@@ -72,7 +72,7 @@ python3 -m venv .venv
 
 Open [http://localhost:8080](http://localhost:8080)
 
-Progress is stored in `progress.json`, which is not committed. The app listens only on `127.0.0.1`, so other devices cannot reach it. The font is loaded from Google Fonts; without a connection the app falls back to a system font.
+Progress is stored in `progress.json`, which is not committed. The app listens only on `127.0.0.1`, so other devices cannot reach it. It also works without an internet connection.
 
 For development, start the app with automatic reload and the debugger:
 
@@ -270,4 +270,4 @@ After adding a topic or deck, or changing a title, level or the number of questi
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE). The Alegreya Sans font in `site/static/fonts/` is licensed under the [SIL Open Font License](site/static/fonts/OFL.txt).

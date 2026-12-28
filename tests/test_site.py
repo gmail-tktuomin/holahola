@@ -54,10 +54,16 @@ class SiteFilesTest(unittest.TestCase):
         for name in files:
             self.assertTrue((SITE / name).is_file(), name)
 
+    def test_nothing_is_loaded_from_other_sites(self):
+        pages = [SITE / 'index.html', SITE / 'static/style.css', Path('templates/base.html')]
+        for page in pages:
+            text = page.read_text(encoding='utf-8')
+            self.assertEqual(re.findall(r'<(?:link|script|img)[^>]*https?://|url\("?https?://', text), [], page)
+
     def test_only_public_files_are_published(self):
         kinds = {p.suffix for p in SITE.rglob('*') if p.is_file()
                  and p.name not in ('_headers', '.DS_Store')}
-        self.assertEqual(kinds, {'.html', '.css', '.js', '.json', '.svg'})
+        self.assertEqual(kinds, {'.html', '.css', '.js', '.json', '.svg', '.woff2', '.txt'})
         self.assertEqual(list(SITE.rglob('progress*')), [])
 
 
