@@ -1,0 +1,64 @@
+{
+  "title": "Vaatekaupassa",
+  "subtitle": "Sovitus ja oikea koko",
+  "icon": "🧥",
+  "person": "Myyjä",
+  "lines": [
+    {
+      "es": "Hola, ¿le puedo ayudar en algo?",
+      "fi": "Hei, voinko auttaa?"
+    },
+    {
+      "es": "Sí, busco una chaqueta negra.",
+      "fi": "Kyllä, etsin mustaa takkia.",
+      "gap": "busco",
+      "start": 4,
+      "also": [
+        "estoy buscando"
+      ]
+    },
+    {
+      "es": "Tenemos esta. ¿Qué talla usa?",
+      "fi": "Meillä on tämä. Mitä kokoa käytätte?"
+    },
+    {
+      "es": "La mediana. ¿Me la puedo probar?",
+      "fi": "Mediumia. Voinko sovittaa sitä?",
+      "gap": "probar",
+      "start": 25
+    },
+    {
+      "es": "Claro. Los probadores están al fondo.",
+      "fi": "Totta kai. Sovituskopit ovat perällä."
+    },
+    {
+      "es": "Me queda pequeña. ¿La tiene en una talla más grande?",
+      "fi": "Se on minulle pieni. Onko teillä isompaa kokoa?",
+      "gap": "grande",
+      "start": 45
+    },
+    {
+      "es": "Sí, un momento. Aquí tiene.",
+      "fi": "Kyllä, hetkinen. Olkaa hyvä."
+    },
+    {
+      "es": "Esta me queda bien. ¿Cuánto cuesta?",
+      "fi": "Tämä sopii minulle hyvin. Paljonko se maksaa?",
+      "gap": "bien",
+      "start": 14
+    },
+    {
+      "es": "Cuarenta euros. Está rebajada.",
+      "fi": "Neljäkymmentä euroa. Se on alennuksessa."
+    },
+    {
+      "es": "Perfecto, me la llevo.",
+      "fi": "Hienoa, otan sen.",
+      "gap": "llevo",
+      "start": 16,
+      "also": [
+        "quedo"
+      ]
+    }
+  ]
+}

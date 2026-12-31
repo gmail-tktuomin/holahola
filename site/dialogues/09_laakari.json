@@ -1,0 +1,62 @@
+{
+  "title": "Lääkärissä",
+  "subtitle": "Vatsakipu ja resepti",
+  "icon": "🩺",
+  "person": "Lääkäri",
+  "lines": [
+    {
+      "es": "Buenos días. ¿Qué le pasa?",
+      "fi": "Hyvää huomenta. Mikä teitä vaivaa?"
+    },
+    {
+      "es": "No me encuentro bien. Me duele el estómago.",
+      "fi": "En voi hyvin. Vatsaani sattuu.",
+      "gap": "duele",
+      "start": 25
+    },
+    {
+      "es": "¿Desde cuándo?",
+      "fi": "Mistä lähtien?"
+    },
+    {
+      "es": "Desde ayer por la noche.",
+      "fi": "Eilisillasta lähtien.",
+      "gap": "ayer",
+      "start": 6
+    },
+    {
+      "es": "¿Ha vomitado o tiene fiebre?",
+      "fi": "Oletteko oksentanut, tai onko teillä kuumetta?"
+    },
+    {
+      "es": "No tengo fiebre, pero he vomitado dos veces.",
+      "fi": "Minulla ei ole kuumetta, mutta olen oksentanut kaksi kertaa.",
+      "gap": "vomitado",
+      "start": 25
+    },
+    {
+      "es": "¿Es alérgica a algún medicamento?",
+      "fi": "Oletteko allerginen jollekin lääkkeelle?"
+    },
+    {
+      "es": "Sí, a la penicilina.",
+      "fi": "Kyllä, penisilliinille.",
+      "gap": "penicilina",
+      "start": 9
+    },
+    {
+      "es": "Beba mucha agua y descanse. Le doy una receta.",
+      "fi": "Juokaa paljon vettä ja levätkää. Annan teille reseptin."
+    },
+    {
+      "es": "Gracias, doctora. ¿Cuándo tengo que volver?",
+      "fi": "Kiitos, tohtori. Milloin minun täytyy tulla uudestaan?",
+      "gap": "volver",
+      "start": 36
+    },
+    {
+      "es": "Si no mejora, vuelva el viernes.",
+      "fi": "Jos olo ei parane, tulkaa uudestaan perjantaina."
+    }
+  ]
+}

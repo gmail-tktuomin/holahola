@@ -1,0 +1,67 @@
+{
+  "title": "Tien kysyminen",
+  "subtitle": "Miten pääsen museolle?",
+  "icon": "🗺️",
+  "person": "Ohikulkija",
+  "lines": [
+    {
+      "es": "Perdón, ¿cómo llego al museo?",
+      "fi": "Anteeksi, miten pääsen museolle?",
+      "gap": "cómo",
+      "start": 9
+    },
+    {
+      "es": "Es fácil. Siga todo recto hasta la plaza.",
+      "fi": "Se on helppoa. Jatkakaa suoraan aukiolle asti."
+    },
+    {
+      "es": "¿Y después?",
+      "fi": "Entä sitten?",
+      "gap": "después",
+      "start": 3,
+      "also": [
+        "luego"
+      ]
+    },
+    {
+      "es": "Gire a la izquierda. El museo está al lado de la iglesia.",
+      "fi": "Kääntykää vasemmalle. Museo on kirkon vieressä."
+    },
+    {
+      "es": "¿Está lejos?",
+      "fi": "Onko se kaukana?",
+      "gap": "lejos",
+      "start": 6
+    },
+    {
+      "es": "No, a diez minutos a pie.",
+      "fi": "Ei, kymmenen minuutin kävelymatkan päässä."
+    },
+    {
+      "es": "¿Puede repetir, por favor? No hablo bien español.",
+      "fi": "Voitteko toistaa? En puhu hyvin espanjaa.",
+      "gap": "repetir",
+      "start": 7,
+      "also": [
+        "repetirlo"
+      ]
+    },
+    {
+      "es": "Todo recto y, en la plaza, a la izquierda.",
+      "fi": "Suoraan ja aukiolla vasemmalle."
+    },
+    {
+      "es": "Ahora lo entiendo. ¡Muchas gracias!",
+      "fi": "Nyt ymmärrän. Paljon kiitoksia!",
+      "gap": "entiendo",
+      "start": 9,
+      "also": [
+        "comprendo"
+      ]
+    },
+    {
+      "es": "De nada. ¡Buen día!",
+      "fi": "Ei kestä. Hyvää päivänjatkoa!"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Poliisiasemalla",
+  "subtitle": "Varastettu lompakko",
+  "icon": "🚓",
+  "person": "Poliisi",
+  "lines": [
+    {
+      "es": "Buenas tardes. ¿Qué ha pasado?",
+      "fi": "Hyvää päivää. Mitä on tapahtunut?"
+    },
+    {
+      "es": "Me han robado la cartera.",
+      "fi": "Lompakkoni on varastettu.",
+      "gap": "robado",
+      "start": 7
+    },
+    {
+      "es": "¿Dónde ha sido?",
+      "fi": "Missä se tapahtui?"
+    },
+    {
+      "es": "En el metro, hace una hora.",
+      "fi": "Metrossa, tunti sitten.",
+      "gap": "hace",
+      "start": 13
+    },
+    {
+      "es": "¿Qué llevaba en la cartera?",
+      "fi": "Mitä lompakossa oli?"
+    },
+    {
+      "es": "Dinero, dos tarjetas y el carné de conducir.",
+      "fi": "Rahaa, kaksi korttia ja ajokortti.",
+      "gap": "conducir",
+      "start": 35
+    },
+    {
+      "es": "Primero tiene que bloquear las tarjetas.",
+      "fi": "Ensin teidän täytyy sulkea kortit."
+    },
+    {
+      "es": "Ya las he bloqueado. Quisiera poner una denuncia.",
+      "fi": "Olen jo sulkenut ne. Haluaisin tehdä rikosilmoituksen.",
+      "gap": "poner",
+      "start": 30,
+      "also": [
+        "presentar",
+        "hacer"
+      ]
+    },
+    {
+      "es": "Rellene este formulario y firme aquí, por favor.",
+      "fi": "Täyttäkää tämä lomake ja allekirjoittakaa tähän."
+    },
+    {
+      "es": "¿Me puede dar una copia?",
+      "fi": "Voitteko antaa minulle kopion?",
+      "gap": "copia",
+      "start": 18
+    },
+    {
+      "es": "Por supuesto.",
+      "fi": "Totta kai."
+    }
+  ]
+}

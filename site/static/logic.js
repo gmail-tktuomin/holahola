@@ -43,6 +43,7 @@ const Logic = (() => {
         const changed = [];
         if (typed.length >= target.length) changed.push(typed[start]);
         if (typed.length <= target.length) changed.push(target[start]);
+        if (changed.length === 2 && changed.includes('b') && changed.includes('v')) return true; // same sound
         if (changed.some(c => VOWELS.has(c))) {
             return target.length >= 7 && typed.endsWith(target.slice(-4));
         }

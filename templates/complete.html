@@ -5,9 +5,9 @@
 {% set missed = answers | selectattr('result', 'equalto', 'wrong') | list | length %}
 <div class="narrow">
     <div class="result">
-        {{ tile(tile_index, True, '' if practice else 'paint') }}
+        {{ tile(tile_index, done, '' if practice else 'paint') }}
         <div>
-            <h1>{% if practice %}Virheet kerrattu{% else %}Laatta maalattu{% endif %}</h1>
+            <h1>{% if short %}Kierros valmis{% elif practice %}Virheet kerrattu{% else %}Laatta maalattu{% endif %}</h1>
             <p class="big">{{ score }}/{{ total }}</p>
             <p>{{ topic.title }}.
                 {% if missed %}Kertaa vielä virheet, niin aihe jää muistiin.{% else %}Kaikki oikein.{% endif %}
@@ -18,7 +18,12 @@
                 {% endif %}
                 <a class="btn{% if missed %} ghost{% endif %}" href="{{ url_for('index') }}">Kaikki kyselyt</a>
                 <a class="btn ghost" href="{{ url_for('topic_lesson', topic_id=topic.id) }}">Kertaa kielioppi</a>
+                {% if short %}
+                <a class="btn ghost" href="{{ url_for('start_topic', topic_id=topic.id, restart=1, short=1) }}">Uusi lyhyt kierros</a>
+                <a class="btn ghost" href="{{ url_for('start_topic', topic_id=topic.id) }}">Koko kysely</a>
+                {% else %}
                 <a class="btn ghost" href="{{ url_for('start_topic', topic_id=topic.id, restart=1) }}">Aloita alusta</a>
+                {% endif %}
             </div>
         </div>
     </div>

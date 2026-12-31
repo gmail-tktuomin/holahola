@@ -7,9 +7,10 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 **Kokeile heti: [holahola.topi-tuominen.workers.dev](https://holahola.topi-tuominen.workers.dev/)**. Edistymisesi tallentuu vain omaan selaimeesi.
 
 - **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
+- **Keskustelut:** 10 matkailutilannetta, kuten ravintola, hotelli ja lääkäri. Täydennät omat repliikkisi
 - **Kertomukset:** Barcelonan-matka neljässä osassa, yksi kullekin tasolle, suomennoksineen ja äänineen
-- **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi
-- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin
+- **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi. Lyhyellä kierroksella on kuusi kysymystä
+- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin. Yleisimmillä sanoilla on esimerkkilause
 - **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä
 - **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset. Voit valita sivun alareunasta HolaHolan oman tai laitteesi espanjankielisen äänen
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
@@ -49,9 +50,11 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
 - **Daily review**: missed questions and words come back after 1, 3 and 7 days
+- **Conversations**: 10 travel situations where the learner fills in their own lines (`site/dialogues/`)
+- **Short rounds**: six random questions of a topic. They do not change the saved result or lose an unfinished quiz
 - **Stories**: a trip to Barcelona in four parts, one for each level, with audio and Finnish translations (`site/stories/`)
 - **Pronunciation**: listen to words, examples and right answers with a recorded voice or the Spanish voice of your device
-- **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 1000 words and phrases in 38 themed decks, including eight for travel situations
+- **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 1000 words and phrases in 38 themed decks, including eight for travel situations. The 225 most common words have an example sentence
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
 - Instant feedback with a Finnish explanation; missed letters are underlined
@@ -251,7 +254,7 @@ Each deck is a JSON file in `site/vocabulary/`. Add to the `words` array:
 { "fi": "koira", "es": "el perro" }
 ```
 
-After adding a topic, deck or story, or changing a title, level or the number of questions or words, update the list for the browser version:
+After adding a topic, deck, story or dialogue, or changing a title, level or the number of questions or words, update the list for the browser version:
 
 ```bash
 .venv/bin/python update_index.py
@@ -273,10 +276,10 @@ Until then the app reads a missing text with the voice of the device.
 | `tiles.py` | SVG tiles for the topics |
 | `templates/` | HTML templates of the Python version |
 | `site/` | Browser version, published as it is |
-| `site/questions/`, `site/vocabulary/`, `site/stories/` | Learning content of both versions |
+| `site/questions/`, `site/vocabulary/`, `site/stories/`, `site/dialogues/` | Learning content of both versions |
 | `site/static/` | Stylesheet and scripts; `app.js` and `logic.js` are for the browser version only |
 | `site/static/audio/` | Recordings, written by `make_audio.py`. The file name is a hash of the text |
-| `site/content.json` | List of topics, decks and stories, written by `update_index.py` |
+| `site/content.json` | List of topics, decks, stories and dialogues, written by `update_index.py` |
 | `wrangler.jsonc` | Cloudflare settings |
 | `tests/` | Automated tests |
 | `design/ui-proposal.html` | Clickable proposal the UI is based on |

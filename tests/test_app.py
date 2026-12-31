@@ -29,6 +29,7 @@ class GradingTest(unittest.TestCase):
 
     def test_typos_do_not_cost_a_point(self):
         self.check('trabajamos', {'trabjamos': 'typo', 'trabajammos': 'typo', 'trabajamso': 'typo'})
+        self.check('reserva', {'reserba': 'typo', 'reserla': 'wrong'})
         self.check('no hay ningún restaurante por aquí que esté abierto', {
             'no hay ningun restuarante por aqui que este abierto': 'typo',
             'no hay ningún restarante por aquí qeu esté abierto': 'typo',
@@ -108,7 +109,7 @@ class AppTestCase(unittest.TestCase):
 
 class PageTest(AppTestCase):
     def test_all_pages_open(self):
-        for url in ('/', '/grammar', '/flashcards', '/review'):
+        for url in ('/', '/grammar', '/flashcards', '/review', '/dialogue'):
             self.page(url)
         for topic in holahola.list_topics():
             self.assertIn('Aloitetaanko kysely?', self.page(f"/grammar/{topic['id']}"))
@@ -116,9 +117,11 @@ class PageTest(AppTestCase):
             self.page(f"/flashcards/{deck['id']}")
         for story in holahola.list_stories():
             self.assertIn(story['title'], self.page(f"/story/{story['id']}"))
+        for dialogue in holahola.list_dialogues():
+            self.assertIn(dialogue['title'], self.page(f"/dialogue/{dialogue['id']}"))
 
     def test_unknown_ids_give_404(self):
-        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x', '/story/x'):
+        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x', '/story/x', '/dialogue/x'):
             self.page(url, status=404)
 
 
@@ -150,6 +153,53 @@ class QuizTest(AppTestCase):
         self.client.post('/topic/07_por_para/retry')
         self.assertEqual(sorted(self.quiz_state()['only']), [2, 5])
         self.assertEqual(len(self.schedule()), 2)
+
+    def answer(self, topic_id, count, answer='xx'):
+        for _ in range(count):
+            idx = self.quiz_state()['index']
+            self.client.post(f'/quiz/{topic_id}', data={'idx': idx, 'answer': answer})
+            self.client.get(f'/next/{topic_id}')
+
+    def test_short_round_asks_a_few_questions_and_keeps_the_result(self):
+        self.play('07_por_para')
+        self.page('/topic/07_por_para/start?short=1')
+        state = self.quiz_state()
+        self.assertEqual(len(set(state['only'])), holahola.SHORT_ROUND)
+        self.answer('07_por_para', holahola.SHORT_ROUND)
+        html = self.page('/complete/07_por_para')
+        self.assertIn('Kierros valmis', html)
+        self.assertIn(f'0/{holahola.SHORT_ROUND}', html)
+        self.assertEqual(holahola.load_progress()['07_por_para']['score'], 25)
+        self.assertEqual(len(self.schedule()), holahola.SHORT_ROUND)
+        self.client.post('/topic/07_por_para/retry')
+        self.assertTrue(self.quiz_state()['short'])
+
+    def test_short_round_does_not_lose_the_unfinished_quiz(self):
+        self.page('/topic/07_por_para/start')
+        self.answer('07_por_para', 3)
+        before = self.quiz_state()
+        for topic_id in ('08_ser_estar', '07_por_para'):
+            topic_id = next(t['id'] for t in holahola.list_topics() if t['id'].startswith(topic_id[:2]))
+            self.page(f'/topic/{topic_id}/start?short=1')
+            self.answer(topic_id, 2)
+            position = self.quiz_state()['index']
+            self.page(f'/topic/{topic_id}/start?short=1')  # continues the round
+            self.assertEqual(self.quiz_state()['index'], position)
+        self.assertIn('Jatka kyselyä', self.page('/'))
+        self.page('/topic/07_por_para/start')
+        self.assertEqual(self.quiz_state(), before)
+
+    def test_quiz_and_short_round_fit_in_the_cookie(self):
+        # Browsers drop cookies over 4 KB, which would lose both.
+        for topic in holahola.list_topics():
+            with self.subTest(topic=topic['id']), self.client.session_transaction() as session:
+                questions = holahola.load_topic(topic['id'])['questions']
+                answers = [holahola.best_answer(q, '') for q in questions]
+                full = {**holahola.new_quiz(topic['id']), 'answers': answers}
+                longest = sorted(answers, key=len)[-holahola.SHORT_ROUND:]
+                session['quiz'] = {**holahola.new_quiz(topic['id'], short=True, paused=full,
+                                                       only=list(range(holahola.SHORT_ROUND))), 'answers': longest}
+            self.assertLess(len(self.client.get_cookie('session').value), 4000)
 
     def test_best_score_is_kept(self):
         self.play('07_por_para')

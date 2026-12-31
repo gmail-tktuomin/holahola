@@ -1,0 +1,61 @@
+{
+  "title": "Hotellissa",
+  "subtitle": "Sisäänkirjautuminen",
+  "icon": "🏨",
+  "person": "Vastaanottovirkailija",
+  "lines": [
+    {
+      "es": "Buenas tardes, bienvenidos.",
+      "fi": "Hyvää päivää, tervetuloa."
+    },
+    {
+      "es": "Hola, tenemos una habitación doble para dos noches.",
+      "fi": "Hei, meillä on kahden hengen huone kahdeksi yöksi.",
+      "gap": "doble",
+      "start": 29
+    },
+    {
+      "es": "¿Me dejan los pasaportes, por favor?",
+      "fi": "Saisinko passinne?"
+    },
+    {
+      "es": "Aquí tiene. ¿Está incluido el desayuno?",
+      "fi": "Olkaa hyvä. Sisältyykö aamiainen hintaan?",
+      "gap": "desayuno",
+      "start": 30
+    },
+    {
+      "es": "Sí, de siete a diez, en la planta baja.",
+      "fi": "Kyllä, seitsemästä kymmeneen pohjakerroksessa."
+    },
+    {
+      "es": "¿Cuál es la contraseña del wifi?",
+      "fi": "Mikä on wifin salasana?",
+      "gap": "contraseña",
+      "start": 12,
+      "also": [
+        "clave"
+      ]
+    },
+    {
+      "es": "Está en la tarjeta de la habitación. ¿Algo más?",
+      "fi": "Se on avainkortissa. Vielä jotain muuta?"
+    },
+    {
+      "es": "Sí, el último día queremos dejar las maletas aquí.",
+      "fi": "Kyllä, viimeisenä päivänä haluamme jättää matkalaukut tänne.",
+      "gap": "dejar",
+      "start": 27
+    },
+    {
+      "es": "Sin problema. El ascensor está a la derecha.",
+      "fi": "Ei ongelmaa. Hissi on oikealla."
+    },
+    {
+      "es": "Muchas gracias. Hasta luego.",
+      "fi": "Paljon kiitoksia. Näkemiin.",
+      "gap": "gracias",
+      "start": 7
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Juna-asemalla",
+  "subtitle": "Lippu, aikataulu ja laituri",
+  "icon": "🚆",
+  "person": "Lipunmyyjä",
+  "lines": [
+    {
+      "es": "Buenos días. ¿Adónde va?",
+      "fi": "Hyvää huomenta. Minne olette menossa?"
+    },
+    {
+      "es": "Quería un billete para Tarragona, por favor.",
+      "fi": "Haluaisin lipun Tarragonaan, kiitos.",
+      "gap": "billete",
+      "start": 10
+    },
+    {
+      "es": "¿Solo ida o ida y vuelta?",
+      "fi": "Pelkkä meno vai meno-paluu?"
+    },
+    {
+      "es": "Ida y vuelta. ¿A qué hora sale el próximo tren?",
+      "fi": "Meno-paluu. Mihin aikaan seuraava juna lähtee?",
+      "gap": "vuelta",
+      "start": 6
+    },
+    {
+      "es": "A las diez y cuarto, del andén cinco.",
+      "fi": "Vartin yli kymmenen, laiturilta viisi."
+    },
+    {
+      "es": "¿Hay que cambiar de tren?",
+      "fi": "Pitääkö vaihtaa junaa?",
+      "gap": "cambiar",
+      "start": 9
+    },
+    {
+      "es": "No, es directo. Tarda una hora, más o menos.",
+      "fi": "Ei, se on suora. Matka kestää suunnilleen tunnin."
+    },
+    {
+      "es": "¿Y a qué hora sale el último tren de vuelta?",
+      "fi": "Entä mihin aikaan viimeinen paluujuna lähtee?",
+      "gap": "último",
+      "start": 22
+    },
+    {
+      "es": "A las nueve y media de la noche.",
+      "fi": "Puoli kymmeneltä illalla."
+    },
+    {
+      "es": "Perfecto. ¿Dónde está el andén cinco?",
+      "fi": "Hienoa. Missä laituri viisi on?",
+      "gap": "Dónde",
+      "start": 11
+    },
+    {
+      "es": "Allí, a la izquierda. ¡Buen viaje!",
+      "fi": "Tuolla vasemmalla. Hyvää matkaa!"
+    }
+  ]
+}

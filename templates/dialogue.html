@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}{{ dialogue.title }} — Keskustelu{% endblock %}
+{% block content %}
+<div class="narrow">
+    <h1>{{ dialogue.title }}</h1>
+    <p class="muted story-info">{{ dialogue.subtitle }}</p>
+    <div id="dialogue" role="log" data-list="{{ url_for('dialogues') }}"
+         data-next="{{ url_for('dialogue', dialogue_id=following.id) if following else '' }}"></div>
+    <template id="speaker">{% include '_speaker.svg' %}</template>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='logic.js') }}"></script>
+<script src="{{ url_for('static', filename='dialogue.js') }}"></script>
+<script>startDialogue({{ dialogue | tojson }});</script>
+{% endblock %}

@@ -82,5 +82,31 @@ class StoryTest(unittest.TestCase):
                 self.assertTrue(all(p['es'] and p['fi'] for p in story['paragraphs'] + story['words']))
 
 
+class DialogueTest(unittest.TestCase):
+    def test_the_missing_words_fit_the_lines(self):
+        for item in holahola.list_dialogues():
+            dialogue = holahola.load_dialogue(item['id'])
+            mine = [line for line in dialogue['lines'] if 'gap' in line]
+            self.assertGreaterEqual(len(mine), 4, item['id'])
+            self.assertGreaterEqual(len(dialogue['lines']) - len(mine), 4, item['id'])
+            for line in dialogue['lines']:
+                with self.subTest(dialogue=item['id'], line=line['es']):
+                    self.assertTrue(line['es'] and line['fi'])
+                    if 'gap' in line:
+                        start = line['start']
+                        self.assertEqual(line['es'][start:start + len(line['gap'])], line['gap'])
+
+
+class ExampleTest(unittest.TestCase):
+    def test_a_deck_has_an_example_for_every_word_or_for_none(self):
+        count = 0
+        for item in holahola.list_decks():
+            examples = [w['example'] for w in holahola.load_deck(item['id'])['words'] if 'example' in w]
+            self.assertIn(len(examples), (0, item['total']), item['id'])
+            self.assertTrue(all(e['es'] and e['fi'] for e in examples))
+            count += len(examples)
+        self.assertGreaterEqual(count, 200)
+
+
 if __name__ == '__main__':
     unittest.main()

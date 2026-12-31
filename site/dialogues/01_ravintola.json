@@ -1,0 +1,61 @@
+{
+  "title": "Ravintolassa",
+  "subtitle": "Varaus, tilaus ja lasku",
+  "icon": "🍽️",
+  "person": "Tarjoilija",
+  "lines": [
+    {
+      "es": "Buenas noches. ¿Tienen reserva?",
+      "fi": "Hyvää iltaa. Onko teillä varaus?"
+    },
+    {
+      "es": "Sí, tengo una reserva a nombre de Aino.",
+      "fi": "Kyllä, minulla on varaus nimellä Aino.",
+      "gap": "reserva",
+      "start": 14
+    },
+    {
+      "es": "Perfecto. Aquí tienen la carta. ¿Qué quieren beber?",
+      "fi": "Hienoa. Tässä on ruokalista. Mitä haluatte juoda?"
+    },
+    {
+      "es": "Una botella de agua sin gas y dos copas de vino tinto, por favor.",
+      "fi": "Pullo hiilihapotonta vettä ja kaksi lasia punaviiniä, kiitos.",
+      "gap": "sin",
+      "start": 20
+    },
+    {
+      "es": "Muy bien. ¿Y para comer?",
+      "fi": "Hyvä. Entä syötäväksi?"
+    },
+    {
+      "es": "¿Qué nos recomienda?",
+      "fi": "Mitä suosittelette meille?",
+      "gap": "recomienda",
+      "start": 9
+    },
+    {
+      "es": "El pescado del día está muy rico. Viene con patatas y ensalada.",
+      "fi": "Päivän kala on oikein hyvää. Sen kanssa tulee perunoita ja salaattia."
+    },
+    {
+      "es": "Entonces, pescado para dos. Soy alérgica a los frutos secos.",
+      "fi": "Sitten kalaa kahdelle. Olen allerginen pähkinöille.",
+      "gap": "alérgica",
+      "start": 32,
+      "also": [
+        "alérgico"
+      ]
+    },
+    {
+      "es": "No se preocupe, este plato no lleva frutos secos.",
+      "fi": "Ei hätää, tässä ruoassa ei ole pähkinöitä."
+    },
+    {
+      "es": "Estaba todo muy rico. La cuenta, por favor.",
+      "fi": "Kaikki oli todella hyvää. Saisimmeko laskun?",
+      "gap": "cuenta",
+      "start": 25
+    }
+  ]
+}

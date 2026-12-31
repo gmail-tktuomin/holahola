@@ -11,6 +11,7 @@
                 {% else %}Seuraava aiheesi, {{ next_topic.total }} kysymystä.{% endif %}</p>
             <div class="acts">
                 <a class="btn sun" href="{{ url_for('start_topic', topic_id=next_topic.id) }}">{% if running %}Jatka kyselyä{% else %}Aloita kysely{% endif %}</a>
+                <a class="btn outline" href="{{ url_for('start_topic', topic_id=next_topic.id, short=1) }}">Lyhyt kierros</a>
                 <a class="btn outline" href="{{ url_for('topic_lesson', topic_id=next_topic.id) }}">Lue kielioppi</a>
             </div>
             <small>{{ topics | selectattr('done') | list | length }}/{{ topics | length }} laattaa maalattu</small>
@@ -35,6 +36,7 @@
     </div>
     {% if due %}<a class="btn" href="{{ url_for('review') }}">Aloita kertaus</a>{% endif %}
 </section>
+{% include '_dialogues_link.html' %}
 {% for level in topics | map(attribute='level') | unique %}
 {% set group = topics | selectattr('level', 'equalto', level) | list %}
 <section class="level">
@@ -50,6 +52,7 @@
                 <h3><a class="row-link" href="{{ url_for('start_topic', topic_id=t.id) }}">{{ t.title }}</a></h3>
                 <small>{{ t.subtitle }}</small>
                 <a class="side-link" href="{{ url_for('topic_lesson', topic_id=t.id) }}" aria-label="Kielioppi: {{ t.title }}">Kielioppi</a>
+                <a class="side-link" href="{{ url_for('start_topic', topic_id=t.id, short=1) }}" aria-label="Lyhyt kierros: {{ t.title }}">Lyhyt kierros</a>
             </span>
             <b>{% if t.completed %}{{ t.score }}/{{ t.total }}{% else %}{{ t.total }} kys.{% endif %}</b>
         </div>

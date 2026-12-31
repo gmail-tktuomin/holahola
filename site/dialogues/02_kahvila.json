@@ -1,0 +1,62 @@
+{
+  "title": "Kahvilassa",
+  "subtitle": "Aamiainen tiskiltä",
+  "icon": "☕",
+  "person": "Tarjoilija",
+  "lines": [
+    {
+      "es": "Hola, buenos días. ¿Qué le pongo?",
+      "fi": "Hei, hyvää huomenta. Mitä teille saisi olla?"
+    },
+    {
+      "es": "Un café con leche, por favor.",
+      "fi": "Maitokahvi, kiitos.",
+      "gap": "leche",
+      "start": 12
+    },
+    {
+      "es": "¿Algo de comer?",
+      "fi": "Jotain syötävää?"
+    },
+    {
+      "es": "Sí, una tostada con tomate y aceite.",
+      "fi": "Kyllä, paahtoleipä tomaatilla ja öljyllä.",
+      "gap": "tomate",
+      "start": 20
+    },
+    {
+      "es": "¿Para tomar aquí o para llevar?",
+      "fi": "Syöttekö täällä vai otatteko mukaan?"
+    },
+    {
+      "es": "Para tomar aquí.",
+      "fi": "Syön täällä.",
+      "gap": "aquí",
+      "start": 11
+    },
+    {
+      "es": "Muy bien. Siéntese, ahora se lo llevo.",
+      "fi": "Hyvä. Istukaa, tuon sen kohta."
+    },
+    {
+      "es": "Gracias. ¿Cuánto es?",
+      "fi": "Kiitos. Paljonko se tekee?",
+      "gap": "Cuánto",
+      "start": 10
+    },
+    {
+      "es": "Son cuatro euros con cincuenta.",
+      "fi": "Neljä euroa viisikymmentä senttiä."
+    },
+    {
+      "es": "¿Puedo pagar con tarjeta?",
+      "fi": "Voinko maksaa kortilla?",
+      "gap": "tarjeta",
+      "start": 17
+    },
+    {
+      "es": "Sí, claro.",
+      "fi": "Totta kai."
+    }
+  ]
+}

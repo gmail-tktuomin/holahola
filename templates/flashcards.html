@@ -3,7 +3,8 @@
 {% block content %}
 <h1>Sanakortit</h1>
 <p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
-<div class="rows">
+{% include '_dialogues_link.html' %}
+<div class="rows" style="margin-top: 24px;">
     {% for deck in decks %}
     <a class="row" href="{{ url_for('flashcard_study', deck_id=deck.id) }}">
         <span class="deck-icon" aria-hidden="true">{{ deck.icon }}</span>

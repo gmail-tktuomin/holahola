@@ -454,5 +454,67 @@
    "subtitle": "Ihmistorneja, kauppahalli ja viimeinen kahvi",
    "level": "B2"
   }
+ ],
+ "dialogues": [
+  {
+   "id": "01_ravintola",
+   "title": "Ravintolassa",
+   "subtitle": "Varaus, tilaus ja lasku",
+   "icon": "🍽️"
+  },
+  {
+   "id": "02_kahvila",
+   "title": "Kahvilassa",
+   "subtitle": "Aamiainen tiskiltä",
+   "icon": "☕"
+  },
+  {
+   "id": "03_vaatekauppa",
+   "title": "Vaatekaupassa",
+   "subtitle": "Sovitus ja oikea koko",
+   "icon": "🧥"
+  },
+  {
+   "id": "04_apteekki",
+   "title": "Apteekissa",
+   "subtitle": "Päänsärky ja kuume",
+   "icon": "💊"
+  },
+  {
+   "id": "05_hotelli",
+   "title": "Hotellissa",
+   "subtitle": "Sisäänkirjautuminen",
+   "icon": "🏨"
+  },
+  {
+   "id": "06_juna_asema",
+   "title": "Juna-asemalla",
+   "subtitle": "Lippu, aikataulu ja laituri",
+   "icon": "🚆"
+  },
+  {
+   "id": "07_tien_kysyminen",
+   "title": "Tien kysyminen",
+   "subtitle": "Miten pääsen museolle?",
+   "icon": "🗺️"
+  },
+  {
+   "id": "08_museo",
+   "title": "Museossa",
+   "subtitle": "Liput ja opastettu kierros",
+   "icon": "🖼️"
+  },
+  {
+   "id": "09_laakari",
+   "title": "Lääkärissä",
+   "subtitle": "Vatsakipu ja resepti",
+   "icon": "🩺"
+  },
+  {
+   "id": "10_poliisi",
+   "title": "Poliisiasemalla",
+   "subtitle": "Varastettu lompakko",
+   "icon": "🚓"
+  }
  ]
 }

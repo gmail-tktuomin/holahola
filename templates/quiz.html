@@ -4,7 +4,7 @@
 {% block content %}
 <div class="narrow">
     <div class="top">
-        <span>{{ topic.title }}</span>
+        <span>{{ topic.title }}{% if short %}, lyhyt kierros{% endif %}</span>
         <span>{{ idx + 1 }}/{{ total }}</span>
     </div>
     <div class="steps" aria-hidden="true">
@@ -17,7 +17,7 @@
     {% include '_question.html' %}
     <p class="quiz-links">
         <a href="{{ url_for('topic_lesson', topic_id=topic.id) }}">Katso kielioppi</a>
-        {% if idx %}<a href="{{ url_for('start_topic', topic_id=topic.id, restart=1) }}">Aloita alusta</a>{% endif %}
+        {% if idx %}<a href="{{ url_for('start_topic', topic_id=topic.id, restart=1, short=1 if short else none) }}">{{ 'Uudet kysymykset' if short else 'Aloita alusta' }}</a>{% endif %}
     </p>
 </div>
 {% endblock %}

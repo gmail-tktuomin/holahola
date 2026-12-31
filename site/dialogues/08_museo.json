@@ -1,0 +1,66 @@
+{
+  "title": "Museossa",
+  "subtitle": "Liput ja opastettu kierros",
+  "icon": "🖼️",
+  "person": "Lipunmyyjä",
+  "lines": [
+    {
+      "es": "Hola, buenos días.",
+      "fi": "Hei, hyvää huomenta."
+    },
+    {
+      "es": "Dos entradas, por favor.",
+      "fi": "Kaksi lippua, kiitos.",
+      "gap": "entradas",
+      "start": 4
+    },
+    {
+      "es": "¿Son estudiantes?",
+      "fi": "Oletteko opiskelijoita?"
+    },
+    {
+      "es": "Yo no, pero mi amiga es estudiante.",
+      "fi": "Minä en, mutta ystäväni on opiskelija.",
+      "gap": "es",
+      "start": 21
+    },
+    {
+      "es": "Entonces son dieciocho euros en total.",
+      "fi": "Siinä tapauksessa yhteensä kahdeksantoista euroa."
+    },
+    {
+      "es": "¿Hay visitas guiadas en inglés?",
+      "fi": "Onko teillä opastettuja kierroksia englanniksi?",
+      "gap": "visitas",
+      "start": 5
+    },
+    {
+      "es": "Sí, la próxima empieza a las once.",
+      "fi": "Kyllä, seuraava alkaa yhdeltätoista."
+    },
+    {
+      "es": "Muy bien. ¿Se pueden hacer fotos?",
+      "fi": "Hyvä. Saako täällä ottaa kuvia?",
+      "gap": "hacer",
+      "start": 21,
+      "also": [
+        "sacar",
+        "tomar"
+      ]
+    },
+    {
+      "es": "Sí, pero sin flash.",
+      "fi": "Kyllä, mutta ilman salamaa."
+    },
+    {
+      "es": "¿A qué hora cierra el museo?",
+      "fi": "Mihin aikaan museo menee kiinni?",
+      "gap": "cierra",
+      "start": 12
+    },
+    {
+      "es": "A las ocho. ¡Que disfruten de la visita!",
+      "fi": "Kahdeksalta. Mukavaa museokäyntiä!"
+    }
+  ]
+}

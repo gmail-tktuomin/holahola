@@ -1,0 +1,61 @@
+{
+  "title": "Apteekissa",
+  "subtitle": "Päänsärky ja kuume",
+  "icon": "💊",
+  "person": "Farmaseutti",
+  "lines": [
+    {
+      "es": "Buenas tardes. ¿Qué necesita?",
+      "fi": "Hyvää päivää. Mitä tarvitsette?"
+    },
+    {
+      "es": "¿Tiene algo para el dolor de cabeza?",
+      "fi": "Onko teillä jotain päänsärkyyn?",
+      "gap": "dolor",
+      "start": 20
+    },
+    {
+      "es": "Sí. ¿Tiene alergia a algún medicamento?",
+      "fi": "Kyllä. Oletteko allerginen jollekin lääkkeelle?"
+    },
+    {
+      "es": "No, pero también tengo fiebre.",
+      "fi": "En, mutta minulla on myös kuumetta.",
+      "gap": "tengo",
+      "start": 17
+    },
+    {
+      "es": "Entonces tome estas pastillas.",
+      "fi": "Ottakaa sitten näitä tabletteja."
+    },
+    {
+      "es": "¿Cuántas veces al día?",
+      "fi": "Kuinka monta kertaa päivässä?",
+      "gap": "veces",
+      "start": 9
+    },
+    {
+      "es": "Tres veces al día, después de las comidas.",
+      "fi": "Kolme kertaa päivässä, ruoan jälkeen."
+    },
+    {
+      "es": "¿Necesito receta?",
+      "fi": "Tarvitsenko reseptin?",
+      "gap": "receta",
+      "start": 10,
+      "also": [
+        "una receta"
+      ]
+    },
+    {
+      "es": "No, no hace falta. Si no se encuentra mejor en tres días, vaya al médico.",
+      "fi": "Ette tarvitse. Jos ette voi paremmin kolmen päivän päästä, menkää lääkäriin."
+    },
+    {
+      "es": "De acuerdo. Deme también unas tiritas, por favor.",
+      "fi": "Selvä. Antakaa myös laastareita, kiitos.",
+      "gap": "tiritas",
+      "start": 30
+    }
+  ]
+}

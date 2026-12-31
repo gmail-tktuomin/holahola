@@ -11,7 +11,9 @@
     };
     const SPEAKER = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
 
-    let content;        // site/content.json: lists of topics and decks
+    const SHORT_ROUND = 6; // questions; the same number is in app.py
+
+    let content;        // site/content.json: lists of topics, decks, stories and dialogues
     let reviewed = null; // the review question whose feedback is on screen
     let listeners = new AbortController();
     let visit = 0;
@@ -86,10 +88,13 @@
 
     /* Quiz */
 
-    const newQuiz = (topicId, topic, only = null) => {
+    // Practice rounds ask only some questions and do not change the saved result.
+    // A short round keeps the full quiz it interrupted in "paused".
+    const newQuiz = (topicId, topic, { only = null, short = false } = {}) => {
         const order = Logic.shuffle(only ?? topic.questions.map((_, i) => i));
         const quiz = {
-            topic: topicId, order, practice: !!only, index: 0, answers: [],
+            topic: topicId, order, practice: !!only, short,
+            paused: short ? runningQuiz() : null, index: 0, answers: [],
             options: order.map(i => Logic.shuffle(topic.questions[i].options ?? [])),
         };
         saveQuiz(quiz);
@@ -99,8 +104,9 @@
     const quizFits = (quiz, topicId) => quiz?.topic === topicId
         && quiz.order.every(i => i < findTopic(topicId).total);
     const runningQuiz = () => {
-        const quiz = loadQuiz();
-        if (!quiz || quiz.practice || !quiz.answers.length || !findTopic(quiz.topic)) return null;
+        const saved = loadQuiz();
+        const quiz = saved?.practice ? saved.paused : saved;
+        if (!quiz || !quiz.answers.length || !findTopic(quiz.topic)) return null;
         return quizFits(quiz, quiz.topic) && quiz.index < quiz.order.length ? quiz : null;
     };
 
@@ -118,6 +124,11 @@
             <span><small>Kertomus</small><h3 lang="es">${esc(story.title)}</h3><small>${esc(story.subtitle)}</small></span>
             <b>Lue</b>
         </a>`);
+    const DIALOGUES_LINK = `
+        <a class="story-link" href="#/dialogue">
+            <span><h3>Keskustelut</h3><small>Ravintola, hotelli, apteekki ja muita matkan tilanteita</small></span>
+            <b>Harjoittele</b>
+        </a>`;
     const onDay = day => `${day}${day === 'huomenna' ? '.' : ''}`;
 
     const show = ({ title, nav, html, top = '', keepScroll = false }) => {
@@ -203,10 +214,11 @@
         <div class="deck">
             <button class="flip" id="card" type="button">
                 <span><span id="front"></span><small>Käännä kortti</small></span>
-                <span id="back"></span>
+                <span><span id="back"></span><small id="example"></small></span>
             </button>
         </div>
         <button class="say" id="say" type="button">${SPEAKER}Kuuntele</button>
+        <button class="say" id="say-example" type="button">${SPEAKER}Kuuntele esimerkki</button>
         <div class="two">
             <button class="btn ghost" type="button" id="no">En tiennyt</button>
             <button class="btn" type="button" id="yes">Tiesin</button>
@@ -238,6 +250,7 @@
                             : `${esc(next.subtitle)}. ${status}`}</p>
                         <div class="acts">
                             <a class="btn sun" href="#/quiz/${next.id}">${running ? 'Jatka kyselyä' : 'Aloita kysely'}</a>
+                            <a class="btn outline" href="#/round/${next.id}">Lyhyt kierros</a>
                             <a class="btn outline" href="#/grammar/${next.id}">Lue kielioppi</a>
                         </div>
                         <small>${topics.filter(t => t.done).length}/${topics.length} laattaa maalattu</small>
@@ -257,6 +270,7 @@
                     </div>
                     ${due ? '<a class="btn" href="#/review">Aloita kertaus</a>' : ''}
                 </section>
+                ${DIALOGUES_LINK}
                 ${each(levels(topics), ([level, group]) => `
                 <section class="level">
                     <div class="level-head"><h2>${esc(level)}</h2><span>${group.filter(t => t.done).length}/${group.length} valmiina</span></div>
@@ -267,6 +281,7 @@
                                 <h3><a class="row-link" href="#/quiz/${t.id}">${esc(t.title)}</a></h3>
                                 <small>${esc(t.subtitle)}</small>
                                 <a class="side-link" href="#/grammar/${t.id}" aria-label="Kielioppi: ${esc(t.title)}">Kielioppi</a>
+                                <a class="side-link" href="#/round/${t.id}" aria-label="Lyhyt kierros: ${esc(t.title)}">Lyhyt kierros</a>
                             </span>
                             <b>${t.completed ? `${t.score}/${t.total}` : `${t.total} kys.`}</b>
                         </div>`)}
@@ -392,9 +407,43 @@
         };
     };
 
-    const quizPage = async id => {
+    const dialoguesPage = () => () => show({
+        title: 'Keskustelut', nav: 'quiz', html: `
+        <h1>Keskustelut</h1>
+        <p class="muted" style="margin: 8px 0 24px;">Selviä matkan tavallisista tilanteista. Täydennä omat repliikkisi.</p>
+        <div class="rows">${each(content.dialogues, item => `
+            <a class="row" href="#/dialogue/${item.id}">
+                <span class="deck-icon" aria-hidden="true">${item.icon}</span>
+                <span><h3>${esc(item.title)}</h3><small>${esc(item.subtitle)}</small></span>
+                <b></b>
+            </a>`)}
+        </div>`,
+    });
+
+    const dialoguePage = async id => {
+        const dialogue = await fetchJson(`dialogues/${id}.json`);
+        return () => {
+            const following = content.dialogues[content.dialogues.findIndex(d => d.id === id) + 1];
+            show({
+                title: dialogue.title, nav: 'quiz', html: `
+                <div class="narrow">
+                    <h1>${esc(dialogue.title)}</h1>
+                    <p class="muted story-info">${esc(dialogue.subtitle)}</p>
+                    <div id="dialogue" role="log" data-list="#/dialogue" data-next="${following ? `#/dialogue/${following.id}` : ''}"></div>
+                    <template id="speaker">${SPEAKER}</template>
+                </div>`,
+            });
+            startDialogue(dialogue);
+        };
+    };
+
+    const quizPage = async (id, short = false) => {
         const topic = await fetchTopic(id);
-        const start = (only = null) => { newQuiz(id, topic, only); draw(); };
+        const start = (only = null) => {
+            if (short) only ??= Logic.shuffle(topic.questions.map((_, i) => i)).slice(0, SHORT_ROUND);
+            newQuiz(id, topic, { only, short });
+            draw();
+        };
 
         const draw = () => {
             const quiz = loadQuiz();
@@ -409,13 +458,13 @@
             const signal = show({
                 title: topic.title, nav: 'quiz', keepScroll: answered, html: `
                 <div class="narrow">
-                    <div class="top"><span>${esc(topic.title)}</span><span>${index + 1}/${questions.length}</span></div>
+                    <div class="top"><span>${esc(topic.title)}${short ? ', lyhyt kierros' : ''}</span><span>${index + 1}/${questions.length}</span></div>
                     <div class="steps" aria-hidden="true">${each(questions, (_, i) => `<i class="${step(i)}"></i>`)}</div>
                     ${questionForm(question, quiz.options[index], answered ? feedbackFor(question, answers[index]) : null,
                         index + 1 < questions.length ? 'Seuraava' : 'Näytä tulos')}
                     <p class="quiz-links">
                         <a href="#/grammar/${id}">Katso kielioppi</a>
-                        ${index ? '<button type="button" id="restart">Aloita alusta</button>' : ''}
+                        ${index ? `<button type="button" id="restart">${short ? 'Uudet kysymykset' : 'Aloita alusta'}</button>` : ''}
                     </p>
                 </div>`,
             });
@@ -446,7 +495,6 @@
             const missed = quiz.order.filter((_, i) => answers[i].result === 'wrong');
             const score = total - missed.length;
             let best = score;
-            // A practice round of missed questions does not change the saved result.
             if (!quiz.practice) {
                 const progress = loadProgress();
                 best = Math.max(score, Math.min(progress[id]?.score ?? 0, total));
@@ -457,9 +505,9 @@
                 title: topic.title, nav: 'quiz', html: `
                 <div class="narrow">
                     <div class="result">
-                        ${tile(findTopic(id), true, quiz.practice ? '' : 'paint')}
+                        ${tile(findTopic(id), topicsWithProgress().find(t => t.id === id).done, quiz.practice ? '' : 'paint')}
                         <div>
-                            <h1>${quiz.practice ? 'Virheet kerrattu' : 'Laatta maalattu'}</h1>
+                            <h1>${short ? 'Kierros valmis' : quiz.practice ? 'Virheet kerrattu' : 'Laatta maalattu'}</h1>
                             <p class="big">${score}/${total}</p>
                             <p>${esc(topic.title)}. ${missed.length ? 'Kertaa vielä virheet, niin aihe jää muistiin.' : 'Kaikki oikein.'}
                                 ${best > score ? `Paras tuloksesi on ${best}/${total}.` : ''}</p>
@@ -467,7 +515,8 @@
                                 ${missed.length ? '<button class="btn" type="button" id="retry">Harjoittele virheet</button>' : ''}
                                 <a class="btn${missed.length ? ' ghost' : ''}" href="#/">Kaikki kyselyt</a>
                                 <a class="btn ghost" href="#/grammar/${id}">Kertaa kielioppi</a>
-                                <button class="btn ghost" type="button" id="restart">Aloita alusta</button>
+                                <button class="btn ghost" type="button" id="restart">${short ? 'Uusi lyhyt kierros' : 'Aloita alusta'}</button>
+                                ${short ? `<a class="btn ghost" href="#/quiz/${id}">Koko kysely</a>` : ''}
                             </div>
                         </div>
                     </div>
@@ -487,11 +536,14 @@
 
         return () => {
             // Continue an unfinished quiz, otherwise start a new one.
-            const quiz = loadQuiz();
-            if (quizFits(quiz, id) && quiz.index < quiz.order.length) draw();
-            else start();
+            const saved = loadQuiz();
+            const quiz = short === !!saved?.short ? saved : short ? null : saved.paused;
+            if (!quizFits(quiz, id) || quiz.index >= quiz.order.length) return start();
+            saveQuiz(quiz);
+            draw();
         };
     };
+    const roundPage = id => quizPage(id, true);
 
     const reviewPage = async () => {
         const due = await dueItems();
@@ -566,7 +618,8 @@
             title: 'Sanakortit', nav: 'cards', html: `
             <h1>Sanakortit</h1>
             <p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
-            <div class="rows">${each(content.decks, deck => {
+            ${DIALOGUES_LINK}
+            <div class="rows" style="margin-top: 24px;">${each(content.decks, deck => {
                 const known = progress[`flash_${deck.id}`]?.known ?? 0;
                 return `
                 <a class="row" href="#/cards/${deck.id}">
@@ -640,6 +693,10 @@
         if (!page) return homePage;
         if (page === 'grammar') return !id ? grammarPage : findTopic(id) ? lessonPage : missingPage;
         if (page === 'quiz') return findTopic(id) ? quizPage : missingPage;
+        if (page === 'round') return findTopic(id) ? roundPage : missingPage;
+        if (page === 'dialogue') {
+            return !id ? dialoguesPage : content.dialogues.some(d => d.id === id) ? dialoguePage : missingPage;
+        }
         if (page === 'cards') return !id ? decksPage : findDeck(id) ? deckPage : missingPage;
         if (page === 'story') return content.stories.some(s => s.id === id) ? storyPage : missingPage;
         return page === 'review' ? reviewPage : missingPage;

@@ -18,6 +18,8 @@ app.jinja_env.globals['tile'] = tile
 QUESTIONS_DIR = Path('site/questions')
 VOCAB_DIR = Path('site/vocabulary')
 STORIES_DIR = Path('site/stories')
+DIALOGUES_DIR = Path('site/dialogues')
+SHORT_ROUND = 6  # questions; the same number is in site/static/app.js
 PROGRESS_FILE = Path('progress.json')
 
 
@@ -73,6 +75,18 @@ def list_stories():
     return sorted(stories, key=lambda s: LEVEL_ORDER[s['level']])
 
 
+def list_dialogues():
+    dialogues = []
+    for f in sorted(DIALOGUES_DIR.glob('*.json')):
+        data = json.loads(f.read_text(encoding='utf-8'))
+        dialogues.append({'id': f.stem, **{key: data[key] for key in ('title', 'subtitle', 'icon')}})
+    return dialogues
+
+
+def load_dialogue(dialogue_id):
+    return load_json_or_404(DIALOGUES_DIR / f'{dialogue_id}.json')
+
+
 def load_story(story_id):
     return load_json_or_404(STORIES_DIR / f'{story_id}.json')
 
@@ -109,7 +123,7 @@ def is_word_typo(typed, target):
     Spanish inflection lives in the ending and in vowel changes (hablo/habla,
     pido/pedo, he/ha). So consonant slips count as typos only before the last
     three letters, and vowel slips only in long words before the last four.
-    Swapped letters and a doubled consonant are always typos.
+    Swapped letters, a doubled consonant and b for v are always typos.
     """
     if len(target) < 3 or edit_distance(typed, target) != 1:
         return False
@@ -128,6 +142,8 @@ def is_word_typo(typed, target):
         changed.add(typed[start])
     if len(typed) <= len(target):
         changed.add(target[start])
+    if changed == {'b', 'v'}:
+        return True  # they sound the same
     if changed & VOWELS:
         return len(target) >= 7 and typed.endswith(target[-4:])
     return typed.endswith(target[-3:])
@@ -336,9 +352,14 @@ def quiz_questions(topic, qz):
 
 
 def running_quiz():
-    """Return the unfinished full quiz of this session, or None."""
+    """Return the unfinished full quiz of this session, or None.
+
+    A short round keeps the full quiz it interrupted under 'paused'.
+    """
     qz = session.get('quiz', {})
-    if 'only' in qz or not qz.get('answers'):
+    if 'only' in qz:
+        qz = qz.get('paused') or {}
+    if not qz.get('answers'):
         return None
     path = QUESTIONS_DIR / f"{qz['topic_id']}.json"
     if not path.is_file() or qz['index'] >= len(load_topic(qz['topic_id'])['questions']):
@@ -421,6 +442,18 @@ def story(story_id):
         following=stories[position + 1] if position + 1 < len(stories) else None)
 
 
+@app.route('/dialogue')
+def dialogues():
+    return render_template('dialogues.html', dialogues=list_dialogues())
+
+
+@app.route('/dialogue/<dialogue_id>')
+def dialogue(dialogue_id):
+    current = load_dialogue(dialogue_id)
+    following = [d for d in list_dialogues() if d['id'] > dialogue_id]
+    return render_template('dialogue.html', dialogue=current, following=following[0] if following else None)
+
+
 @app.route('/topic/<topic_id>')
 def old_topic_link(topic_id):
     return redirect(url_for('topic_lesson', topic_id=topic_id))
@@ -428,10 +461,21 @@ def old_topic_link(topic_id):
 
 @app.route('/topic/<topic_id>/start')
 def start_topic(topic_id):
-    """Start the quiz, or continue it if it is unfinished."""
-    load_topic(topic_id)
+    """Start the quiz or a short round, or continue it if it is unfinished."""
+    topic = load_topic(topic_id)
     running = running_quiz()
-    if 'restart' in request.args or not running or running['topic_id'] != topic_id:
+    restart = 'restart' in request.args
+    if 'short' in request.args:
+        qz = session.get('quiz', {})
+        unfinished = (qz.get('short') and qz['topic_id'] == topic_id
+                      and qz['index'] < len(quiz_indices(topic, qz)))
+        if restart or not unfinished:
+            total = len(topic['questions'])
+            session['quiz'] = new_quiz(topic_id, short=True, paused=running,
+                                       only=random.sample(range(total), min(SHORT_ROUND, total)))
+    elif running and running['topic_id'] == topic_id and not restart:
+        session['quiz'] = running
+    else:
         session['quiz'] = new_quiz(topic_id)
     return redirect(url_for('quiz', topic_id=topic_id))
 
@@ -448,7 +492,8 @@ def retry_topic(topic_id):
               if check_answer(topic['questions'][i], a) == 'wrong']
     if not missed:
         return redirect(url_for('topic_lesson', topic_id=topic_id))
-    session['quiz'] = new_quiz(topic_id, only=missed)
+    session['quiz'] = new_quiz(topic_id, only=missed,
+                               **{key: qz[key] for key in ('short', 'paused') if key in qz})
     return redirect(url_for('quiz', topic_id=topic_id))
 
 
@@ -484,6 +529,7 @@ def quiz(topic_id):
 
     context = {
         'topic': topic, 'question': question, 'idx': idx, 'total': len(questions),
+        'short': 'short' in qz,
         'results': [check_answer(q, a) for q, a in zip(questions, answers)],
         'options': shuffled_options(question, f"{qz.get('seed')}-{idx}"),
     }
@@ -523,10 +569,10 @@ def complete(topic_id):
     score = sum(a['result'] != 'wrong' for a in answers)
     best = score
 
-    # A practice round of missed questions does not change the saved result.
+    # A short round or a round of missed questions does not change the saved result.
     practice = 'only' in qz
+    progress = load_progress()
     if not practice:
-        progress = load_progress()
         best = max(score, min(progress.get(topic_id, {}).get('score', 0), total))
         progress[topic_id] = {
             'completed': total,
@@ -538,6 +584,7 @@ def complete(topic_id):
 
     return render_template('complete.html',
         topic=topic, tile_index=topic_index(topic_id), practice=practice,
+        short='short' in qz, done=progress.get(topic_id, {}).get('completed', 0) >= len(topic['questions']),
         score=score, best=best, total=total, answers=answers)
 
 
