@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}{{ story.title }} — Kertomus{% endblock %}
+{% block content %}
+<div class="narrow">
+    <h1 lang="es">{{ story.title }}</h1>
+    <p class="muted story-info">Kertomus, {{ story.level }}. Kielioppia: {{ story.focus }}.</p>
+    {% for part in story.paragraphs %}
+    <section class="story-part">
+        <p lang="es">{{ part.es }}</p>
+        <button class="say icon" type="button" data-say="{{ part.es }}" aria-label="Kuuntele kappale {{ loop.index }}">{% include '_speaker.svg' %}</button>
+        <details><summary>Suomennos</summary><p>{{ part.fi }}</p></details>
+    </section>
+    {% endfor %}
+    <h2 class="story-words">Sanoja kertomuksesta</h2>
+    <div class="examples">
+        {% for word in story.words %}
+        <div class="example">
+            <p><b lang="es">{{ word.es }}</b><span class="muted">{{ word.fi }}</span></p>
+            <button class="say icon" type="button" data-say="{{ word.es }}" aria-label="Kuuntele: {{ word.es }}">{% include '_speaker.svg' %}</button>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="acts">
+        {% if following %}<a class="btn" href="{{ url_for('story', story_id=following.id) }}">Seuraava kertomus ({{ following.level }})</a>{% endif %}
+        <a class="btn ghost" href="{{ url_for('index') }}">Kaikki kyselyt</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,74 @@
+{
+  "level": "B2",
+  "title": "Lo que me llevo de Barcelona",
+  "subtitle": "Ihmistorneja, kauppahalli ja viimeinen kahvi",
+  "focus": "relatiivipronominit, si-lauseet, objektipronominit ja verbiperifraasit",
+  "paragraphs": [
+    {
+      "es": "Acabo de cerrar la maleta y todavía me queda una hora antes de ir al aeropuerto. Laura sigue durmiendo, así que he bajado a la cafetería de la esquina, cuya dueña ya me conoce. Sin que le diga nada, me prepara un café con leche y me lo trae a la mesa.",
+      "fi": "Suljin juuri matkalaukun, ja minulla on vielä tunti aikaa ennen lentokentälle lähtöä. Laura nukkuu yhä, joten olen tullut alas kulman kahvilaan, jonka omistaja jo tuntee minut. Hän valmistaa minulle maitokahvin ja tuo sen pöytään, vaikka en sano mitään."
+    },
+    {
+      "es": "Ayer fue el último día de la Mercè, la fiesta mayor de la ciudad, y las calles estaban llenas de música. Lo que más me impresionó fueron los castellers, grupos de personas que se suben unas encima de otras hasta formar una torre humana. La última en subir fue una niña que no tendría más de siete años. Si no lo hubiera visto con mis propios ojos, no me lo habría creído.",
+      "fi": "Eilen oli La Mercèn, kaupungin suurimman juhlan, viimeinen päivä, ja kadut olivat täynnä musiikkia. Eniten minuun tekivät vaikutuksen castellerit, ryhmät, joissa ihmiset kiipeävät toistensa päälle, kunnes muodostuu ihmistorni. Viimeisenä kiipesi tyttö, joka oli tuskin yli seitsemänvuotias. Jos en olisi nähnyt sitä omin silmin, en olisi uskonut sitä."
+    },
+    {
+      "es": "Marc, con quien vimos la fiesta, nos explicó que lo importante no es la altura de la torre, sino la gente de abajo, la que sujeta a los demás. «Si falla la base, se cae todo», nos dijo. Desde entonces no dejo de pensar en esa frase.",
+      "fi": "Marc, jonka kanssa katsoimme juhlaa, selitti meille, ettei tärkeintä ole tornin korkeus vaan alhaalla olevat ihmiset, ne, jotka kannattelevat muita. ”Jos perusta pettää, kaikki kaatuu”, hän sanoi. Siitä lähtien en ole lakannut ajattelemasta tuota lausetta."
+    },
+    {
+      "es": "Por la tarde volvimos a pasar por el mercado, donde quería comprarle algo a mi abuelo. Le pedí a la vendedora cien gramos de jabón en vez de jamón, y se echó a reír. Me corrigió con tanto cariño que no me dio ninguna vergüenza. Al final me regaló una loncha para que la probara.",
+      "fi": "Iltapäivällä poikkesimme uudestaan kauppahallissa, josta halusin ostaa jotain isoisälleni. Pyysin myyjältä sata grammaa saippuaa kinkun sijaan, ja hän purskahti nauruun. Hän korjasi minua niin lämpimästi, ettei minua hävettänyt yhtään. Lopuksi hän antoi minulle siivun maistettavaksi."
+    },
+    {
+      "es": "Si me hubiera quedado callada por miedo a equivocarme, no habría aprendido casi nada. Antes de venir, creía que hablar bien un idioma era no cometer errores. Ahora pienso que es seguir hablando a pesar de ellos.",
+      "fi": "Jos olisin pysynyt hiljaa virheiden pelossa, en olisi oppinut juuri mitään. Ennen matkaa luulin, että kielen hyvä puhuminen tarkoittaa virheettömyyttä. Nyt ajattelen, että se on puhumisen jatkamista virheistä huolimatta."
+    },
+    {
+      "es": "Si viviera aquí, probablemente me quejaría del ruido y de los precios, como hace Marc. Pero hoy solo soy una turista más que no quiere marcharse. Laura acaba de bajar con su maleta y me pregunta si nos vamos. «Hasta mañana», le digo a la dueña sin pensarlo. Ella sonríe y me contesta: «Hasta mañana, Aino».",
+      "fi": "Jos asuisin täällä, valittaisin luultavasti melusta ja hinnoista, kuten Marc tekee. Mutta tänään olen vain yksi turisti muiden joukossa, eikä minua huvita lähteä. Laura tuli juuri alas matkalaukkunsa kanssa ja kysyy, lähdemmekö. ”Huomiseen”, sanon omistajalle ajattelematta. Hän hymyilee ja vastaa: ”Huomiseen, Aino.”"
+    }
+  ],
+  "words": [
+    {
+      "es": "la dueña",
+      "fi": "omistaja (nainen)"
+    },
+    {
+      "es": "la fiesta mayor",
+      "fi": "kaupungin tai kylän vuosijuhla"
+    },
+    {
+      "es": "impresionar",
+      "fi": "tehdä vaikutus"
+    },
+    {
+      "es": "sujetar",
+      "fi": "pitää kiinni, kannatella"
+    },
+    {
+      "es": "fallar",
+      "fi": "pettää, epäonnistua"
+    },
+    {
+      "es": "echarse a reír",
+      "fi": "purskahtaa nauruun"
+    },
+    {
+      "es": "la vergüenza",
+      "fi": "häpeä"
+    },
+    {
+      "es": "la loncha",
+      "fi": "siivu"
+    },
+    {
+      "es": "a pesar de",
+      "fi": "huolimatta"
+    },
+    {
+      "es": "quejarse de algo",
+      "fi": "valittaa jostakin"
+    }
+  ]
+}

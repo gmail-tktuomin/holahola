@@ -1,0 +1,66 @@
+{
+  "level": "B1",
+  "title": "Una noche de fútbol",
+  "subtitle": "Tapasbaari, stadion ja viime hetken maali",
+  "focus": "menneet aikamuodot, subjunktiivi, käskymuodot sekä por ja para",
+  "paragraphs": [
+    {
+      "es": "Cuando era niña, mi abuelo veía todos los partidos en la tele y yo me sentaba a su lado. Nunca había estado en un estadio grande, así que Laura compró dos entradas para el partido del Barça. «Es un regalo para ti», me dijo.",
+      "fi": "Kun olin lapsi, isoisäni katsoi kaikki ottelut televisiosta ja minä istuin hänen vieressään. En ollut koskaan ollut isolla stadionilla, joten Laura osti kaksi lippua Barçan otteluun. ”Tämä on lahja sinulle”, hän sanoi."
+    },
+    {
+      "es": "Antes del partido quedamos con Marc, un amigo de Laura que vive en Barcelona. Nos llevó a un bar lleno de gente, donde todos hablaban a la vez. «Probad las patatas bravas», nos dijo, «y no pidáis sangría: aquí bebemos vermut».",
+      "fi": "Ennen ottelua tapasimme Marcin, Lauran ystävän, joka asuu Barcelonassa. Hän vei meidät täpötäyteen baariin, jossa kaikki puhuivat yhtä aikaa. ”Maistakaa patatas bravas -perunoita”, hän sanoi, ”älkääkä tilatko sangriaa: täällä juodaan vermuttia.”"
+    },
+    {
+      "es": "Fuimos al estadio en metro. Mientras caminábamos hacia la entrada, la gente cantaba y llevaba bufandas azules y rojas. Yo estaba tan nerviosa que no encontraba mi entrada. ¡La tenía en la mano!",
+      "fi": "Menimme stadionille metrolla. Kun kävelimme kohti sisäänkäyntiä, ihmiset lauloivat ja heillä oli kaulassaan sinipunaiset huivit. Olin niin hermostunut, etten löytänyt lippuani. Se oli kädessäni!"
+    },
+    {
+      "es": "El partido empezó mal, porque el otro equipo marcó en el minuto diez. Marc se quedó callado. El Barça empató en la segunda parte y, cuando ya solo quedaban cinco minutos, marcó otro gol. Todo el estadio se levantó, y un señor desconocido me dio un abrazo.",
+      "fi": "Ottelu alkoi huonosti, sillä toinen joukkue teki maalin kymmenennellä minuutilla. Marc hiljeni. Barça tasoitti toisella puoliajalla, ja kun jäljellä oli enää viisi minuuttia, se teki toisen maalin. Koko stadion nousi seisomaan, ja tuntematon mies halasi minua."
+    },
+    {
+      "es": "Al salir, Marc casi no podía hablar, pero estaba feliz. «Espero que volváis pronto», nos dijo. «Cuando vengáis otra vez, os llevaré a la montaña para que descanséis un poco». Le contesté que me gustaría mucho.",
+      "fi": "Kun lähdimme, Marc ei juuri pystynyt puhumaan, mutta hän oli onnellinen. ”Toivottavasti palaatte pian”, hän sanoi. ”Kun tulette uudestaan, vien teidät vuorille, jotta saatte vähän levätä.” Vastasin, että se olisi minusta oikein mukavaa."
+    },
+    {
+      "es": "Esta semana he visto iglesias, museos y playas, pero aquella noche fue la más especial del viaje. Ya he llamado a mi abuelo para contárselo todo. ¡Ojalá pueda venir conmigo la próxima vez!",
+      "fi": "Tällä viikolla olen nähnyt kirkkoja, museoita ja rantoja, mutta se ilta oli matkan ikimuistoisin. Olen jo soittanut isoisälleni kertoakseni hänelle kaiken. Kunpa hän pääsisi ensi kerralla mukaani!"
+    }
+  ],
+  "words": [
+    {
+      "es": "quedar con alguien",
+      "fi": "sopia tapaaminen, tavata joku"
+    },
+    {
+      "es": "a la vez",
+      "fi": "yhtä aikaa"
+    },
+    {
+      "es": "la bufanda",
+      "fi": "kaulahuivi"
+    },
+    {
+      "es": "marcar un gol",
+      "fi": "tehdä maali"
+    },
+    {
+      "es": "empatar",
+      "fi": "tasoittaa, pelata tasan"
+    },
+    {
+      "es": "quedarse callado",
+      "fi": "hiljetä, vaieta"
+    },
+    {
+      "es": "la segunda parte",
+      "fi": "toinen puoliaika"
+    },
+    {
+      "es": "el abrazo",
+      "fi": "halaus"
+    }
+  ]
+}

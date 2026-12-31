@@ -69,5 +69,18 @@ class DeckTest(unittest.TestCase):
                 self.assertEqual(len({w['fi'] for w in words}), len(words))
 
 
+class StoryTest(unittest.TestCase):
+    def test_every_level_has_a_complete_story(self):
+        stories = holahola.list_stories()
+        self.assertEqual({s['level'] for s in stories}, {t['level'] for t in holahola.list_topics()})
+        for item in stories:
+            with self.subTest(story=item['id']):
+                story = holahola.load_story(item['id'])
+                self.assertTrue(story['focus'])
+                text = ' '.join(part['es'] for part in story['paragraphs'])
+                self.assertGreater(len(text.split()), 100)
+                self.assertTrue(all(p['es'] and p['fi'] for p in story['paragraphs'] + story['words']))
+
+
 if __name__ == '__main__':
     unittest.main()

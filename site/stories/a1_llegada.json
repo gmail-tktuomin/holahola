@@ -1,0 +1,66 @@
+{
+  "level": "A1",
+  "title": "Llegamos a Barcelona",
+  "subtitle": "Hotelli, kahvila, Sagrada Família ja ranta",
+  "focus": "preesens, artikkelit ja adjektiivit",
+  "paragraphs": [
+    {
+      "es": "Me llamo Aino y soy de Finlandia. Hoy estoy en Barcelona con mi amiga Laura. Es septiembre y hace calor.",
+      "fi": "Nimeni on Aino ja olen Suomesta. Tänään olen Barcelonassa ystäväni Lauran kanssa. On syyskuu ja on kuuma."
+    },
+    {
+      "es": "Nuestro hotel es pequeño, pero muy bonito. La habitación tiene dos camas y una ventana grande. Desde la ventana vemos una plaza con árboles.",
+      "fi": "Hotellimme on pieni mutta oikein kaunis. Huoneessa on kaksi sänkyä ja iso ikkuna. Ikkunasta näemme aukion, jolla on puita."
+    },
+    {
+      "es": "Por la mañana desayunamos en una cafetería. Yo tomo un café con leche y un cruasán. Laura toma un zumo de naranja y pan con tomate. ¡Todo está muy rico!",
+      "fi": "Aamulla syömme aamiaista kahvilassa. Minä otan maitokahvin ja croissantin. Laura ottaa appelsiinimehun ja tomaattileipää. Kaikki on todella hyvää!"
+    },
+    {
+      "es": "Después visitamos la Sagrada Familia. Es una iglesia muy alta y famosa. Dentro hay mucha luz y muchos colores. Laura hace fotos y yo miro las ventanas.",
+      "fi": "Sen jälkeen käymme Sagrada Famíliassa. Se on hyvin korkea ja kuuluisa kirkko. Sisällä on paljon valoa ja paljon värejä. Laura ottaa kuvia, ja minä katselen ikkunoita."
+    },
+    {
+      "es": "Por la tarde paseamos por la playa. El mar es azul y la arena está caliente. Unos niños juegan al fútbol y nosotras comemos un helado.",
+      "fi": "Iltapäivällä kävelemme rannalla. Meri on sininen ja hiekka on kuumaa. Muutamat lapset pelaavat jalkapalloa, ja me syömme jäätelöä."
+    },
+    {
+      "es": "Por la noche cenamos en un restaurante pequeño. El camarero es simpático y habla despacio. Comemos tortilla, queso y aceitunas. Estoy cansada, pero muy contenta. ¡Barcelona es fantástica!",
+      "fi": "Illalla syömme pienessä ravintolassa. Tarjoilija on mukava ja puhuu hitaasti. Syömme munakasta, juustoa ja oliiveja. Olen väsynyt mutta oikein tyytyväinen. Barcelona on upea!"
+    }
+  ],
+  "words": [
+    {
+      "es": "la ventana",
+      "fi": "ikkuna"
+    },
+    {
+      "es": "el pan con tomate",
+      "fi": "tomaattileipä"
+    },
+    {
+      "es": "la iglesia",
+      "fi": "kirkko"
+    },
+    {
+      "es": "hacer fotos",
+      "fi": "ottaa kuvia"
+    },
+    {
+      "es": "pasear",
+      "fi": "kävellä, kuljeskella"
+    },
+    {
+      "es": "la arena",
+      "fi": "hiekka"
+    },
+    {
+      "es": "la aceituna",
+      "fi": "oliivi"
+    },
+    {
+      "es": "despacio",
+      "fi": "hitaasti"
+    }
+  ]
+}

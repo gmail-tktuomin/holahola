@@ -1,6 +1,6 @@
 """Record the Spanish texts of the app to site/static/audio with the Piper voice.
 
-Run this after adding or changing words, questions or examples. Only missing
+Run this after adding or changing words, questions, examples or stories. Only missing
 clips are recorded, and clips that are no longer used are deleted. It needs
 macOS (afconvert), `pip install piper-tts` and the davefx voice (CC0):
 https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx/medium
@@ -44,6 +44,9 @@ def spoken_texts():
     texts = [SAMPLE]
     for deck in holahola.list_decks():
         texts += [word['es'] for word in holahola.load_deck(deck['id'])['words']]
+    for item in holahola.list_stories():
+        story = holahola.load_story(item['id'])
+        texts += [part['es'] for part in story['paragraphs'] + story['words']]
     for item in holahola.list_topics():
         topic = holahola.load_topic(item['id'])
         for section in topic['grammar']['sections']:

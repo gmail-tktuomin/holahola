@@ -1,0 +1,66 @@
+{
+  "level": "A2",
+  "title": "Un día de arte y playa",
+  "subtitle": "Picasso-museo, vanha kahvila, paella ja uintia",
+  "focus": "indefinido, refleksiiviverbit ja ir a + infinitiivi",
+  "paragraphs": [
+    {
+      "es": "Ayer me levanté a las ocho y me duché rápido. Laura se despertó más tarde, porque le gusta dormir. A las nueve salimos del hotel.",
+      "fi": "Eilen nousin kahdeksalta ja kävin nopeasti suihkussa. Laura heräsi myöhemmin, koska hän nukkuu mielellään. Yhdeksältä lähdimme hotellista."
+    },
+    {
+      "es": "Primero visitamos el Museo Picasso. Compramos las entradas por internet, así que entramos sin esperar. En el museo aprendí que Picasso vivió en Barcelona de joven. Me gustaron mucho sus primeros cuadros.",
+      "fi": "Ensin kävimme Picasso-museossa. Ostimme liput netistä, joten pääsimme sisään odottamatta. Museossa opin, että Picasso asui nuorena Barcelonassa. Pidin kovasti hänen ensimmäisistä tauluistaan."
+    },
+    {
+      "es": "Después caminamos por el barrio y entramos en una cafetería muy antigua. Yo pedí un chocolate caliente y Laura tomó un cortado. Hablamos con la camarera, y ella nos recomendó un restaurante cerca del mar.",
+      "fi": "Sen jälkeen kävelimme kaupunginosassa ja menimme hyvin vanhaan kahvilaan. Minä tilasin kuuman kaakaon, ja Laura otti cortadon. Juttelimme tarjoilijan kanssa, ja hän suositteli meille ravintolaa meren läheltä."
+    },
+    {
+      "es": "A las dos comimos paella en la Barceloneta. Nos sentamos en la terraza y esperamos media hora, pero la paella salió perfecta. De postre compartimos una crema catalana.",
+      "fi": "Kahdelta söimme paellaa Barcelonetassa. Istuimme terassille ja odotimme puoli tuntia, mutta paella onnistui täydellisesti. Jälkiruoaksi jaoimme crema catalanan."
+    },
+    {
+      "es": "Por la tarde nos bañamos en el mar. Laura nadó mucho, pero yo preferí leer un libro en la arena. Me olvidé de la crema solar y me quemé un poco la nariz.",
+      "fi": "Iltapäivällä kävimme meressä. Laura ui paljon, mutta minä luin mieluummin kirjaa hiekalla. Unohdin aurinkorasvan ja poltin vähän nenäni."
+    },
+    {
+      "es": "Por la noche nos acostamos temprano. Hoy vamos a ver un partido de fútbol, y Laura quiere comprar una camiseta del Barça. Yo voy a aprender una canción del equipo, ¡pero tengo que practicar mucho!",
+      "fi": "Illalla menimme aikaisin nukkumaan. Tänään menemme katsomaan jalkapallo-ottelua, ja Laura haluaa ostaa Barçan paidan. Minä aion opetella joukkueen laulun, mutta minun täytyy harjoitella paljon!"
+    }
+  ],
+  "words": [
+    {
+      "es": "la entrada",
+      "fi": "pääsylippu"
+    },
+    {
+      "es": "el cuadro",
+      "fi": "taulu"
+    },
+    {
+      "es": "el barrio",
+      "fi": "kaupunginosa"
+    },
+    {
+      "es": "el cortado",
+      "fi": "espresso, jossa on tilkka maitoa"
+    },
+    {
+      "es": "compartir",
+      "fi": "jakaa"
+    },
+    {
+      "es": "la crema solar",
+      "fi": "aurinkorasva"
+    },
+    {
+      "es": "quemarse",
+      "fi": "polttaa itsensä, palaa"
+    },
+    {
+      "es": "el partido",
+      "fi": "ottelu"
+    }
+  ]
+}

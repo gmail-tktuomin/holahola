@@ -17,6 +17,7 @@ app.jinja_env.globals['tile'] = tile
 
 QUESTIONS_DIR = Path('site/questions')
 VOCAB_DIR = Path('site/vocabulary')
+STORIES_DIR = Path('site/stories')
 PROGRESS_FILE = Path('progress.json')
 
 
@@ -62,6 +63,18 @@ def list_topics():
     for t in topics:
         del t['_sort']
     return topics
+
+
+def list_stories():
+    stories = []
+    for f in sorted(STORIES_DIR.glob('*.json')):
+        data = json.loads(f.read_text(encoding='utf-8'))
+        stories.append({'id': f.stem, **{key: data[key] for key in ('title', 'subtitle', 'level')}})
+    return sorted(stories, key=lambda s: LEVEL_ORDER[s['level']])
+
+
+def load_story(story_id):
+    return load_json_or_404(STORIES_DIR / f'{story_id}.json')
 
 
 def normalize(s):
@@ -360,12 +373,12 @@ def index():
     else:
         next_topic = min(topics, key=lambda t: t['score'] / t['total'])
     return render_template('index.html', topics=topics, next_topic=next_topic, running=running,
-        due=len(due_reviews(progress)), next_review=next_review_day(progress))
+        stories=list_stories(), due=len(due_reviews(progress)), next_review=next_review_day(progress))
 
 
 @app.route('/grammar')
 def grammar():
-    return render_template('grammar.html', topics=topics_with_progress())
+    return render_template('grammar.html', topics=topics_with_progress(), stories=list_stories())
 
 
 @app.route('/grammar/<topic_id>')
@@ -397,6 +410,15 @@ def finish_lesson(topic_id):
         if following:
             return redirect(url_for('topic_lesson', topic_id=following[0]))
     return redirect(url_for('grammar'))
+
+
+@app.route('/story/<story_id>')
+def story(story_id):
+    current = load_story(story_id)
+    stories = list_stories()
+    position = [s['id'] for s in stories].index(story_id)
+    return render_template('story.html', story=current,
+        following=stories[position + 1] if position + 1 < len(stories) else None)
 
 
 @app.route('/topic/<topic_id>')

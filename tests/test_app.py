@@ -114,9 +114,11 @@ class PageTest(AppTestCase):
             self.assertIn('Aloitetaanko kysely?', self.page(f"/grammar/{topic['id']}"))
         for deck in holahola.list_decks():
             self.page(f"/flashcards/{deck['id']}")
+        for story in holahola.list_stories():
+            self.assertIn(story['title'], self.page(f"/story/{story['id']}"))
 
     def test_unknown_ids_give_404(self):
-        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x'):
+        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x', '/story/x'):
             self.page(url, status=404)
 
 

@@ -1,0 +1,6 @@
+{% for story in stories if story.level == level %}
+<a class="story-link" href="{{ url_for('story', story_id=story.id) }}">
+    <span><small>Kertomus</small><h3 lang="es">{{ story.title }}</h3><small>{{ story.subtitle }}</small></span>
+    <b>Lue</b>
+</a>
+{% endfor %}

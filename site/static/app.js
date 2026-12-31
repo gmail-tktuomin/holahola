@@ -113,6 +113,11 @@
         topic.tile.replace('class="tile"', `class="tile${done ? ' done' : ''} ${extra}"`);
     const levels = topics => [...new Set(topics.map(t => t.level))]
         .map(level => [level, topics.filter(t => t.level === level)]);
+    const storyLinks = level => each(content.stories.filter(s => s.level === level), story => `
+        <a class="story-link" href="#/story/${story.id}">
+            <span><small>Kertomus</small><h3 lang="es">${esc(story.title)}</h3><small>${esc(story.subtitle)}</small></span>
+            <b>Lue</b>
+        </a>`);
     const onDay = day => `${day}${day === 'huomenna' ? '.' : ''}`;
 
     const show = ({ title, nav, html, top = '', keepScroll = false }) => {
@@ -266,6 +271,7 @@
                             <b>${t.completed ? `${t.score}/${t.total}` : `${t.total} kys.`}</b>
                         </div>`)}
                     </div>
+                    ${storyLinks(level)}
                 </section>`)}`;
             show({ title: 'Kyselyt', nav: 'quiz', top, html });
         };
@@ -287,8 +293,40 @@
                         ${t.read ? '<b class="read">Luettu</b>' : '<b></b>'}
                     </a>`)}
                 </div>
+                ${storyLinks(level)}
             </section>`)}`,
         });
+    };
+
+    const storyPage = async id => {
+        const story = await fetchJson(`stories/${id}.json`);
+        return () => {
+            const following = content.stories[content.stories.findIndex(s => s.id === id) + 1];
+            show({
+                title: story.title, nav: 'quiz', html: `
+                <div class="narrow">
+                    <h1 lang="es">${esc(story.title)}</h1>
+                    <p class="muted story-info">Kertomus, ${esc(story.level)}. Kielioppia: ${esc(story.focus)}.</p>
+                    ${each(story.paragraphs, (part, i) => `
+                    <section class="story-part">
+                        <p lang="es">${esc(part.es)}</p>
+                        <button class="say icon" type="button" data-say="${esc(part.es)}" aria-label="Kuuntele kappale ${i + 1}">${SPEAKER}</button>
+                        <details><summary>Suomennos</summary><p>${esc(part.fi)}</p></details>
+                    </section>`)}
+                    <h2 class="story-words">Sanoja kertomuksesta</h2>
+                    <div class="examples">${each(story.words, word => `
+                        <div class="example">
+                            <p><b lang="es">${esc(word.es)}</b><span class="muted">${esc(word.fi)}</span></p>
+                            <button class="say icon" type="button" data-say="${esc(word.es)}" aria-label="Kuuntele: ${esc(word.es)}">${SPEAKER}</button>
+                        </div>`)}
+                    </div>
+                    <div class="acts">
+                        ${following ? `<a class="btn" href="#/story/${following.id}">Seuraava kertomus (${esc(following.level)})</a>` : ''}
+                        <a class="btn ghost" href="#/">Kaikki kyselyt</a>
+                    </div>
+                </div>`,
+            });
+        };
     };
 
     const lessonPage = async id => {
@@ -603,6 +641,7 @@
         if (page === 'grammar') return !id ? grammarPage : findTopic(id) ? lessonPage : missingPage;
         if (page === 'quiz') return findTopic(id) ? quizPage : missingPage;
         if (page === 'cards') return !id ? decksPage : findDeck(id) ? deckPage : missingPage;
+        if (page === 'story') return content.stories.some(s => s.id === id) ? storyPage : missingPage;
         return page === 'review' ? reviewPage : missingPage;
     };
 

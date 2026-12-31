@@ -107,6 +107,19 @@ header a[aria-current] { box-shadow: inset 0 -3px var(--sun); border-radius: 0; 
 table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); }
 th { color: var(--muted); white-space: nowrap; }
+/* Stories */
+.story-link { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 14px; padding: 12px 18px; border-radius: 10px; background: var(--near-bg); color: inherit; text-decoration: none; }
+.story-link small { display: block; font-size: 15px; line-height: 1.3; }
+.story-link b { color: var(--band); text-decoration: underline; }
+.story-link:hover b { text-decoration-thickness: 3px; }
+.story-info { margin: 8px 0 20px; }
+.story-part { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 6px 16px; border-top: 1px solid var(--line); padding: 18px 0 10px; }
+.story-part > p { font-size: 21px; }
+.story-part .say { align-self: start; background: var(--soft); }
+.story-part summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--band); font-weight: 700; text-decoration: underline; cursor: pointer; }
+.story-part details p { padding-bottom: 10px; color: var(--muted); }
+.story-words { margin: 24px 0 12px; }
+
 .examples { background: var(--soft); border-radius: 10px; padding: 6px 16px; }
 .example { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; }
 .examples b { display: block; font-size: 19px; line-height: 1.3; }

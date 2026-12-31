@@ -428,5 +428,31 @@
    "icon": "🆘",
    "total": 25
   }
+ ],
+ "stories": [
+  {
+   "id": "a1_llegada",
+   "title": "Llegamos a Barcelona",
+   "subtitle": "Hotelli, kahvila, Sagrada Família ja ranta",
+   "level": "A1"
+  },
+  {
+   "id": "a2_museo_playa",
+   "title": "Un día de arte y playa",
+   "subtitle": "Picasso-museo, vanha kahvila, paella ja uintia",
+   "level": "A2"
+  },
+  {
+   "id": "b1_futbol",
+   "title": "Una noche de fútbol",
+   "subtitle": "Tapasbaari, stadion ja viime hetken maali",
+   "level": "B1"
+  },
+  {
+   "id": "b2_despedida",
+   "title": "Lo que me llevo de Barcelona",
+   "subtitle": "Ihmistorneja, kauppahalli ja viimeinen kahvi",
+   "level": "B2"
+  }
  ]
 }
