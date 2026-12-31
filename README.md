@@ -10,7 +10,7 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 - **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi
 - **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin
 - **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä
-- **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset, jos laitteessasi on espanjankielinen puheääni
+- **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset. Voit valita sivun alareunasta HolaHolan oman tai laitteesi espanjankielisen äänen
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
 
 ## Asennus omalle koneelle
@@ -48,7 +48,7 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
 - **Daily review**: missed questions and words come back after 1, 3 and 7 days
-- **Pronunciation**: listen to words, examples and right answers with the speech synthesis of the browser
+- **Pronunciation**: listen to words, examples and right answers with a recorded voice or the Spanish voice of your device
 - **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 1000 words and phrases in 38 themed decks, including eight for travel situations
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed
 - Three question types: multiple choice, fill-in-the-blank and translation
@@ -255,6 +255,14 @@ After adding a topic or deck, or changing a title, level or the number of questi
 .venv/bin/python update_index.py
 ```
 
+New or changed Spanish texts also need a recording. This needs macOS, `pip install piper-tts` and the [davefx voice](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx/medium) (both the `.onnx` and `.onnx.json` files). Only the missing clips are recorded:
+
+```bash
+.venv/bin/python make_audio.py path/to/es_ES-davefx-medium.onnx
+```
+
+Until then the app reads a missing text with the voice of the device.
+
 ## Project structure
 
 | Path | Contents |
@@ -265,6 +273,7 @@ After adding a topic or deck, or changing a title, level or the number of questi
 | `site/` | Browser version, published as it is |
 | `site/questions/`, `site/vocabulary/` | Learning content of both versions |
 | `site/static/` | Stylesheet and scripts; `app.js` and `logic.js` are for the browser version only |
+| `site/static/audio/` | Recordings, written by `make_audio.py`. The file name is a hash of the text |
 | `site/content.json` | List of topics and decks, written by `update_index.py` |
 | `wrangler.jsonc` | Cloudflare settings |
 | `tests/` | Automated tests |
@@ -272,4 +281,4 @@ After adding a topic or deck, or changing a title, level or the number of questi
 
 ## License
 
-Released under the [MIT License](LICENSE). The Alegreya Sans font in `site/static/fonts/` is licensed under the [SIL Open Font License](site/static/fonts/OFL.txt).
+Released under the [MIT License](LICENSE). The Alegreya Sans font in `site/static/fonts/` is licensed under the [SIL Open Font License](site/static/fonts/OFL.txt). The recordings are made with [Piper](https://github.com/OHF-Voice/piper1-gpl) and its davefx voice, whose dataset is CC0.

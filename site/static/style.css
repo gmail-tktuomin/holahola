@@ -25,9 +25,12 @@ button { cursor: pointer; }
 main { padding-block: 32px 64px; }
 main:focus { outline: 0; box-shadow: none; }
 
-/* Footer of the browser version */
+/* Footer */
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
 footer .in { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding-block: 12px; }
+footer label { display: flex; align-items: center; gap: 8px; }
+footer label[hidden] { display: none; }
+footer select { min-height: 44px; max-width: 100%; padding: 4px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
 footer a, footer button { min-height: 44px; display: inline-flex; align-items: center; padding: 0; border: 0; background: none; color: var(--band); text-decoration: underline; }
 
 /* Header */
@@ -89,8 +92,7 @@ header a[aria-current] { box-shadow: inset 0 -3px var(--sun); border-radius: 0; 
 .review p { margin-top: 4px; }
 
 /* Listen buttons, shown only when the device has a Spanish voice */
-.say { display: none; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 4px 16px 4px 12px; border: 0; border-radius: 8px; background: var(--soft); color: var(--band); font-weight: 700; }
-.can-speak .say { display: inline-flex; }
+.say { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 4px 16px 4px 12px; border: 0; border-radius: 8px; background: var(--soft); color: var(--band); font-weight: 700; }
 .say:hover { background: var(--line); }
 .say:disabled { opacity: .45; cursor: default; background: var(--soft); }
 .say.icon { flex: none; width: 44px; padding: 0; background: #fff; }

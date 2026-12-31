@@ -20,6 +20,16 @@
     <main class="in">
         {% block content %}{% endblock %}
     </main>
+    <footer>
+        <div class="in">
+            <label hidden>Ääni
+                <select id="voice">
+                    <option value="holahola">HolaHola</option>
+                    <option value="device">Laitteen ääni</option>
+                </select>
+            </label>
+        </div>
+    </footer>
     <script src="{{ url_for('static', filename='speech.js') }}"></script>
     {% block scripts %}{% endblock %}
 </body>

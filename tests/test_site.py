@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 import app as holahola
+import make_audio
 import update_index
 
 SITE = Path('site')
@@ -64,10 +65,14 @@ class SiteFilesTest(unittest.TestCase):
                 text = text.replace(analytics, '')
             self.assertEqual(re.findall(r'<(?:link|script|img)[^>]*https?://|url\("?https?://', text), [], page)
 
+    def test_every_text_has_a_recording(self):
+        saved = {path.name for path in make_audio.AUDIO_DIR.iterdir() if path.name != '.DS_Store'}
+        self.assertEqual(saved, set(make_audio.clips()), 'run make_audio.py')
+
     def test_only_public_files_are_published(self):
         kinds = {p.suffix for p in SITE.rglob('*') if p.is_file()
                  and p.name not in ('_headers', '.DS_Store')}
-        self.assertEqual(kinds, {'.html', '.css', '.js', '.json', '.svg', '.woff2', '.txt'})
+        self.assertEqual(kinds, {'.html', '.css', '.js', '.json', '.svg', '.woff2', '.txt', '.m4a'})
         self.assertEqual(list(SITE.rglob('progress*')), [])
 
 
@@ -96,6 +101,11 @@ class SameLogicTest(unittest.TestCase):
         self.assertEqual(results, {'correct', 'accent', 'typo', 'wrong'})
         self.compare('checkAnswer', holahola.check_answer, cases)
         self.compare('bestAnswer', holahola.best_answer, cases)
+
+    def test_audio_file_names(self):
+        texts = make_audio.spoken_texts()
+        self.compare('clean', make_audio.clean, [(text,) for text in texts])
+        self.compare('fileName', make_audio.file_name, [(text,) for text in texts])
 
     def test_spoken_text(self):
         self.compare('spokenText', holahola.spoken_text,
