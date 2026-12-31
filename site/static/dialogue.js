@@ -9,14 +9,6 @@ function startDialogue(dialogue) {
     let position = 0;
     let score = 0;
 
-    const make = (tag, properties = {}, ...children) => {
-        const element = document.createElement(tag);
-        const { data = {}, ...rest } = properties;
-        Object.assign(element, rest);
-        Object.assign(element.dataset, data);
-        element.append(...children);
-        return element;
-    };
     const parts = line => [line.es.slice(0, line.start), line.es.slice(line.start + line.gap.length)];
     const bubble = (line, side, name, text, ...notes) => {
         const listen = make('button', {
@@ -28,23 +20,12 @@ function startDialogue(dialogue) {
 
     const ask = line => {
         const [before, after] = parts(line);
-        const field = make('input', {
-            className: 'gap', id: 'answer', lang: 'es', required: true, maxLength: 100, autocomplete: 'off',
-            autocapitalize: 'off', spellcheck: false, ariaLabel: 'Puuttuva sana',
-        });
-        field.setAttribute('autocorrect', 'off');
-        const keys = make('div', { className: 'keys' }, ...[...'áéíóúüñ'].map(letter =>
-            make('button', {
-                type: 'button', onclick: () => {
-                    field.setRangeText(letter, field.selectionStart, field.selectionEnd, 'end');
-                    field.focus();
-                },
-            }, letter)));
+        const field = makeSpanishField('gap', 'Puuttuva sana');
         const form = make('form', { className: 'turn' },
             make('p', { className: 'muted' }, 'Sinun vuorosi. Täydennä puuttuva sana.'),
             make('p', {}, line.fi),
             make('p', { className: 'say-this', lang: 'es' }, before, field, after),
-            keys,
+            makeAccentKeys(field),
             make('div', { className: 'acts' },
                 make('button', { className: 'btn' }, 'Tarkista'),
                 make('button', { className: 'btn ghost', formNoValidate: true, value: 'skip' }, 'En tiedä')));

@@ -109,7 +109,7 @@ class AppTestCase(unittest.TestCase):
 
 class PageTest(AppTestCase):
     def test_all_pages_open(self):
-        for url in ('/', '/grammar', '/flashcards', '/review', '/dialogue'):
+        for url in ('/', '/grammar', '/flashcards', '/review', '/dialogue', '/listen'):
             self.page(url)
         for topic in holahola.list_topics():
             self.assertIn('Aloitetaanko kysely?', self.page(f"/grammar/{topic['id']}"))
@@ -119,9 +119,11 @@ class PageTest(AppTestCase):
             self.assertIn(story['title'], self.page(f"/story/{story['id']}"))
         for dialogue in holahola.list_dialogues():
             self.assertIn(dialogue['title'], self.page(f"/dialogue/{dialogue['id']}"))
+        for item in holahola.listening_sets():
+            self.assertIn('startListening', self.page(f"/listen/{item['id']}"))
 
     def test_unknown_ids_give_404(self):
-        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x', '/story/x', '/dialogue/x'):
+        for url in ('/grammar/x', '/topic/x/start', '/quiz/x', '/complete/x', '/flashcards/x', '/story/x', '/dialogue/x', '/listen/x'):
             self.page(url, status=404)
 
 
@@ -216,10 +218,10 @@ class ReviewTest(AppTestCase):
         self.page('/review')
         self.client.get('/review/next')
 
-    def test_missed_question_returns_after_1_3_and_7_days(self):
+    def test_missed_question_returns_after_longer_and_longer_intervals(self):
         self.play('07_por_para', wrong={0})  # "Gracias ___ tu ayuda."
         self.assertIn('Ei kerrattavaa tänään', self.page('/review'))
-        for days in (1, 3, 7):
+        for days in (1, 3, 7, 14, 30, 60):
             self.day += timedelta(days=days - 1)
             self.assertEqual(holahola.due_reviews(holahola.load_progress()), [])
             self.day += timedelta(days=1)

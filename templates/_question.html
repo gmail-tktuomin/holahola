@@ -48,5 +48,6 @@
         <button class="say" type="button" data-say="{{ spoken }}">{% include '_speaker.svg' %}Kuuntele</button>
         {% if question.explanation %}<p>{{ question.explanation }}</p>{% endif %}
         <a class="btn wide" id="next" href="{{ next_url }}">{{ next_label }}</a>
+        <a class="report" href="https://github.com/gmail-tktuomin/holahola/issues/new" target="_blank" rel="noopener" data-report>Ilmoita virheestä</a>
     </div>
     {% endif %}

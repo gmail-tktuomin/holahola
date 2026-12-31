@@ -11,6 +11,7 @@
 {% endblock %}
 {% block scripts %}
 <script src="{{ url_for('static', filename='logic.js') }}"></script>
+<script src="{{ url_for('static', filename='dom.js') }}"></script>
 <script src="{{ url_for('static', filename='dialogue.js') }}"></script>
 <script>startDialogue({{ dialogue | tojson }});</script>
 {% endblock %}

@@ -48,6 +48,17 @@ class SiteFilesTest(unittest.TestCase):
         saved = json.loads((SITE / 'content.json').read_text(encoding='utf-8'))
         self.assertEqual(saved, update_index.content_index(), 'run python update_index.py')
 
+        files = {p.name: json.loads(p.read_text(encoding='utf-8')) for p in (SITE / 'listening').iterdir()
+                 if p.name != '.DS_Store'}
+        self.assertEqual(files, update_index.listening_files(), 'run python update_index.py')
+
+    def test_listening_texts_have_a_recording(self):
+        recorded = make_audio.clips()
+        for item in holahola.listening_sets():
+            self.assertGreater(len(item['items']), 100)
+            for text in item['items']:
+                self.assertIn(make_audio.file_name(text['es']), recorded, text)
+
     def test_page_refers_to_existing_files(self):
         html = (SITE / 'index.html').read_text(encoding='utf-8')
         files = re.findall(r'(?:src|href)="(static/[^"]+)"', html)
@@ -122,10 +133,10 @@ class SameLogicTest(unittest.TestCase):
     def test_review_schedule(self):
         rng = random.Random(3)
         progress, day = {}, date(2026, 12, 20)
-        for _ in range(60):
-            day += timedelta(days=rng.choice((0, 0, 1, 2, 5)))
+        for _ in range(150):
+            day += timedelta(days=rng.choice((0, 0, 1, 2, 5, 20)))
             key = f"w/deck/{rng.randrange(6)}"
-            right, first_step = rng.random() < 0.7, rng.choice((None, 2))
+            right, first_step = rng.random() < 0.7, rng.choice((None, holahola.FIRST_KNOWN_STEP))
             before = json.loads(json.dumps(progress))
             with mock.patch.object(holahola, 'today', lambda: day):
                 holahola.record_review(progress, key, right, first_step)

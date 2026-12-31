@@ -8,10 +8,11 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 
 - **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
 - **Keskustelut:** 10 matkailutilannetta, kuten ravintola, hotelli ja lääkäri. Täydennät omat repliikkisi
+- **Kuuntelu:** kuuntele sana, lause tai repliikki ja kirjoita, mitä kuulit
 - **Kertomukset:** Barcelonan-matka neljässä osassa, yksi kullekin tasolle, suomennoksineen ja äänineen
 - **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi. Lyhyellä kierroksella on kuusi kysymystä
 - **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin, mukana matkailusanastoa esimerkiksi ravintolaan, apteekkiin ja lääkäriin. Yleisimmillä sanoilla on esimerkkilause
-- **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä
+- **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä ja sen jälkeen harvemmin, viimeksi 60 päivän päästä
 - **Ääntäminen:** kuuntele sanat, esimerkit ja oikeat vastaukset. Voit valita sivun alareunasta HolaHolan oman tai laitteesi espanjankielisen äänen
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
 
@@ -49,8 +50,10 @@ Web-based Spanish learning app for Finnish speakers, covering grammar from A1 to
 
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
-- **Daily review**: missed questions and words come back after 1, 3 and 7 days
+- **Daily review**: missed questions and words come back after 1, 3, 7, 14, 30 and 60 days
 - **Conversations**: 10 travel situations where the learner fills in their own lines (`site/dialogues/`)
+- **Listening**: hear a word, a sentence or a line of a conversation and write it down
+- **Error reports**: a link opens a GitHub issue that already names the page and the text
 - **Short rounds**: six random questions of a topic. They do not change the saved result or lose an unfinished quiz
 - **Stories**: a trip to Barcelona in four parts, one for each level, with audio and Finnish translations (`site/stories/`)
 - **Pronunciation**: listen to words, examples and right answers with a recorded voice or the Spanish voice of your device
@@ -132,13 +135,13 @@ Because accents never cost a point, `hablo` is also accepted for `habló`. The r
 
 ## How the daily review works
 
-- A missed question or an unknown word comes back the next day, then after 3 and 7 days. After three right answers in a row it leaves the review.
+- A missed question or an unknown word comes back the next day, then after 3, 7, 14, 30 and 60 days. After six right answers in a row it leaves the review.
 - A wrong answer starts the schedule again.
-- A flashcard known at first sight is checked once more after 7 days.
+- A flashcard known at first sight comes back after 7 days and then follows the same schedule.
 - Practising an item before it is due does not move its schedule forward.
 - Both flashcard directions share the same progress.
 
-The intervals are in `REVIEW_DAYS` in `app.py`.
+The intervals are in `REVIEW_DAYS` in `app.py` and `site/static/logic.js`. Listening exercises and conversations do not add anything to the review.
 
 ## Tests
 
@@ -279,7 +282,7 @@ Until then the app reads a missing text with the voice of the device.
 | `site/questions/`, `site/vocabulary/`, `site/stories/`, `site/dialogues/` | Learning content of both versions |
 | `site/static/` | Stylesheet and scripts; `app.js` and `logic.js` are for the browser version only |
 | `site/static/audio/` | Recordings, written by `make_audio.py`. The file name is a hash of the text |
-| `site/content.json` | List of topics, decks, stories and dialogues, written by `update_index.py` |
+| `site/content.json`, `site/listening/` | List of the content and the texts of the listening exercise, written by `update_index.py` |
 | `wrangler.jsonc` | Cloudflare settings |
 | `tests/` | Automated tests |
 | `design/ui-proposal.html` | Clickable proposal the UI is based on |

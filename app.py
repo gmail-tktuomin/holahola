@@ -83,6 +83,23 @@ def list_dialogues():
     return dialogues
 
 
+def listening_sets():
+    """Texts for the listening exercise. Each one has a recording."""
+    decks = [load_deck(deck['id'])['words'] for deck in list_decks()]
+    # Leave out alternatives and phrases to complete: what is heard must be one answer.
+    words = {w['es']: w['fi'] for deck in decks for w in deck if not re.search(r'[/…(]', w['es'])}
+    sentences = {w['example']['es']: w['example']['fi'] for deck in decks for w in deck if 'example' in w}
+    lines = {line['es']: line['fi'] for d in list_dialogues() for line in load_dialogue(d['id'])['lines']}
+    return [
+        {'id': set_id, 'title': title, 'subtitle': subtitle, 'icon': icon,
+         'items': [{'es': es, 'fi': fi} for es, fi in texts.items()]}
+        for set_id, title, subtitle, icon, texts in (
+            ('sanat', 'Sanat', 'Yksittäisiä sanoja ja lyhyitä fraaseja', '👂', words),
+            ('lauseet', 'Lauseet', 'Lyhyitä arjen lauseita', '💬', sentences),
+            ('repliikit', 'Repliikit', 'Matkan keskusteluista, myös pidempiä', '🧳', lines))
+    ]
+
+
 def load_dialogue(dialogue_id):
     return load_json_or_404(DIALOGUES_DIR / f'{dialogue_id}.json')
 
@@ -253,9 +270,11 @@ def shuffled_options(question, seed):
     return options
 
 
-# Spaced repetition. Missed questions and words come back after 1, 3 and 7 days.
+# Spaced repetition. Missed questions and words come back after 1, 3 and 7 days,
+# then after 14, 30 and 60 days.
 # Entries are keyed by the text itself, so adding content does not mix them up.
-REVIEW_DAYS = [1, 3, 7]
+REVIEW_DAYS = [1, 3, 7, 14, 30, 60]
+FIRST_KNOWN_STEP = 2  # a flashcard known at first sight starts from 7 days
 
 
 def today():
@@ -452,6 +471,19 @@ def dialogue(dialogue_id):
     current = load_dialogue(dialogue_id)
     following = [d for d in list_dialogues() if d['id'] > dialogue_id]
     return render_template('dialogue.html', dialogue=current, following=following[0] if following else None)
+
+
+@app.route('/listen')
+def listening():
+    return render_template('listening.html', sets=listening_sets())
+
+
+@app.route('/listen/<set_id>')
+def listening_round(set_id):
+    current = next((s for s in listening_sets() if s['id'] == set_id), None)
+    if not current:
+        abort(404)
+    return render_template('listening_round.html', current=current)
 
 
 @app.route('/topic/<topic_id>')
@@ -686,7 +718,7 @@ def flashcard_mark(deck_id):
     progress = load_progress()
     set_word_known(progress, deck_id, idx, known)
     # A word known at first sight is checked once more after the longest interval.
-    record_review(progress, word_key(deck_id, words[idx]), known, first_step=len(REVIEW_DAYS) - 1)
+    record_review(progress, word_key(deck_id, words[idx]), known, first_step=FIRST_KNOWN_STEP)
     save_progress(progress)
     return ('', 204)
 

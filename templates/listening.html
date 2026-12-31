@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}HolaHola — Kuuntelu{% endblock %}
+{% block content %}
+<h1>Kuuntelu</h1>
+<p class="muted" style="margin: 8px 0 24px;">Kuuntele ja kirjoita, mitä kuulit. Kierroksella on kahdeksan kohtaa.</p>
+<div class="rows">
+    {% for item in sets %}
+    <a class="row" href="{{ url_for('listening_round', set_id=item.id) }}">
+        <span class="deck-icon" aria-hidden="true">{{ item.icon }}</span>
+        <span><h3>{{ item.title }}</h3><small>{{ item.subtitle }}</small></span>
+        <b></b>
+    </a>
+    {% endfor %}
+</div>
+{% endblock %}

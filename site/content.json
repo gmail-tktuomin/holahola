@@ -516,5 +516,25 @@
    "subtitle": "Varastettu lompakko",
    "icon": "🚓"
   }
+ ],
+ "listening": [
+  {
+   "id": "sanat",
+   "title": "Sanat",
+   "subtitle": "Yksittäisiä sanoja ja lyhyitä fraaseja",
+   "icon": "👂"
+  },
+  {
+   "id": "lauseet",
+   "title": "Lauseet",
+   "subtitle": "Lyhyitä arjen lauseita",
+   "icon": "💬"
+  },
+  {
+   "id": "repliikit",
+   "title": "Repliikit",
+   "subtitle": "Matkan keskusteluista, myös pidempiä",
+   "icon": "🧳"
+  }
  ]
 }

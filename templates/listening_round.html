@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}{{ current.title }} — Kuuntelu{% endblock %}
+{% block content %}
+<div class="narrow">
+    <h1>Kuuntelu: {{ current.title | lower }}</h1>
+    <div id="listening" data-list="{{ url_for('listening') }}"></div>
+    <template id="speaker">{% include '_speaker.svg' %}</template>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='logic.js') }}"></script>
+<script src="{{ url_for('static', filename='dom.js') }}"></script>
+<script src="{{ url_for('static', filename='listen.js') }}"></script>
+<script>startListening({{ current['items'] | tojson }});</script>
+{% endblock %}

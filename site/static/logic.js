@@ -3,7 +3,8 @@
 const Logic = (() => {
     const ARTICLES = new Set(['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas']);
     const VOWELS = new Set('aeiou');
-    const REVIEW_DAYS = [1, 3, 7];
+    const REVIEW_DAYS = [1, 3, 7, 14, 30, 60];
+    const FIRST_KNOWN_STEP = 2; // a flashcard known at first sight starts from 7 days
 
     const accepted = question => [question.answer].flat();
 
@@ -202,7 +203,7 @@ const Logic = (() => {
     };
 
     return {
-        REVIEW_DAYS, accepted, normalize, checkAnswer, bestAnswer, diffAnswer, spokenText, shuffle,
+        FIRST_KNOWN_STEP, accepted, normalize, checkAnswer, bestAnswer, diffAnswer, spokenText, shuffle,
         isoDate, addDays, questionKey, wordKey, recordReview, setWordKnown, dueKeys, nextReviewDay,
     };
 })();

@@ -13,7 +13,7 @@
 
     const SHORT_ROUND = 6; // questions; the same number is in app.py
 
-    let content;        // site/content.json: lists of topics, decks, stories and dialogues
+    let content;        // site/content.json: lists of topics, decks, stories, dialogues and listening exercises
     let reviewed = null; // the review question whose feedback is on screen
     let listeners = new AbortController();
     let visit = 0;
@@ -124,11 +124,17 @@
             <span><small>Kertomus</small><h3 lang="es">${esc(story.title)}</h3><small>${esc(story.subtitle)}</small></span>
             <b>Lue</b>
         </a>`);
-    const DIALOGUES_LINK = `
-        <a class="story-link" href="#/dialogue">
-            <span><h3>Keskustelut</h3><small>Ravintola, hotelli, apteekki ja muita matkan tilanteita</small></span>
-            <b>Harjoittele</b>
-        </a>`;
+    const PRACTICE_LINKS = `
+        <div class="practice">
+            <a class="story-link" href="#/dialogue">
+                <span><h3>Keskustelut</h3><small>Ravintola, hotelli ja muita matkan tilanteita</small></span>
+                <b>Harjoittele</b>
+            </a>
+            <a class="story-link" href="#/listen">
+                <span><h3>Kuuntelu</h3><small>Kuuntele ja kirjoita, mitä kuulit</small></span>
+                <b>Harjoittele</b>
+            </a>
+        </div>`;
     const onDay = day => `${day}${day === 'huomenna' ? '.' : ''}`;
 
     const show = ({ title, nav, html, top = '', keepScroll = false }) => {
@@ -182,6 +188,7 @@
                 <button class="say" type="button" data-say="${esc(spoken)}">${SPEAKER}Kuuntele</button>
                 ${question.explanation ? `<p>${esc(question.explanation)}</p>` : ''}
                 <button class="btn wide" type="button" id="next">${nextLabel}</button>
+                <a class="report" href="https://github.com/gmail-tktuomin/holahola/issues/new" target="_blank" rel="noopener" data-report>Ilmoita virheestä</a>
             </div>` : ''}`;
     };
 
@@ -266,11 +273,11 @@
                         <h2>Päivän kertaus</h2>
                         <p>${due ? `${due} ${due === 1 ? 'kerrattava' : 'kerrattavaa'} tänään.`
                             : nextReview ? `Ei kerrattavaa tänään. Seuraava kertaus on ${onDay(nextReview)}`
-                                : 'Väärin menneet kysymykset ja sanat palaavat tähän 1, 3 ja 7 päivän päästä.'}</p>
+                                : 'Väärin menneet kysymykset ja sanat palaavat tähän 1, 3 ja 7 päivän päästä ja sen jälkeen harvemmin.'}</p>
                     </div>
                     ${due ? '<a class="btn" href="#/review">Aloita kertaus</a>' : ''}
                 </section>
-                ${DIALOGUES_LINK}
+                ${PRACTICE_LINKS}
                 ${each(levels(topics), ([level, group]) => `
                 <section class="level">
                     <div class="level-head"><h2>${esc(level)}</h2><span>${group.filter(t => t.done).length}/${group.length} valmiina</span></div>
@@ -437,6 +444,35 @@
         };
     };
 
+    const listeningPage = () => () => show({
+        title: 'Kuuntelu', nav: 'quiz', html: `
+        <h1>Kuuntelu</h1>
+        <p class="muted" style="margin: 8px 0 24px;">Kuuntele ja kirjoita, mitä kuulit. Kierroksella on kahdeksan kohtaa.</p>
+        <div class="rows">${each(content.listening, item => `
+            <a class="row" href="#/listen/${item.id}">
+                <span class="deck-icon" aria-hidden="true">${item.icon}</span>
+                <span><h3>${esc(item.title)}</h3><small>${esc(item.subtitle)}</small></span>
+                <b></b>
+            </a>`)}
+        </div>`,
+    });
+
+    const listeningRoundPage = async id => {
+        const items = await fetchJson(`listening/${id}.json`);
+        return () => {
+            const { title } = content.listening.find(s => s.id === id);
+            show({
+                title: `Kuuntelu: ${title.toLowerCase()}`, nav: 'quiz', html: `
+                <div class="narrow">
+                    <h1>Kuuntelu: ${esc(title.toLowerCase())}</h1>
+                    <div id="listening" data-list="#/listen"></div>
+                    <template id="speaker">${SPEAKER}</template>
+                </div>`,
+            });
+            startListening(items);
+        };
+    };
+
     const quizPage = async (id, short = false) => {
         const topic = await fetchTopic(id);
         const start = (only = null) => {
@@ -556,7 +592,7 @@
                     <div class="narrow">
                         <h1>Ei kerrattavaa tänään</h1>
                         <p style="margin-top: 14px;">${next ? `Seuraava kertaus on ${onDay(next)}`
-                            : 'Väärin menneet kysymykset ja sanat tulevat tänne kerrattaviksi 1, 3 ja 7 päivän päästä.'}</p>
+                            : 'Väärin menneet kysymykset ja sanat tulevat tänne kerrattaviksi 1, 3 ja 7 päivän päästä ja sen jälkeen harvemmin.'}</p>
                         <div class="acts">
                             <a class="btn" href="#/">Kyselyt</a>
                             <a class="btn ghost" href="#/cards">Sanakortit</a>
@@ -618,7 +654,7 @@
             title: 'Sanakortit', nav: 'cards', html: `
             <h1>Sanakortit</h1>
             <p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
-            ${DIALOGUES_LINK}
+            ${PRACTICE_LINKS}
             <div class="rows" style="margin-top: 24px;">${each(content.decks, deck => {
                 const known = progress[`flash_${deck.id}`]?.known ?? 0;
                 return `
@@ -662,9 +698,9 @@
                 save: async (index, isKnown) => {
                     const progress = loadProgress();
                     Logic.setWordKnown(progress, id, index, isKnown);
-                    // A word known at first sight is checked once more after the longest interval.
+                    // A word known at first sight skips the shortest intervals.
                     Logic.recordReview(progress, Logic.wordKey(id, deck.words[index]), isKnown, today(),
-                        Logic.REVIEW_DAYS.length - 1);
+                        Logic.FIRST_KNOWN_STEP);
                     saveProgress(progress);
                 },
             }, signal);
@@ -699,6 +735,9 @@
         }
         if (page === 'cards') return !id ? decksPage : findDeck(id) ? deckPage : missingPage;
         if (page === 'story') return content.stories.some(s => s.id === id) ? storyPage : missingPage;
+        if (page === 'listen') {
+            return !id ? listeningPage : content.listening.some(s => s.id === id) ? listeningRoundPage : missingPage;
+        }
         return page === 'review' ? reviewPage : missingPage;
     };
 
