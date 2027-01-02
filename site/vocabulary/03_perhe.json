@@ -3,6 +3,7 @@
   "title": "Perhe ja ihmiset",
   "subtitle": "Sukulaisuussanat ja ihmisistä puhuminen",
   "icon": "👨‍👩‍👧",
+  "group": "Ihmiset ja terveys",
   "words": [
     {"fi": "äiti", "es": "la madre", "example": {"es": "Mi madre trabaja en un hospital.", "fi": "Äitini on työssä sairaalassa."}},
     {"fi": "isä", "es": "el padre", "example": {"es": "Mi padre cocina muy bien.", "fi": "Isäni laittaa oikein hyvää ruokaa."}},

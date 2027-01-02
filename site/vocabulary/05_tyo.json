@@ -3,6 +3,7 @@
   "title": "Työ ja opiskelu",
   "subtitle": "Ammatit, toimisto ja koulutus",
   "icon": "💼",
+  "group": "Työ, koulu ja yhteiskunta",
   "words": [
     {"fi": "työ", "es": "el trabajo"},
     {"fi": "toimisto", "es": "la oficina"},

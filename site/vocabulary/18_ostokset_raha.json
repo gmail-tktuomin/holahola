@@ -3,6 +3,7 @@
   "title": "Ostokset ja raha",
   "subtitle": "Kaupassa ja pankissa asiointi",
   "icon": "💶",
+  "group": "Koti ja arki",
   "words": [
     {"fi": "raha", "es": "el dinero"},
     {"fi": "hinta", "es": "el precio"},

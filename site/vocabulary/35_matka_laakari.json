@@ -3,6 +3,7 @@
   "title": "Matkalla: lääkärissä",
   "subtitle": "Oireiden kertominen ja vastaanotolla asiointi",
   "icon": "🩺",
+  "group": "Matkalla",
   "words": [
     {"fi": "terveyskeskus", "es": "el centro de salud"},
     {"fi": "odotushuone", "es": "la sala de espera"},

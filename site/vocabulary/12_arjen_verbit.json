@@ -3,6 +3,7 @@
   "title": "Arjen verbit",
   "subtitle": "Mitä teemme joka päivä",
   "icon": "⏰",
+  "group": "Verbit ja adjektiivit",
   "words": [
     {"fi": "herätä", "es": "despertarse", "example": {"es": "Me despierto a las siete.", "fi": "Herään seitsemältä."}},
     {"fi": "nousta sängystä", "es": "levantarse", "example": {"es": "El domingo me levanto tarde.", "fi": "Sunnuntaina nousen myöhään."}},

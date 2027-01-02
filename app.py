@@ -668,6 +668,7 @@ def list_decks():
             'title': data['title'],
             'subtitle': data['subtitle'],
             'icon': data.get('icon', '📚'),
+            'group': data['group'],
             'total': len(data['words']),
         })
     return decks
@@ -685,7 +686,15 @@ def flashcards():
         dp = progress.get(f'flash_{d["id"]}', {})
         d['known'] = dp.get('known', 0)
         d['pct'] = round(dp.get('known', 0) / d['total'] * 100) if d['total'] else 0
-    return render_template('flashcards.html', decks=decks)
+    groups = []
+    for title in dict.fromkeys(d['group'] for d in decks):
+        members = [d for d in decks if d['group'] == title]
+        known, total = sum(d['known'] for d in members), sum(d['total'] for d in members)
+        groups.append({'title': title, 'decks': members, 'known': known, 'total': total,
+                       'open': 0 < known < total})
+    if not any(g['open'] for g in groups):
+        groups[0]['open'] = True
+    return render_template('flashcards.html', groups=groups)
 
 
 @app.route('/flashcards/<deck_id>')

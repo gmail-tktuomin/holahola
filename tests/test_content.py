@@ -68,6 +68,11 @@ class DeckTest(unittest.TestCase):
                 self.assertTrue(all(w['fi'] and w['es'] for w in words))
                 self.assertEqual(len({w['fi'] for w in words}), len(words))
 
+    def test_a_word_is_in_one_deck_only(self):
+        words = Counter(w['es'] for d in holahola.list_decks() for w in holahola.load_deck(d['id'])['words'])
+        self.assertEqual([es for es, n in words.items() if n > 1], [])
+        self.assertGreaterEqual(len(words), 2000)
+
 
 class StoryTest(unittest.TestCase):
     def test_every_level_has_a_complete_story(self):

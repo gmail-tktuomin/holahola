@@ -3,6 +3,7 @@
   "title": "Perusverbit",
   "subtitle": "Tärkeimmät verbit perusmuodossa",
   "icon": "🔑",
+  "group": "Verbit ja adjektiivit",
   "words": [
     {"fi": "olla (pysyvä ominaisuus)", "es": "ser", "example": {"es": "Soy de Finlandia.", "fi": "Olen Suomesta."}},
     {"fi": "olla (tila tai sijainti)", "es": "estar", "example": {"es": "Estamos en el hotel.", "fi": "Olemme hotellissa."}},

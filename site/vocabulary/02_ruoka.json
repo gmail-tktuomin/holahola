@@ -3,6 +3,7 @@
   "title": "Ruoka ja juoma",
   "subtitle": "Ravintoloissa ja kaupassa tarvittavaa sanastoa",
   "icon": "🍽️",
+  "group": "Ruoka ja juoma",
   "words": [
     {"fi": "leipä", "es": "el pan", "example": {"es": "Compro el pan en la panadería.", "fi": "Ostan leivän leipomosta."}},
     {"fi": "liha", "es": "la carne", "example": {"es": "No como carne.", "fi": "En syö lihaa."}},

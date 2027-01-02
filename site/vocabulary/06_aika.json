@@ -3,6 +3,7 @@
   "title": "Aika ja kalenteri",
   "subtitle": "Viikonpäivät, kuukaudet ja ajan ilmaisut",
   "icon": "📅",
+  "group": "Perusteet",
   "words": [
     {"fi": "maanantai", "es": "el lunes", "example": {"es": "El lunes empiezo un curso nuevo.", "fi": "Maanantaina aloitan uuden kurssin."}},
     {"fi": "tiistai", "es": "el martes", "example": {"es": "El martes tengo una reunión.", "fi": "Tiistaina minulla on kokous."}},

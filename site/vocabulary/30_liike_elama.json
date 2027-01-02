@@ -3,6 +3,7 @@
   "title": "Liike-elämä",
   "subtitle": "Yritykset, myynti ja projektit",
   "icon": "📈",
+  "group": "Työ, koulu ja yhteiskunta",
   "words": [
     {"fi": "yritys", "es": "la empresa"},
     {"fi": "myynti", "es": "las ventas"},

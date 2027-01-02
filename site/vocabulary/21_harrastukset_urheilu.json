@@ -3,6 +3,7 @@
   "title": "Harrastukset ja urheilu",
   "subtitle": "Vapaa-aika ja liikunta",
   "icon": "⚽",
+  "group": "Luonto ja vapaa-aika",
   "words": [
     {"fi": "urheilu", "es": "el deporte"},
     {"fi": "jalkapallo", "es": "el fútbol"},

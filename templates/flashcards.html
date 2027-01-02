@@ -4,13 +4,20 @@
 <h1>Sanakortit</h1>
 <p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
 {% include '_practice_links.html' %}
-<div class="rows" style="margin-top: 24px;">
-    {% for deck in decks %}
+<div class="deck-groups">
+{% for group in groups %}
+<details class="deck-group"{% if group.open %} open{% endif %}>
+    <summary><h2>{{ group.title }}</h2><span>{{ group.decks | length }} pakkaa · {{ group.known }}/{{ group.total }}</span></summary>
+    <div class="rows">
+    {% for deck in group.decks %}
     <a class="row" href="{{ url_for('flashcard_study', deck_id=deck.id) }}">
         <span class="deck-icon" aria-hidden="true">{{ deck.icon }}</span>
         <span><h3>{{ deck.title }}</h3><small>{{ deck.subtitle }}</small><span class="meter"><i style="width: {{ deck.pct }}%"></i></span></span>
         <b>{{ deck.known }}/{{ deck.total }}</b>
     </a>
     {% endfor %}
+    </div>
+</details>
+{% endfor %}
 </div>
 {% endblock %}

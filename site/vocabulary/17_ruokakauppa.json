@@ -3,6 +3,7 @@
   "title": "Vihannekset, hedelmät ja herkut",
   "subtitle": "Lisää sanoja ruokakauppaan",
   "icon": "🛒",
+  "group": "Ruoka ja juoma",
   "words": [
     {"fi": "salaatti", "es": "la ensalada"},
     {"fi": "salaatti (lehtisalaatti)", "es": "la lechuga"},

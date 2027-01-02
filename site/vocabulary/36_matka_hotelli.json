@@ -3,6 +3,7 @@
   "title": "Matkalla: hotellissa",
   "subtitle": "Sisäänkirjautuminen, huone ja ongelmat",
   "icon": "🏨",
+  "group": "Matkalla",
   "words": [
     {"fi": "minulla on varaus nimellä…", "es": "tengo una reserva a nombre de…"},
     {"fi": "onko teillä vapaita huoneita?", "es": "¿tienen habitaciones libres?"},

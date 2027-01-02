@@ -3,6 +3,7 @@
   "title": "Matkalla: apteekissa",
   "subtitle": "Lääkkeet, oireet ja hoitotarvikkeet",
   "icon": "💊",
+  "group": "Matkalla",
   "words": [
     {"fi": "missä on lähin apteekki?", "es": "¿dónde está la farmacia más cercana?"},
     {"fi": "päivystävä apteekki", "es": "la farmacia de guardia"},

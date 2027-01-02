@@ -3,6 +3,7 @@
   "title": "Kaupungilla",
   "subtitle": "Paikkoja ja palveluja kaupungissa",
   "icon": "🏙️",
+  "group": "Koti ja arki",
   "words": [
     {"fi": "katu", "es": "la calle"},
     {"fi": "aukio", "es": "la plaza"},

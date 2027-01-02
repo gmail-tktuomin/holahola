@@ -3,6 +3,7 @@
   "title": "Keittiö ja ruokapöytä",
   "subtitle": "Astiat, ateriat ja ruoanlaitto",
   "icon": "🍳",
+  "group": "Ruoka ja juoma",
   "words": [
     {"fi": "lautanen", "es": "el plato"},
     {"fi": "lasi", "es": "el vaso"},

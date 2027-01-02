@@ -3,6 +3,7 @@
   "title": "Eläimet",
   "subtitle": "Kotieläimiä ja villieläimiä",
   "icon": "🦁",
+  "group": "Luonto ja vapaa-aika",
   "words": [
     {"fi": "eläin", "es": "el animal"},
     {"fi": "lemmikki", "es": "la mascota"},

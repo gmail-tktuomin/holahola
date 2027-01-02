@@ -3,6 +3,7 @@
   "title": "Vaatteet ja asusteet",
   "subtitle": "Mitä puet päällesi",
   "icon": "👗",
+  "group": "Koti ja arki",
   "words": [
     {"fi": "vaatteet", "es": "la ropa"},
     {"fi": "paita / kauluspaita", "es": "la camisa"},

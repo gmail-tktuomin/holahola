@@ -3,6 +3,7 @@
   "title": "Ajattelu ja viestintä",
   "subtitle": "Puhumisen ja ajattelemisen verbejä",
   "icon": "💬",
+  "group": "Verbit ja adjektiivit",
   "words": [
     {"fi": "puhua", "es": "hablar", "example": {"es": "Hablo un poco de español.", "fi": "Puhun vähän espanjaa."}},
     {"fi": "kysyä", "es": "preguntar", "example": {"es": "Voy a preguntar el precio.", "fi": "Aion kysyä hintaa."}},

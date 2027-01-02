@@ -3,6 +3,7 @@
   "title": "Sidesanat ja adverbit",
   "subtitle": "Pienet sanat, jotka sitovat lauseet yhteen",
   "icon": "🔗",
+  "group": "Perusteet",
   "words": [
     {"fi": "ja", "es": "y"},
     {"fi": "tai", "es": "o"},

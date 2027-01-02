@@ -3,6 +3,7 @@
   "title": "Matkalla: hätätilanteet",
   "subtitle": "Avun pyytäminen, varkaudet ja kadonneet tavarat",
   "icon": "🆘",
+  "group": "Matkalla",
   "words": [
     {"fi": "apua!", "es": "¡socorro! / ¡ayuda!"},
     {"fi": "soittakaa ambulanssi!", "es": "¡llame a una ambulancia!"},

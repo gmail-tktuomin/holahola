@@ -3,6 +3,7 @@
   "title": "Kulttuuri ja media",
   "subtitle": "Musiikki, elokuvat, kirjat ja uutiset",
   "icon": "🎭",
+  "group": "Luonto ja vapaa-aika",
   "words": [
     {"fi": "kirja", "es": "el libro"},
     {"fi": "romaani", "es": "la novela"},

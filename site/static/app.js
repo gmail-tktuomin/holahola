@@ -650,13 +650,24 @@
 
     const decksPage = () => () => {
         const progress = loadProgress();
+        const knownIn = deck => progress[`flash_${deck.id}`]?.known ?? 0;
+        const sum = numbers => numbers.reduce((a, b) => a + b, 0);
+        const groups = [...new Set(content.decks.map(d => d.group))].map(title => {
+            const decks = content.decks.filter(d => d.group === title);
+            const known = sum(decks.map(knownIn)), total = sum(decks.map(d => d.total));
+            return { title, decks, known, total, open: known > 0 && known < total };
+        });
+        if (!groups.some(g => g.open)) groups[0].open = true;
         show({
             title: 'Sanakortit', nav: 'cards', html: `
             <h1>Sanakortit</h1>
             <p class="muted" style="margin: 8px 0 24px;">Suomesta espanjaksi tai toisin päin. Valitse aihepiiri.</p>
             ${PRACTICE_LINKS}
-            <div class="rows" style="margin-top: 24px;">${each(content.decks, deck => {
-                const known = progress[`flash_${deck.id}`]?.known ?? 0;
+            <div class="deck-groups">${each(groups, group => `
+            <details class="deck-group"${group.open ? ' open' : ''}>
+                <summary><h2>${esc(group.title)}</h2><span>${group.decks.length} pakkaa · ${group.known}/${group.total}</span></summary>
+                <div class="rows">${each(group.decks, deck => {
+                const known = knownIn(deck);
                 return `
                 <a class="row" href="#/cards/${deck.id}">
                     <span class="deck-icon" aria-hidden="true">${deck.icon}</span>
@@ -664,7 +675,8 @@
                         <span class="meter"><i style="width: ${Math.round(known / deck.total * 100)}%"></i></span></span>
                     <b>${known}/${deck.total}</b>
                 </a>`;
-            })}</div>`,
+            })}</div>
+            </details>`)}</div>`,
         });
     };
 

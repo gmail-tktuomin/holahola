@@ -3,6 +3,7 @@
   "title": "Kodin tavarat",
   "subtitle": "Esineitä ja kotitöitä",
   "icon": "🧹",
+  "group": "Koti ja arki",
   "words": [
     {"fi": "matto", "es": "la alfombra"},
     {"fi": "verho", "es": "la cortina"},

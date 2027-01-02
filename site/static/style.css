@@ -73,6 +73,15 @@ header a[aria-current] { box-shadow: inset 0 -3px var(--sun); border-radius: 0; 
 .level-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
 .level-head span { color: var(--muted); }
 .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.deck-groups { margin-top: 24px; border-bottom: 1px solid var(--line); }
+.deck-group { border-top: 1px solid var(--line); }
+.deck-group summary { display: flex; align-items: baseline; gap: 10px; padding: 14px 0; cursor: pointer; list-style: none; }
+.deck-group summary::-webkit-details-marker { display: none; }
+.deck-group summary::before { content: "▸"; transition: transform .2s; }
+.deck-group[open] summary::before { transform: rotate(90deg); }
+.deck-group summary:hover { background: var(--soft); }
+.deck-group summary span { margin-left: auto; color: var(--muted); white-space: nowrap; }
+.deck-group .rows { margin-bottom: 20px; }
 .row { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 14px; align-items: center; color: inherit; text-decoration: none; border-top: 1px solid var(--line); padding: 12px 0; transition: background .2s; }
 .row:hover { background: var(--soft); }
 .row-tile { width: 56px; height: 56px; }

@@ -8,7 +8,7 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 
 - **Kielioppi:** säännöt, taulukot ja esimerkit 20 aiheesta, tasot A1–B2
 - **Kyselyt:** 415 kysymystä, joihin saat heti palautteen ja selityksen suomeksi. Jos aikaa on vähän, valitse kuuden kysymyksen lyhyt kierros
-- **Sanakortit:** 1000 sanaa ja fraasia 38 pakassa, suomesta espanjaksi tai toisin päin. Yleisimmillä sanoilla on esimerkkilause
+- **Sanakortit:** 2000 sanaa ja fraasia 78 pakassa, suomesta espanjaksi tai toisin päin. Yleisimmillä sanoilla on esimerkkilause
 - **Keskustelut:** 10 matkailutilannetta, kuten ravintola, hotelli ja lääkäri. Täydennät omat repliikkisi
 - **Kuuntelu:** kuuntele sana, lause tai repliikki ja kirjoita, mitä kuulit
 - **Kertomukset:** Barcelonan-matka neljässä osassa, yksi kullekin tasolle, suomennoksineen ja äänineen
@@ -59,7 +59,7 @@ The Spanish texts were written with the help of AI and have not yet been checked
 - **Grammar lessons**: rules, step-by-step guides, tables and examples for 20 topics; each lesson ends with an offer to start the quiz
 - **Quizzes**: 415 questions across the same 20 topics, which can be started directly without the lesson
 - **Short rounds**: six random questions of a topic. They do not change the saved result or lose an unfinished quiz
-- **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 1000 words and phrases in 38 themed decks, including eight for travel situations. The 225 most common words have an example sentence
+- **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 2000 words and phrases in 78 themed decks, including 18 for travel situations. 450 of them, mostly common words, have an example sentence
 - **Conversations**: 10 travel situations where the learner fills in their own lines
 - **Listening**: hear a word, a sentence or a line of a conversation and write it down
 - **Stories**: a trip to Barcelona in four parts, one for each level, with audio and Finnish translations
@@ -188,46 +188,86 @@ The tests check the grading rules, the review schedule and the page flow. They a
 
 ## Vocabulary decks
 
-| # | Deck | Words |
-|---|---|---|
-| 1 | Perussanat ja fraasit | 30 |
-| 2 | Ruoka ja juoma | 30 |
-| 3 | Perhe ja ihmiset | 30 |
-| 4 | Koti ja asuminen | 30 |
-| 5 | Työ ja opiskelu | 30 |
-| 6 | Aika ja kalenteri | 30 |
-| 7 | Luonto ja sää | 30 |
-| 8 | Liikenne ja matkailu | 30 |
-| 9 | Terveys ja keho | 30 |
-| 10 | Adjektiivit | 30 |
-| 11 | Perusverbit | 25 |
-| 12 | Arjen verbit | 25 |
-| 13 | Ajattelu ja viestintä | 25 |
-| 14 | Vaatteet ja asusteet | 25 |
-| 15 | Tunteet ja luonne | 25 |
-| 16 | Keittiö ja ruokapöytä | 25 |
-| 17 | Vihannekset, hedelmät ja herkut | 25 |
-| 18 | Ostokset ja raha | 25 |
-| 19 | Kaupungilla | 25 |
-| 20 | Teknologia ja internet | 25 |
-| 21 | Harrastukset ja urheilu | 25 |
-| 22 | Kulttuuri ja media | 25 |
-| 23 | Eläimet | 25 |
-| 24 | Keho ja hyvinvointi | 25 |
-| 25 | Kodin tavarat | 25 |
-| 26 | Yhteiskunta | 25 |
-| 27 | Numerot ja määrät | 25 |
-| 28 | Sidesanat ja adverbit | 25 |
-| 29 | Arjen fraasit | 25 |
-| 30 | Liike-elämä | 25 |
-| 31 | Matkalla: ravintolassa | 25 |
-| 32 | Matkalla: kaupassa | 25 |
-| 33 | Matkalla: apteekissa | 25 |
-| 34 | Matkalla: museossa ja nähtävyyksillä | 25 |
-| 35 | Matkalla: lääkärissä | 25 |
-| 36 | Matkalla: hotellissa | 25 |
-| 37 | Matkalla: lentokentällä ja liikenteessä | 25 |
-| 38 | Matkalla: hätätilanteet | 25 |
+| # | Deck | Group | Words |
+|---|---|---|---|
+| 1 | Perussanat ja fraasit | Perusteet | 30 |
+| 2 | Ruoka ja juoma | Ruoka ja juoma | 30 |
+| 3 | Perhe ja ihmiset | Ihmiset ja terveys | 30 |
+| 4 | Koti ja asuminen | Koti ja arki | 30 |
+| 5 | Työ ja opiskelu | Työ, koulu ja yhteiskunta | 30 |
+| 6 | Aika ja kalenteri | Perusteet | 30 |
+| 7 | Luonto ja sää | Luonto ja vapaa-aika | 30 |
+| 8 | Liikenne ja matkailu | Matkalla | 30 |
+| 9 | Terveys ja keho | Ihmiset ja terveys | 30 |
+| 10 | Adjektiivit | Verbit ja adjektiivit | 30 |
+| 11 | Perusverbit | Verbit ja adjektiivit | 25 |
+| 12 | Arjen verbit | Verbit ja adjektiivit | 25 |
+| 13 | Ajattelu ja viestintä | Verbit ja adjektiivit | 25 |
+| 14 | Vaatteet ja asusteet | Koti ja arki | 25 |
+| 15 | Tunteet ja luonne | Ihmiset ja terveys | 25 |
+| 16 | Keittiö ja ruokapöytä | Ruoka ja juoma | 25 |
+| 17 | Vihannekset, hedelmät ja herkut | Ruoka ja juoma | 25 |
+| 18 | Ostokset ja raha | Koti ja arki | 25 |
+| 19 | Kaupungilla | Koti ja arki | 25 |
+| 20 | Teknologia ja internet | Työ, koulu ja yhteiskunta | 25 |
+| 21 | Harrastukset ja urheilu | Luonto ja vapaa-aika | 25 |
+| 22 | Kulttuuri ja media | Luonto ja vapaa-aika | 25 |
+| 23 | Eläimet | Luonto ja vapaa-aika | 25 |
+| 24 | Keho ja hyvinvointi | Ihmiset ja terveys | 25 |
+| 25 | Kodin tavarat | Koti ja arki | 25 |
+| 26 | Yhteiskunta | Työ, koulu ja yhteiskunta | 25 |
+| 27 | Numerot ja määrät | Perusteet | 25 |
+| 28 | Sidesanat ja adverbit | Perusteet | 25 |
+| 29 | Arjen fraasit | Perusteet | 25 |
+| 30 | Liike-elämä | Työ, koulu ja yhteiskunta | 25 |
+| 31 | Matkalla: ravintolassa | Matkalla | 25 |
+| 32 | Matkalla: kaupassa | Matkalla | 25 |
+| 33 | Matkalla: apteekissa | Matkalla | 25 |
+| 34 | Matkalla: museossa ja nähtävyyksillä | Matkalla | 25 |
+| 35 | Matkalla: lääkärissä | Matkalla | 25 |
+| 36 | Matkalla: hotellissa | Matkalla | 25 |
+| 37 | Matkalla: lentokentällä ja liikenteessä | Matkalla | 25 |
+| 38 | Matkalla: hätätilanteet | Matkalla | 25 |
+| 39 | Verbit: liikkuminen | Verbit ja adjektiivit | 25 |
+| 40 | Verbit: tekeminen | Verbit ja adjektiivit | 25 |
+| 41 | Verbit: tunteet | Verbit ja adjektiivit | 25 |
+| 42 | Verbit: keho ja aistit | Verbit ja adjektiivit | 25 |
+| 43 | Verbit: ihmisten kesken | Verbit ja adjektiivit | 25 |
+| 44 | Verbit: ajattelu ja muutos | Verbit ja adjektiivit | 25 |
+| 45 | Pronominit | Perusteet | 25 |
+| 46 | Paikka ja suunta | Perusteet | 25 |
+| 47 | Milloin ja miten | Perusteet | 25 |
+| 48 | Yleiset sanat | Perusteet | 25 |
+| 49 | Elämä ja tunteet | Ihmiset ja terveys | 25 |
+| 50 | Kieli ja viestintä | Koti ja arki | 25 |
+| 51 | Päivä ja vuodenajat | Koti ja arki | 25 |
+| 52 | Pikkutavarat | Koti ja arki | 25 |
+| 53 | Mitat ja muodot | Verbit ja adjektiivit | 25 |
+| 54 | Liha, kala ja äyriäiset | Ruoka ja juoma | 25 |
+| 55 | Kuivakaappi ja mausteet | Ruoka ja juoma | 25 |
+| 56 | Hedelmät, pähkinät ja kasvikset | Ruoka ja juoma | 25 |
+| 57 | Espanjan ruoat ja juomat | Ruoka ja juoma | 25 |
+| 58 | Maut ja ruoanlaitto | Ruoka ja juoma | 25 |
+| 59 | Adjektiivit: vastakohdat | Verbit ja adjektiivit | 25 |
+| 60 | Adjektiivit: millainen se on? | Verbit ja adjektiivit | 25 |
+| 61 | Värit ja materiaalit | Verbit ja adjektiivit | 25 |
+| 62 | Ulkonäkö ja luonne | Ihmiset ja terveys | 25 |
+| 63 | Kodin osat ja kotityöt | Koti ja arki | 25 |
+| 64 | Ammatit ja työpaikka | Työ, koulu ja yhteiskunta | 25 |
+| 65 | Koulu ja oppiaineet | Työ, koulu ja yhteiskunta | 25 |
+| 66 | Suku ja ihmissuhteet | Ihmiset ja terveys | 25 |
+| 67 | Keho: lisää ruumiinosia | Ihmiset ja terveys | 25 |
+| 68 | Terveys: vaivat ja hoito | Ihmiset ja terveys | 25 |
+| 69 | Matkalla: rannalla | Matkalla | 25 |
+| 70 | Matkalla: tapasbaarissa | Matkalla | 25 |
+| 71 | Matkalla: autolla | Matkalla | 25 |
+| 72 | Matkalla: vanhassakaupungissa | Matkalla | 25 |
+| 73 | Matkalla: loma-asunnossa | Matkalla | 25 |
+| 74 | Matkalla: retkellä | Matkalla | 25 |
+| 75 | Matkalla: torilla ja tuliaisostoksilla | Matkalla | 25 |
+| 76 | Matkalla: illanvietto ja ottelut | Matkalla | 25 |
+| 77 | Matkalla: puhelin, netti ja raha | Matkalla | 25 |
+| 78 | Matkalla: lasten kanssa | Matkalla | 25 |
 
 ## Adding questions
 
@@ -261,7 +301,7 @@ The lesson is under `grammar` in the same topic file. Each item in `sections` ha
 
 ## Adding vocabulary
 
-Each deck is a JSON file in `site/vocabulary/`. Add to the `words` array:
+Each deck is a JSON file in `site/vocabulary/`. Its `group` is the heading it is listed under. Add to the `words` array:
 
 ```json
 { "fi": "koira", "es": "el perro", "example": { "es": "El perro duerme.", "fi": "Koira nukkuu." } }

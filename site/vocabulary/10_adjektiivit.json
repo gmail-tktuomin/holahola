@@ -3,6 +3,7 @@
   "title": "Adjektiivit",
   "subtitle": "Tärkeimmät kuvailusanat ja vastakohtaparit",
   "icon": "🎨",
+  "group": "Verbit ja adjektiivit",
   "words": [
     {"fi": "iso / suuri", "es": "grande", "example": {"es": "Barcelona es una ciudad grande.", "fi": "Barcelona on iso kaupunki."}},
     {"fi": "pieni", "es": "pequeño / pequeña", "example": {"es": "Vivo en un piso pequeño.", "fi": "Asun pienessä asunnossa."}},

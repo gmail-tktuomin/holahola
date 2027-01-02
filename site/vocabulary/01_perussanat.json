@@ -3,8 +3,9 @@
   "title": "Perussanat ja fraasit",
   "subtitle": "Tervehdykset, numeroita, värejä ja arjen sanoja",
   "icon": "👋",
+  "group": "Perusteet",
   "words": [
-    {"fi": "hei / hola", "es": "hola", "example": {"es": "¡Hola, Marta! ¿Qué tal?", "fi": "Hei, Marta! Mitä kuuluu?"}},
+    {"fi": "hei", "es": "hola", "example": {"es": "¡Hola, Marta! ¿Qué tal?", "fi": "Hei, Marta! Mitä kuuluu?"}},
     {"fi": "näkemiin", "es": "adiós", "example": {"es": "Adiós, nos vemos el lunes.", "fi": "Näkemiin, nähdään maanantaina."}},
     {"fi": "kiitos", "es": "gracias", "example": {"es": "Gracias por tu ayuda.", "fi": "Kiitos avustasi."}},
     {"fi": "ole hyvä / ei kestä", "es": "de nada", "example": {"es": "De nada, ha sido un placer.", "fi": "Ei kestä, ilo oli minun puolellani."}},

@@ -3,6 +3,7 @@
   "title": "Keho ja hyvinvointi",
   "subtitle": "Lisää kehosta ja terveydestä",
   "icon": "💪",
+  "group": "Ihmiset ja terveys",
   "words": [
     {"fi": "hiukset", "es": "el pelo / el cabello"},
     {"fi": "kaula / niska", "es": "el cuello"},

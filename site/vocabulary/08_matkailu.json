@@ -3,6 +3,7 @@
   "title": "Liikenne ja matkailu",
   "subtitle": "Kulkuvälineet, suunnat ja matkustaminen",
   "icon": "✈️",
+  "group": "Matkalla",
   "words": [
     {"fi": "auto", "es": "el coche"},
     {"fi": "bussi", "es": "el autobús"},
@@ -18,7 +19,7 @@
     {"fi": "satama", "es": "el puerto"},
     {"fi": "hotelli", "es": "el hotel"},
     {"fi": "vastaanotto", "es": "la recepción"},
-    {"fi": "huone", "es": "la habitación"},
+    {"fi": "matkustaja", "es": "el pasajero / la pasajera"},
     {"fi": "passi", "es": "el pasaporte"},
     {"fi": "lippu", "es": "el billete"},
     {"fi": "matka", "es": "el viaje"},

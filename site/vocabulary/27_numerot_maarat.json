@@ -3,6 +3,7 @@
   "title": "Numerot ja määrät",
   "subtitle": "Lisää lukuja, järjestyksiä ja määriä",
   "icon": "🔢",
+  "group": "Perusteet",
   "words": [
     {"fi": "kuusi (luku)", "es": "seis"},
     {"fi": "seitsemän", "es": "siete"},

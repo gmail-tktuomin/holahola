@@ -3,6 +3,7 @@
   "title": "Yhteiskunta",
   "subtitle": "Politiikka, oikeus ja yhteiset asiat",
   "icon": "🏛️",
+  "group": "Työ, koulu ja yhteiskunta",
   "words": [
     {"fi": "hallitus", "es": "el gobierno"},
     {"fi": "laki", "es": "la ley"},

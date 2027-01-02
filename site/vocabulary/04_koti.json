@@ -3,6 +3,7 @@
   "title": "Koti ja asuminen",
   "subtitle": "Huoneet, huonekalut ja kodinkoneet",
   "icon": "🏠",
+  "group": "Koti ja arki",
   "words": [
     {"fi": "asunto / koti", "es": "el piso / el hogar"},
     {"fi": "talo", "es": "la casa"},

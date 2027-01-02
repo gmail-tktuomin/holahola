@@ -3,6 +3,7 @@
   "title": "Tunteet ja luonne",
   "subtitle": "Miltä tuntuu ja millainen ihminen on",
   "icon": "😊",
+  "group": "Ihmiset ja terveys",
   "words": [
     {"fi": "vihainen", "es": "enfadado / enfadada"},
     {"fi": "huolestunut", "es": "preocupado / preocupada"},

@@ -3,6 +3,7 @@
   "title": "Teknologia ja internet",
   "subtitle": "Laitteet, verkko ja sovellukset",
   "icon": "💻",
+  "group": "Työ, koulu ja yhteiskunta",
   "words": [
     {"fi": "matkapuhelin", "es": "el móvil"},
     {"fi": "kannettava tietokone", "es": "el portátil"},

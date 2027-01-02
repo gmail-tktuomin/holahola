@@ -3,6 +3,7 @@
   "title": "Terveys ja keho",
   "subtitle": "Kehonosat, oireet ja lääkärissä",
   "icon": "🏥",
+  "group": "Ihmiset ja terveys",
   "words": [
     {"fi": "pää", "es": "la cabeza"},
     {"fi": "kasvot", "es": "la cara"},
@@ -25,7 +26,7 @@
     {"fi": "flunssa", "es": "la gripe"},
     {"fi": "allergia", "es": "la alergia"},
     {"fi": "kipua / sattuu", "es": "el dolor / duele"},
-    {"fi": "lääkäri", "es": "el médico / la médica"},
+    {"fi": "varvas", "es": "el dedo del pie"},
     {"fi": "sairaala", "es": "el hospital"},
     {"fi": "apteekki", "es": "la farmacia"},
     {"fi": "lääke", "es": "el medicamento"},
@@ -33,6 +34,6 @@
     {"fi": "verenpaine", "es": "la presión arterial"},
     {"fi": "leikkaus", "es": "la operación"},
     {"fi": "haavoittunut", "es": "herido / herida"},
-    {"fi": "terve", "es": "sano / sana"}
+    {"fi": "näkö", "es": "la vista"}
   ]
 }

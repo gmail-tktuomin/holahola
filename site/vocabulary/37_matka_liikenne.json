@@ -3,6 +3,7 @@
   "title": "Matkalla: lentokentällä ja liikenteessä",
   "subtitle": "Liput, aikataulut ja reitin kysyminen",
   "icon": "🚆",
+  "group": "Matkalla",
   "words": [
     {"fi": "menolippu", "es": "el billete de ida"},
     {"fi": "menopaluulippu", "es": "el billete de ida y vuelta"},

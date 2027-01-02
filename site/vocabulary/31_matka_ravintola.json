@@ -3,6 +3,7 @@
   "title": "Matkalla: ravintolassa",
   "subtitle": "Pöydän varaus, tilaaminen ja maksaminen",
   "icon": "🍷",
+  "group": "Matkalla",
   "words": [
     {"fi": "pöytä kahdelle, kiitos", "es": "una mesa para dos, por favor"},
     {"fi": "minulla on varaus", "es": "tengo una reserva"},

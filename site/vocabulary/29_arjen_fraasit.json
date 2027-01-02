@@ -3,6 +3,7 @@
   "title": "Arjen fraasit",
   "subtitle": "Valmiita lauseita keskusteluun",
   "icon": "🗣️",
+  "group": "Perusteet",
   "words": [
     {"fi": "mitä kuuluu?", "es": "¿qué tal? / ¿cómo estás?"},
     {"fi": "hauska tavata", "es": "encantado / encantada"},

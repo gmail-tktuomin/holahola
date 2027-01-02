@@ -167,6 +167,7 @@
    "title": "Perussanat ja fraasit",
    "subtitle": "Tervehdykset, numeroita, värejä ja arjen sanoja",
    "icon": "👋",
+   "group": "Perusteet",
    "total": 30
   },
   {
@@ -174,6 +175,7 @@
    "title": "Ruoka ja juoma",
    "subtitle": "Ravintoloissa ja kaupassa tarvittavaa sanastoa",
    "icon": "🍽️",
+   "group": "Ruoka ja juoma",
    "total": 30
   },
   {
@@ -181,6 +183,7 @@
    "title": "Perhe ja ihmiset",
    "subtitle": "Sukulaisuussanat ja ihmisistä puhuminen",
    "icon": "👨‍👩‍👧",
+   "group": "Ihmiset ja terveys",
    "total": 30
   },
   {
@@ -188,6 +191,7 @@
    "title": "Koti ja asuminen",
    "subtitle": "Huoneet, huonekalut ja kodinkoneet",
    "icon": "🏠",
+   "group": "Koti ja arki",
    "total": 30
   },
   {
@@ -195,6 +199,7 @@
    "title": "Työ ja opiskelu",
    "subtitle": "Ammatit, toimisto ja koulutus",
    "icon": "💼",
+   "group": "Työ, koulu ja yhteiskunta",
    "total": 30
   },
   {
@@ -202,6 +207,7 @@
    "title": "Aika ja kalenteri",
    "subtitle": "Viikonpäivät, kuukaudet ja ajan ilmaisut",
    "icon": "📅",
+   "group": "Perusteet",
    "total": 30
   },
   {
@@ -209,6 +215,7 @@
    "title": "Luonto ja sää",
    "subtitle": "Maisemat, eläimet ja sääsanasto",
    "icon": "🌿",
+   "group": "Luonto ja vapaa-aika",
    "total": 30
   },
   {
@@ -216,6 +223,7 @@
    "title": "Liikenne ja matkailu",
    "subtitle": "Kulkuvälineet, suunnat ja matkustaminen",
    "icon": "✈️",
+   "group": "Matkalla",
    "total": 30
   },
   {
@@ -223,6 +231,7 @@
    "title": "Terveys ja keho",
    "subtitle": "Kehonosat, oireet ja lääkärissä",
    "icon": "🏥",
+   "group": "Ihmiset ja terveys",
    "total": 30
   },
   {
@@ -230,6 +239,7 @@
    "title": "Adjektiivit",
    "subtitle": "Tärkeimmät kuvailusanat ja vastakohtaparit",
    "icon": "🎨",
+   "group": "Verbit ja adjektiivit",
    "total": 30
   },
   {
@@ -237,6 +247,7 @@
    "title": "Perusverbit",
    "subtitle": "Tärkeimmät verbit perusmuodossa",
    "icon": "🔑",
+   "group": "Verbit ja adjektiivit",
    "total": 25
   },
   {
@@ -244,6 +255,7 @@
    "title": "Arjen verbit",
    "subtitle": "Mitä teemme joka päivä",
    "icon": "⏰",
+   "group": "Verbit ja adjektiivit",
    "total": 25
   },
   {
@@ -251,6 +263,7 @@
    "title": "Ajattelu ja viestintä",
    "subtitle": "Puhumisen ja ajattelemisen verbejä",
    "icon": "💬",
+   "group": "Verbit ja adjektiivit",
    "total": 25
   },
   {
@@ -258,6 +271,7 @@
    "title": "Vaatteet ja asusteet",
    "subtitle": "Mitä puet päällesi",
    "icon": "👗",
+   "group": "Koti ja arki",
    "total": 25
   },
   {
@@ -265,6 +279,7 @@
    "title": "Tunteet ja luonne",
    "subtitle": "Miltä tuntuu ja millainen ihminen on",
    "icon": "😊",
+   "group": "Ihmiset ja terveys",
    "total": 25
   },
   {
@@ -272,6 +287,7 @@
    "title": "Keittiö ja ruokapöytä",
    "subtitle": "Astiat, ateriat ja ruoanlaitto",
    "icon": "🍳",
+   "group": "Ruoka ja juoma",
    "total": 25
   },
   {
@@ -279,6 +295,7 @@
    "title": "Vihannekset, hedelmät ja herkut",
    "subtitle": "Lisää sanoja ruokakauppaan",
    "icon": "🛒",
+   "group": "Ruoka ja juoma",
    "total": 25
   },
   {
@@ -286,6 +303,7 @@
    "title": "Ostokset ja raha",
    "subtitle": "Kaupassa ja pankissa asiointi",
    "icon": "💶",
+   "group": "Koti ja arki",
    "total": 25
   },
   {
@@ -293,6 +311,7 @@
    "title": "Kaupungilla",
    "subtitle": "Paikkoja ja palveluja kaupungissa",
    "icon": "🏙️",
+   "group": "Koti ja arki",
    "total": 25
   },
   {
@@ -300,6 +319,7 @@
    "title": "Teknologia ja internet",
    "subtitle": "Laitteet, verkko ja sovellukset",
    "icon": "💻",
+   "group": "Työ, koulu ja yhteiskunta",
    "total": 25
   },
   {
@@ -307,6 +327,7 @@
    "title": "Harrastukset ja urheilu",
    "subtitle": "Vapaa-aika ja liikunta",
    "icon": "⚽",
+   "group": "Luonto ja vapaa-aika",
    "total": 25
   },
   {
@@ -314,6 +335,7 @@
    "title": "Kulttuuri ja media",
    "subtitle": "Musiikki, elokuvat, kirjat ja uutiset",
    "icon": "🎭",
+   "group": "Luonto ja vapaa-aika",
    "total": 25
   },
   {
@@ -321,6 +343,7 @@
    "title": "Eläimet",
    "subtitle": "Kotieläimiä ja villieläimiä",
    "icon": "🦁",
+   "group": "Luonto ja vapaa-aika",
    "total": 25
   },
   {
@@ -328,6 +351,7 @@
    "title": "Keho ja hyvinvointi",
    "subtitle": "Lisää kehosta ja terveydestä",
    "icon": "💪",
+   "group": "Ihmiset ja terveys",
    "total": 25
   },
   {
@@ -335,6 +359,7 @@
    "title": "Kodin tavarat",
    "subtitle": "Esineitä ja kotitöitä",
    "icon": "🧹",
+   "group": "Koti ja arki",
    "total": 25
   },
   {
@@ -342,6 +367,7 @@
    "title": "Yhteiskunta",
    "subtitle": "Politiikka, oikeus ja yhteiset asiat",
    "icon": "🏛️",
+   "group": "Työ, koulu ja yhteiskunta",
    "total": 25
   },
   {
@@ -349,6 +375,7 @@
    "title": "Numerot ja määrät",
    "subtitle": "Lisää lukuja, järjestyksiä ja määriä",
    "icon": "🔢",
+   "group": "Perusteet",
    "total": 25
   },
   {
@@ -356,6 +383,7 @@
    "title": "Sidesanat ja adverbit",
    "subtitle": "Pienet sanat, jotka sitovat lauseet yhteen",
    "icon": "🔗",
+   "group": "Perusteet",
    "total": 25
   },
   {
@@ -363,6 +391,7 @@
    "title": "Arjen fraasit",
    "subtitle": "Valmiita lauseita keskusteluun",
    "icon": "🗣️",
+   "group": "Perusteet",
    "total": 25
   },
   {
@@ -370,6 +399,7 @@
    "title": "Liike-elämä",
    "subtitle": "Yritykset, myynti ja projektit",
    "icon": "📈",
+   "group": "Työ, koulu ja yhteiskunta",
    "total": 25
   },
   {
@@ -377,6 +407,7 @@
    "title": "Matkalla: ravintolassa",
    "subtitle": "Pöydän varaus, tilaaminen ja maksaminen",
    "icon": "🍷",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -384,6 +415,7 @@
    "title": "Matkalla: kaupassa",
    "subtitle": "Asiointi, sovittaminen ja palauttaminen",
    "icon": "🛍️",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -391,6 +423,7 @@
    "title": "Matkalla: apteekissa",
    "subtitle": "Lääkkeet, oireet ja hoitotarvikkeet",
    "icon": "💊",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -398,6 +431,7 @@
    "title": "Matkalla: museossa ja nähtävyyksillä",
    "subtitle": "Liput, opastukset ja käytännöt",
    "icon": "🖼️",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -405,6 +439,7 @@
    "title": "Matkalla: lääkärissä",
    "subtitle": "Oireiden kertominen ja vastaanotolla asiointi",
    "icon": "🩺",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -412,6 +447,7 @@
    "title": "Matkalla: hotellissa",
    "subtitle": "Sisäänkirjautuminen, huone ja ongelmat",
    "icon": "🏨",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -419,6 +455,7 @@
    "title": "Matkalla: lentokentällä ja liikenteessä",
    "subtitle": "Liput, aikataulut ja reitin kysyminen",
    "icon": "🚆",
+   "group": "Matkalla",
    "total": 25
   },
   {
@@ -426,6 +463,327 @@
    "title": "Matkalla: hätätilanteet",
    "subtitle": "Avun pyytäminen, varkaudet ja kadonneet tavarat",
    "icon": "🆘",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "39_verbit_liike",
+   "title": "Verbit: liikkuminen",
+   "subtitle": "Nousta, laskeutua, kääntyä ja pysähtyä",
+   "icon": "🚶",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "40_verbit_tekeminen",
+   "title": "Verbit: tekeminen",
+   "subtitle": "Aloittaa, korjata, lähettää ja muita arjen toimia",
+   "icon": "🛠️",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "41_verbit_tunteet",
+   "title": "Verbit: tunteet",
+   "subtitle": "Pitää, pelätä, nauttia ja kaivata",
+   "icon": "❤️",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "42_verbit_keho",
+   "title": "Verbit: keho ja aistit",
+   "subtitle": "Katsoa, koskea, hengittää ja pukea",
+   "icon": "👀",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "43_verbit_ihmiset",
+   "title": "Verbit: ihmisten kesken",
+   "subtitle": "Kutsua, tervehtiä, sopia ja halata",
+   "icon": "🤝",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "44_verbit_ajattelu",
+   "title": "Verbit: ajattelu ja muutos",
+   "subtitle": "Tarkoittaa, onnistua, parantaa ja riippua",
+   "icon": "🧠",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "45_pronominit",
+   "title": "Pronominit",
+   "subtitle": "Minä, sinä, tämä, joku ja kukaan",
+   "icon": "👉",
+   "group": "Perusteet",
+   "total": 25
+  },
+  {
+   "id": "46_paikka_suunta",
+   "title": "Paikka ja suunta",
+   "subtitle": "Sisällä, edessä, vieressä ja muut pikkusanat",
+   "icon": "🧭",
+   "group": "Perusteet",
+   "total": 25
+  },
+  {
+   "id": "47_aika_tapa",
+   "title": "Milloin ja miten",
+   "subtitle": "Pian, äkkiä, hyvin ja esimerkiksi",
+   "icon": "⏳",
+   "group": "Perusteet",
+   "total": 25
+  },
+  {
+   "id": "48_yleiset_sanat",
+   "title": "Yleiset sanat",
+   "subtitle": "Asia, ongelma, syy ja muut, joita tarvitset aina",
+   "icon": "💡",
+   "group": "Perusteet",
+   "total": 25
+  },
+  {
+   "id": "49_elama",
+   "title": "Elämä ja tunteet",
+   "subtitle": "Elämänvaiheet, ihmiset ja tunteet",
+   "icon": "🌱",
+   "group": "Ihmiset ja terveys",
+   "total": 25
+  },
+  {
+   "id": "50_kieli",
+   "title": "Kieli ja viestintä",
+   "subtitle": "Sana, lause, kysymys ja vastaus",
+   "icon": "🗣️",
+   "group": "Koti ja arki",
+   "total": 25
+  },
+  {
+   "id": "51_paiva_vuosi",
+   "title": "Päivä ja vuodenajat",
+   "subtitle": "Aamu, ilta, kesä ja juhlapyhät",
+   "icon": "🍂",
+   "group": "Koti ja arki",
+   "total": 25
+  },
+  {
+   "id": "52_pikkutavarat",
+   "title": "Pikkutavarat",
+   "subtitle": "Kynä, sateenvarjo, paristo ja vetoketju",
+   "icon": "🎒",
+   "group": "Koti ja arki",
+   "total": 25
+  },
+  {
+   "id": "53_mitat_muodot",
+   "title": "Mitat ja muodot",
+   "subtitle": "Koko, paino, ympyrä ja pala",
+   "icon": "📐",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "54_liha_kala",
+   "title": "Liha, kala ja äyriäiset",
+   "subtitle": "Kalatiskin ja lihatiskin sanat",
+   "icon": "🐟",
+   "group": "Ruoka ja juoma",
+   "total": 25
+  },
+  {
+   "id": "55_kuivakaappi",
+   "title": "Kuivakaappi ja mausteet",
+   "subtitle": "Jauhot, hunaja, pippuri ja muut perustarvikkeet",
+   "icon": "🧂",
+   "group": "Ruoka ja juoma",
+   "total": 25
+  },
+  {
+   "id": "56_hedelmat_pahkinat",
+   "title": "Hedelmät, pähkinät ja kasvikset",
+   "subtitle": "Lisää hedelmätiskin sanoja",
+   "icon": "🍒",
+   "group": "Ruoka ja juoma",
+   "total": 25
+  },
+  {
+   "id": "57_ruokalajit_juomat",
+   "title": "Espanjan ruoat ja juomat",
+   "subtitle": "Paella, gazpacho, churrot ja kahvit",
+   "icon": "🥘",
+   "group": "Ruoka ja juoma",
+   "total": 25
+  },
+  {
+   "id": "58_maut_laitto",
+   "title": "Maut ja ruoanlaitto",
+   "subtitle": "Paistettu, tulinen, tuore ja keittiön verbit",
+   "icon": "👩‍🍳",
+   "group": "Ruoka ja juoma",
+   "total": 25
+  },
+  {
+   "id": "59_adjektiivit_perus",
+   "title": "Adjektiivit: vastakohdat",
+   "subtitle": "Täysi ja tyhjä, puhdas ja likainen",
+   "icon": "⚖️",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "60_adjektiivit_lisaa",
+   "title": "Adjektiivit: millainen se on?",
+   "subtitle": "Kuuluisa, mukava, samanlainen ja mahtava",
+   "icon": "✨",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "61_varit_materiaalit",
+   "title": "Värit ja materiaalit",
+   "subtitle": "Harmaa, ruskea, puu, nahka ja lasi",
+   "icon": "🎨",
+   "group": "Verbit ja adjektiivit",
+   "total": 25
+  },
+  {
+   "id": "62_ulkonako_luonne",
+   "title": "Ulkonäkö ja luonne",
+   "subtitle": "Millainen ihminen hän on?",
+   "icon": "🧔",
+   "group": "Ihmiset ja terveys",
+   "total": 25
+  },
+  {
+   "id": "63_kodin_osat",
+   "title": "Kodin osat ja kotityöt",
+   "subtitle": "Pistorasia, tiskiallas, pyykit ja muutto",
+   "icon": "🏠",
+   "group": "Koti ja arki",
+   "total": 25
+  },
+  {
+   "id": "64_ammatit_tyopaikka",
+   "title": "Ammatit ja työpaikka",
+   "subtitle": "Sähköasentaja, kampaaja, vuoro ja tehtävä",
+   "icon": "👷",
+   "group": "Työ, koulu ja yhteiskunta",
+   "total": 25
+  },
+  {
+   "id": "65_koulu",
+   "title": "Koulu ja oppiaineet",
+   "subtitle": "Luokka, harjoitus, historia ja kokeet",
+   "icon": "🏫",
+   "group": "Työ, koulu ja yhteiskunta",
+   "total": 25
+  },
+  {
+   "id": "66_suku",
+   "title": "Suku ja ihmissuhteet",
+   "subtitle": "Lapsenlapset, apet, langot ja vieraat",
+   "icon": "👪",
+   "group": "Ihmiset ja terveys",
+   "total": 25
+  },
+  {
+   "id": "67_keho_lisaa",
+   "title": "Keho: lisää ruumiinosia",
+   "subtitle": "Otsa, ranne, lihas ja maksa",
+   "icon": "🦵",
+   "group": "Ihmiset ja terveys",
+   "total": 25
+  },
+  {
+   "id": "68_terveys_lisaa",
+   "title": "Terveys: vaivat ja hoito",
+   "subtitle": "Rokotus, kipsi, stressi ja mustelma",
+   "icon": "🩹",
+   "group": "Ihmiset ja terveys",
+   "total": 25
+  },
+  {
+   "id": "69_matka_ranta",
+   "title": "Matkalla: rannalla",
+   "subtitle": "Aurinkovarjo, liput, meduusat ja rantabaari",
+   "icon": "🏖️",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "70_matka_tapas",
+   "title": "Matkalla: tapasbaarissa",
+   "subtitle": "Tilaaminen tiskiltä ja tavalliset annokset",
+   "icon": "🍢",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "71_matka_auto",
+   "title": "Matkalla: autolla",
+   "subtitle": "Vuokraus, tankkaus, tiet ja pysäköinti",
+   "icon": "🚗",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "72_matka_vanhakaupunki",
+   "title": "Matkalla: vanhassakaupungissa",
+   "subtitle": "Nähtävyydet, kujat ja näköalapaikat",
+   "icon": "🏰",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "73_matka_loma_asunto",
+   "title": "Matkalla: loma-asunnossa",
+   "subtitle": "Avaimet, viat ja asiat isännän kanssa",
+   "icon": "🔑",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "74_matka_retket",
+   "title": "Matkalla: retkellä",
+   "subtitle": "Polut, lautat, köysiradat ja luonto",
+   "icon": "🥾",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "75_matka_tuliaiset",
+   "title": "Matkalla: torilla ja tuliaisostoksilla",
+   "subtitle": "Käsitöitä, postikortteja ja hinnan kysyminen",
+   "icon": "🛍️",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "76_matka_ilta",
+   "title": "Matkalla: illanvietto ja ottelut",
+   "subtitle": "Konsertit, flamenco, jalkapallo ja yöelämä",
+   "icon": "🎟️",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "77_matka_puhelin_raha",
+   "title": "Matkalla: puhelin, netti ja raha",
+   "subtitle": "SIM-kortti, lataus, adapteri ja automaatti",
+   "icon": "📶",
+   "group": "Matkalla",
+   "total": 25
+  },
+  {
+   "id": "78_matka_lasten_kanssa",
+   "title": "Matkalla: lasten kanssa",
+   "subtitle": "Rattaat, leikkipuisto ja lasten ruoka",
+   "icon": "👶",
+   "group": "Matkalla",
    "total": 25
   }
  ],

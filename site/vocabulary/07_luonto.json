@@ -3,6 +3,7 @@
   "title": "Luonto ja sää",
   "subtitle": "Maisemat, eläimet ja sääsanasto",
   "icon": "🌿",
+  "group": "Luonto ja vapaa-aika",
   "words": [
     {"fi": "aurinko", "es": "el sol"},
     {"fi": "kuu", "es": "la luna"},

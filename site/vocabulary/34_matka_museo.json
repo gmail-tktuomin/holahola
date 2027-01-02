@@ -3,6 +3,7 @@
   "title": "Matkalla: museossa ja nähtävyyksillä",
   "subtitle": "Liput, opastukset ja käytännöt",
   "icon": "🖼️",
+  "group": "Matkalla",
   "words": [
     {"fi": "kaksi lippua, kiitos", "es": "dos entradas, por favor"},
     {"fi": "lipunmyynti / lippuluukku", "es": "la taquilla"},
