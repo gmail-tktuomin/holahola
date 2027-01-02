@@ -127,11 +127,12 @@ th { color: var(--muted); white-space: nowrap; }
 .story-link b { flex: none; color: var(--band); text-decoration: underline; }
 .story-link:hover b { text-decoration-thickness: 3px; }
 .story-info { margin: 8px 0 20px; }
-.story-part { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 6px 16px; border-top: 1px solid var(--line); padding: 18px 0 10px; }
+.story-part { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 6px 16px; border-top: 1px solid var(--line); padding: 18px 0; }
 .story-part > p { font-size: 21px; }
 .story-part .say { align-self: start; background: var(--soft); }
-.story-part summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--band); font-weight: 700; text-decoration: underline; cursor: pointer; }
-.story-part details p { padding-bottom: 10px; color: var(--muted); }
+.story-translation { border-top: 1px solid var(--line); padding: 10px 0; }
+.story-translation summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--band); font-weight: 700; text-decoration: underline; cursor: pointer; }
+.story-translation p { padding: 8px 0; }
 .story-words { margin: 24px 0 12px; }
 
 /* Conversations */

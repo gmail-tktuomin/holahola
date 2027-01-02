@@ -116,7 +116,9 @@ class PageTest(AppTestCase):
         for deck in holahola.list_decks():
             self.page(f"/flashcards/{deck['id']}")
         for story in holahola.list_stories():
-            self.assertIn(story['title'], self.page(f"/story/{story['id']}"))
+            page = self.page(f"/story/{story['id']}")
+            self.assertIn(story['title'], page)
+            self.assertEqual(page.count('Koko tekstin suomennos'), 1)
         for dialogue in holahola.list_dialogues():
             self.assertIn(dialogue['title'], self.page(f"/dialogue/{dialogue['id']}"))
         for item in holahola.listening_sets():

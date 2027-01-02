@@ -1,0 +1,82 @@
+{
+  "level": "B2",
+  "title": "La receta que faltaba",
+  "subtitle": "Vararikon partaalla oleva ravintola ja vanha vihko",
+  "focus": "si-lauseet, relatiivipronominit, objektipronominit ja verbiperifraasit",
+  "paragraphs": [
+    {
+      "es": "El restaurante de los Ferrer, que había abierto en 1962, estaba a punto de cerrar. Cada noche había menos mesas ocupadas y más facturas encima de la barra. Lola, la nieta de los fundadores, llevaba meses buscando una solución que no encontraba.",
+      "fi": "Ferrerien ravintola, joka oli avattu vuonna 1962, oli lopettamaisillaan. Joka ilta oli vähemmän varattuja pöytiä ja enemmän laskuja baaritiskillä. Lola, perustajien lapsenlapsi, oli kuukausia etsinyt ratkaisua löytämättä sitä."
+    },
+    {
+      "es": "—Si cambiáramos la carta, vendría gente joven —insistía su hermano Nico, a quien le encantaban las modas—. Podríamos servir sushi, hamburguesas, lo que sea. Lola no lo veía claro. Si dejaban de ser ellos mismos, ¿para qué iban a seguir?",
+      "fi": "– Jos vaihtaisimme ruokalistan, tänne tulisi nuoria, intti hänen veljensä Nico, joka rakasti muoti-ilmiöitä. – Voisimme tarjoilla sushia, hampurilaisia, mitä vain. Lola ei ollut vakuuttunut. Jos he lakkaisivat olemasta oma itsensä, miksi he edes jatkaisivat?"
+    },
+    {
+      "es": "Un lunes, mientras vaciaban el almacén, apareció una caja en la que nadie se había fijado nunca. Dentro había un cuaderno lleno de manchas de aceite. Era el de la abuela Remedios, cuyos guisos seguían recordando los clientes más antiguos.",
+      "fi": "Eräänä maanantaina, kun he tyhjensivät varastoa, esiin tuli laatikko, johon kukaan ei ollut koskaan kiinnittänyt huomiota. Sisällä oli vihko täynnä öljytahroja. Se oli mummo Remediosin, jonka patoja vanhimmat asiakkaat yhä muistelivat."
+    },
+    {
+      "es": "Fueron pasando las páginas en silencio. Estaban todas las recetas menos una: la del arroz negro, el plato que había hecho famoso al restaurante. Donde debía estar, alguien había arrancado la hoja.",
+      "fi": "He selailivat sivuja hiljaa. Kaikki reseptit olivat tallella paitsi yksi: mustan riisin, annoksen, joka oli tehnyt ravintolasta kuuluisan. Siitä kohdasta, missä sen olisi pitänyt olla, joku oli repinyt sivun irti."
+    },
+    {
+      "es": "—Se la di yo a Vicente —confesó su madre cuando se lo preguntaron—. Trabajó aquí veinte años. Cuando se jubiló, no quiso dinero. Me pidió la receta y no supe decirle que no.",
+      "fi": "– Minä annoin sen Vicentelle, heidän äitinsä tunnusti, kun he kysyivät asiasta. – Hän työskenteli täällä kaksikymmentä vuotta. Kun hän jäi eläkkeelle, hän ei halunnut rahaa. Hän pyysi minulta reseptiä, enkä osannut kieltäytyä."
+    },
+    {
+      "es": "Vicente, que ya había cumplido ochenta y seis años, los recibió en su cocina con el delantal puesto. No quiso devolverles la hoja. —Si os la diera, la copiaríais mal —dijo muy serio—. Volved el sábado y os lo enseñaré. Las recetas no se leen, se miran.",
+      "fi": "Vicente, joka oli jo täyttänyt kahdeksankymmentäkuusi, otti heidät vastaan keittiössään esiliina yllään. Hän ei suostunut palauttamaan sivua. – Jos antaisin sen teille, jäljittelisitte sitä huonosti, hän sanoi hyvin vakavana. – Tulkaa takaisin lauantaina, niin opetan teille. Reseptejä ei lueta, niitä katsotaan."
+    },
+    {
+      "es": "Volvieron aquel sábado y los cuatro siguientes. Nico, que al principio miraba el móvil, acabó tomando notas. Vicente los corregía, se reía de ellos y les contaba historias de una abuela que ellos apenas habían conocido.",
+      "fi": "He palasivat sinä lauantaina ja neljänä seuraavana. Nico, joka alussa katseli kännykkäänsä, päätyi tekemään muistiinpanoja. Vicente korjasi heitä, nauroi heille ja kertoi tarinoita mummosta, jonka he olivat hädin tuskin tunteneet."
+    },
+    {
+      "es": "En la carta nueva hay un solo plato los viernes: el arroz negro de Vicente. Hay que reservar con tres semanas de antelación. Si alguien pregunta por el secreto, Lola señala la mesa del fondo, donde un señor mayor prueba el arroz, piensa un momento y siempre dice lo mismo: «Le falta algo».",
+      "fi": "Uudella ruokalistalla on perjantaisin vain yksi annos: Vicenten musta riisi. Pöytä on varattava kolme viikkoa etukäteen. Jos joku kysyy salaisuutta, Lola osoittaa perällä olevaa pöytää, jossa iäkäs herra maistaa riisiä, miettii hetken ja sanoo aina saman: ”Jotain puuttuu.”"
+    }
+  ],
+  "words": [
+    {
+      "es": "estar a punto de",
+      "fi": "olla tekemäisillään jotakin"
+    },
+    {
+      "es": "la factura",
+      "fi": "lasku"
+    },
+    {
+      "es": "el almacén",
+      "fi": "varasto"
+    },
+    {
+      "es": "la mancha",
+      "fi": "tahra"
+    },
+    {
+      "es": "el guiso",
+      "fi": "pata, muhennos"
+    },
+    {
+      "es": "arrancar",
+      "fi": "repiä irti"
+    },
+    {
+      "es": "jubilarse",
+      "fi": "jäädä eläkkeelle"
+    },
+    {
+      "es": "el delantal",
+      "fi": "esiliina"
+    },
+    {
+      "es": "apenas",
+      "fi": "hädin tuskin"
+    },
+    {
+      "es": "con antelación",
+      "fi": "etukäteen"
+    }
+  ]
+}

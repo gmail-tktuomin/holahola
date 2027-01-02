@@ -11,7 +11,7 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 - **Sanakortit:** 2000 sanaa ja fraasia 78 pakassa, suomesta espanjaksi tai toisin päin. Yleisimmillä sanoilla on esimerkkilause
 - **Keskustelut:** 10 matkailutilannetta, kuten ravintola, hotelli ja lääkäri. Täydennät omat repliikkisi
 - **Kuuntelu:** kuuntele sana, lause tai repliikki ja kirjoita, mitä kuulit
-- **Kertomukset:** Barcelonan-matka neljässä osassa, yksi kullekin tasolle, suomennoksineen ja äänineen
+- **Kertomukset:** 12 lyhyttä kertomusta, kolme kullekin tasolle. Kappaleet voi kuunnella, ja suomennos on tekstin lopussa
 - **Päivän kertaus:** väärin menneet kysymykset ja sanat palaavat 1, 3 ja 7 päivän päästä ja sen jälkeen harvemmin, viimeksi 60 päivän päästä
 - **Ääntäminen:** voit valita sivun alareunasta HolaHolan oman tai laitteesi espanjankielisen äänen
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
@@ -62,7 +62,7 @@ The Spanish texts were written with the help of AI and have not yet been checked
 - **Vocabulary flashcards**: Finnish → Spanish or Spanish → Finnish, 2000 words and phrases in 78 themed decks, including 18 for travel situations. 450 of them, mostly common words, have an example sentence
 - **Conversations**: 10 travel situations where the learner fills in their own lines
 - **Listening**: hear a word, a sentence or a line of a conversation and write it down
-- **Stories**: a trip to Barcelona in four parts, one for each level, with audio and Finnish translations
+- **Stories**: 12 short stories, three for each level, with audio and a Finnish translation after the text
 - **Daily review**: missed questions and words come back after 1, 3, 7, 14, 30 and 60 days
 - **Pronunciation**: a recorded voice, or the Spanish voice of your device
 - **Tile wall**: every topic is an azulejo tile that gets painted when the topic is completed

@@ -1,0 +1,66 @@
+{
+  "level": "A1",
+  "title": "Un día en mi barrio",
+  "subtitle": "Pablon arkipäivä Madridissa ja uusi naapuri",
+  "focus": "preesens, artikkelit ja adjektiivit",
+  "paragraphs": [
+    {
+      "es": "Me llamo Pablo y vivo en Madrid. Mi barrio es antiguo y tranquilo. Mi piso es pequeño, pero tiene un balcón con muchas plantas.",
+      "fi": "Nimeni on Pablo, ja asun Madridissa. Kaupunginosani on vanha ja rauhallinen. Asuntoni on pieni, mutta siinä on parveke, jolla on paljon kasveja."
+    },
+    {
+      "es": "Tengo un perro negro. Se llama Rayo, pero no es muy rápido. Por la mañana caminamos por el parque y Rayo saluda a todos los perros.",
+      "fi": "Minulla on musta koira. Sen nimi on Rayo (Salama), mutta se ei ole kovin nopea. Aamulla kävelemme puistossa, ja Rayo tervehtii kaikkia koiria."
+    },
+    {
+      "es": "Trabajo en una librería. Abrimos a las diez. Los clientes preguntan, compran libros y hablan del tiempo. La señora Carmen compra una novela cada semana. ¡Lee mucho!",
+      "fi": "Työskentelen kirjakaupassa. Avaamme kymmeneltä. Asiakkaat kyselevät, ostavat kirjoja ja puhuvat säästä. Rouva Carmen ostaa romaanin joka viikko. Hän lukee paljon!"
+    },
+    {
+      "es": "A las dos como en el bar de Antonio. La sopa es barata y muy buena. Antonio siempre canta en la cocina. Canta mal, pero es muy simpático.",
+      "fi": "Kahdelta syön Antonion baarissa. Keitto on halpaa ja oikein hyvää. Antonio laulaa aina keittiössä. Hän laulaa huonosti, mutta on todella mukava."
+    },
+    {
+      "es": "Por la tarde hay una chica nueva en la puerta de mi edificio. Lleva dos maletas grandes y una guitarra roja. El ascensor no funciona.",
+      "fi": "Iltapäivällä taloni ovella on uusi tyttö. Hänellä on kaksi isoa matkalaukkua ja punainen kitara. Hissi ei toimi."
+    },
+    {
+      "es": "—Hola, soy Lucía, la vecina nueva —dice. —Yo soy Pablo. ¿Necesitas ayuda? Subimos las maletas al cuarto piso. Por la noche escucho una guitarra. Lucía toca muy bien. ¡Qué suerte!",
+      "fi": "– Hei, olen Lucía, uusi naapuri, hän sanoo. – Minä olen Pablo. Tarvitsetko apua? Kannamme matkalaukut neljänteen kerrokseen. Illalla kuulen kitaran soittoa. Lucía soittaa oikein hyvin. Mikä onni!"
+    }
+  ],
+  "words": [
+    {
+      "es": "el balcón",
+      "fi": "parveke"
+    },
+    {
+      "es": "la librería",
+      "fi": "kirjakauppa"
+    },
+    {
+      "es": "el cliente",
+      "fi": "asiakas"
+    },
+    {
+      "es": "barato / barata",
+      "fi": "halpa"
+    },
+    {
+      "es": "el edificio",
+      "fi": "rakennus, talo"
+    },
+    {
+      "es": "el ascensor",
+      "fi": "hissi"
+    },
+    {
+      "es": "la vecina",
+      "fi": "naapuri (nainen)"
+    },
+    {
+      "es": "¡qué suerte!",
+      "fi": "mikä onni!"
+    }
+  ]
+}

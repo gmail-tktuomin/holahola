@@ -333,8 +333,11 @@
                     <section class="story-part">
                         <p lang="es">${esc(part.es)}</p>
                         <button class="say icon" type="button" data-say="${esc(part.es)}" aria-label="Kuuntele kappale ${i + 1}">${SPEAKER}</button>
-                        <details><summary>Suomennos</summary><p>${esc(part.fi)}</p></details>
                     </section>`)}
+                    <details class="story-translation">
+                        <summary>Koko tekstin suomennos</summary>
+                        ${each(story.paragraphs, part => `<p>${esc(part.fi)}</p>`)}
+                    </details>
                     <h2 class="story-words">Sanoja kertomuksesta</h2>
                     <div class="examples">${each(story.words, word => `
                         <div class="example">

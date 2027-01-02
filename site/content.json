@@ -795,9 +795,33 @@
    "level": "A1"
   },
   {
+   "id": "a1_mi_barrio",
+   "title": "Un día en mi barrio",
+   "subtitle": "Pablon arkipäivä Madridissa ja uusi naapuri",
+   "level": "A1"
+  },
+  {
+   "id": "a1_tarta",
+   "title": "La tarta de la abuela",
+   "subtitle": "Syntymäpäivät, iso perhe ja kadonnut kakku",
+   "level": "A1"
+  },
+  {
    "id": "a2_museo_playa",
    "title": "Un día de arte y playa",
    "subtitle": "Picasso-museo, vanha kahvila, paella ja uintia",
+   "level": "A2"
+  },
+  {
+   "id": "a2_sierra",
+   "title": "Un fin de semana en la sierra",
+   "subtitle": "Vaellus, ukkonen ja yö vuoristomajassa",
+   "level": "A2"
+  },
+  {
+   "id": "a2_sin_maleta",
+   "title": "Sevilla sin maleta",
+   "subtitle": "Kadonnut matkalaukku ja lainattu mekko",
    "level": "A2"
   },
   {
@@ -807,9 +831,33 @@
    "level": "B1"
   },
   {
+   "id": "b1_piso_nuevo",
+   "title": "Cuatro en un piso",
+   "subtitle": "Kimppakämppä, tiskit ja yllättävä kokki",
+   "level": "B1"
+  },
+  {
+   "id": "b1_verano",
+   "title": "Los veranos en el pueblo",
+   "subtitle": "Lapsuuden kesät, vanha pyörä ja paluu",
+   "level": "B1"
+  },
+  {
    "id": "b2_despedida",
    "title": "Lo que me llevo de Barcelona",
    "subtitle": "Ihmistorneja, kauppahalli ja viimeinen kahvi",
+   "level": "B2"
+  },
+  {
+   "id": "b2_faro",
+   "title": "El faro que no quería apagarse",
+   "subtitle": "Viimeinen majakanvartija ja myrsky-yö",
+   "level": "B2"
+  },
+  {
+   "id": "b2_restaurante",
+   "title": "La receta que faltaba",
+   "subtitle": "Vararikon partaalla oleva ravintola ja vanha vihko",
    "level": "B2"
   }
  ],

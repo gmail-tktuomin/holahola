@@ -1,0 +1,70 @@
+{
+  "level": "A2",
+  "title": "Un fin de semana en la sierra",
+  "subtitle": "Vaellus, ukkonen ja yö vuoristomajassa",
+  "focus": "indefinido, refleksiiviverbit ja ir a + infinitiivi",
+  "paragraphs": [
+    {
+      "es": "El sábado pasado me levanté a las seis de la mañana. Mi amigo Diego me llamó desde la calle: «¡Vamos, Marta, el autobús sale en media hora!». Me duché, me vestí rápido y bajé con la mochila.",
+      "fi": "Viime lauantaina nousin kuudelta aamulla. Ystäväni Diego huusi minulle kadulta: ”Mennään, Marta, bussi lähtee puolen tunnin päästä!” Kävin suihkussa, pukeuduin nopeasti ja menin alas repun kanssa."
+    },
+    {
+      "es": "Viajamos dos horas hasta un pueblo de la sierra. Allí desayunamos y compramos pan, queso y fruta. La panadera nos miró y preguntó: «¿Vais a subir hoy? Por la tarde va a llover».",
+      "fi": "Matkustimme kaksi tuntia vuoristokylään. Siellä söimme aamiaista ja ostimme leipää, juustoa ja hedelmiä. Leipuri katsoi meitä ja kysyi: ”Aiotteko kiivetä ylös tänään? Iltapäivällä sataa.”"
+    },
+    {
+      "es": "Diego miró el cielo azul y se rio. Caminamos toda la mañana entre árboles muy altos. A la una llegamos a un lago y comimos allí. Yo me quité las botas y metí los pies en el agua. ¡Qué fría!",
+      "fi": "Diego katsoi sinistä taivasta ja nauroi. Kävelimme koko aamupäivän hyvin korkeiden puiden keskellä. Yhdeltä saavuimme järvelle ja söimme siellä. Riisuin kengät ja laitoin jalat veteen. Olipa kylmää!"
+    },
+    {
+      "es": "A las cuatro empezó la tormenta. Nos pusimos los impermeables y corrimos, pero nos perdimos. Por suerte, Diego encontró un refugio pequeño de piedra.",
+      "fi": "Neljältä alkoi ukonilma. Puimme sadetakit päälle ja juoksimme, mutta eksyimme. Onneksi Diego löysi pienen kivisen vuoristomajan."
+    },
+    {
+      "es": "Dentro conocimos a dos señoras de setenta años, Pilar y Concha. Nos invitaron a sopa caliente y nos contaron sus viajes. Ellas subieron a la montaña más alta de España el verano pasado.",
+      "fi": "Sisällä tutustuimme kahteen seitsemänkymmentävuotiaaseen rouvaan, Pilariin ja Conchaan. He tarjosivat meille kuumaa keittoa ja kertoivat matkoistaan. He kiipesivät viime kesänä Espanjan korkeimmalle vuorelle."
+    },
+    {
+      "es": "Esa noche dormimos en el refugio. El domingo nos despertamos con sol y bajamos los cuatro juntos. En el pueblo, la panadera nos preguntó: «¿Y la lluvia?». Diego no contestó. El mes que viene vamos a volver, pero primero voy a mirar el tiempo.",
+      "fi": "Sen yön nukuimme majassa. Sunnuntaina heräsimme auringonpaisteeseen ja laskeuduimme kaikki neljä yhdessä. Kylässä leipuri kysyi meiltä: ”Entä sade?” Diego ei vastannut. Ensi kuussa aiomme palata, mutta ensin katson sääennusteen."
+    }
+  ],
+  "words": [
+    {
+      "es": "la sierra",
+      "fi": "vuoristo"
+    },
+    {
+      "es": "la mochila",
+      "fi": "reppu"
+    },
+    {
+      "es": "el lago",
+      "fi": "järvi"
+    },
+    {
+      "es": "quitarse las botas",
+      "fi": "riisua kengät"
+    },
+    {
+      "es": "la tormenta",
+      "fi": "ukonilma, myrsky"
+    },
+    {
+      "es": "el impermeable",
+      "fi": "sadetakki"
+    },
+    {
+      "es": "perderse",
+      "fi": "eksyä"
+    },
+    {
+      "es": "el refugio",
+      "fi": "vuoristomaja"
+    },
+    {
+      "es": "por suerte",
+      "fi": "onneksi"
+    }
+  ]
+}

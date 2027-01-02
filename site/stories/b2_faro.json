@@ -1,0 +1,82 @@
+{
+  "level": "B2",
+  "title": "El faro que no quería apagarse",
+  "subtitle": "Viimeinen majakanvartija ja myrsky-yö",
+  "focus": "si-lauseet, relatiivipronominit, objektipronominit ja verbiperifraasit",
+  "paragraphs": [
+    {
+      "es": "Ramón llevaba treinta y siete años trabajando en el faro cuando le llegó la carta. Era breve y educada: a partir del uno de enero, la luz se controlaría desde una oficina que estaba a doscientos kilómetros. Le daban las gracias y le recordaban que debía devolver las llaves.",
+      "fi": "Ramón oli työskennellyt majakalla kolmekymmentäseitsemän vuotta, kun kirje saapui. Se oli lyhyt ja kohtelias: tammikuun ensimmäisestä päivästä alkaen valoa ohjattaisiin toimistosta, joka oli kahdensadan kilometrin päässä. Häntä kiitettiin ja muistutettiin, että avaimet piti palauttaa."
+    },
+    {
+      "es": "La leyó dos veces y la guardó en un cajón, debajo de los mapas. No se lo contó a nadie, ni siquiera a Alba, la periodista que subía cada jueves a entrevistarlo para un libro sobre oficios que están desapareciendo.",
+      "fi": "Hän luki sen kahdesti ja pani sen laatikkoon karttojen alle. Hän ei kertonut siitä kenellekään, ei edes Alballe, toimittajalle, joka kiipesi joka torstai haastattelemaan häntä kirjaan katoavista ammateista."
+    },
+    {
+      "es": "—Si pudieras volver a empezar, ¿elegirías la misma vida? —le preguntó ella una tarde. Ramón siguió limpiando el cristal. —Si hubiera elegido otra, ahora estaría preguntándome cómo habría sido esta —respondió por fin—. Aquí, por lo menos, tengo buenas vistas.",
+      "fi": "– Jos voisit aloittaa alusta, valitsisitko saman elämän? Alba kysyi häneltä eräänä iltapäivänä. Ramón jatkoi lasin puhdistamista. – Jos olisin valinnut toisen, miettisin nyt, millainen tämä olisi ollut, hän vastasi lopulta. – Täällä minulla on sentään hyvät näkymät."
+    },
+    {
+      "es": "La última noche de diciembre, el viento empezó a soplar con una fuerza que Ramón no recordaba. A las once se cortó la electricidad en toda la costa. El sistema nuevo, del que los ingenieros estaban tan orgullosos, dejó de funcionar en menos de un minuto.",
+      "fi": "Joulukuun viimeisenä yönä tuuli alkoi puhaltaa voimalla, jollaista Ramón ei muistanut. Yhdeltätoista sähköt katkesivat koko rannikolta. Uusi järjestelmä, josta insinöörit olivat niin ylpeitä, lakkasi toimimasta alle minuutissa."
+    },
+    {
+      "es": "Ramón ya había hecho la maleta. La dejó en el suelo, bajó al sótano y encendió el viejo generador, al que todos llamaban «el abuelo». Tosió, se quejó y, finalmente, arrancó. La luz volvió a girar sobre el agua negra.",
+      "fi": "Ramón oli jo pakannut laukkunsa. Hän jätti sen lattialle, laskeutui kellariin ja käynnisti vanhan generaattorin, jota kaikki kutsuivat ”vaariksi”. Se yski, valitti ja lähti lopulta käyntiin. Valo alkoi taas kiertää mustan veden yllä."
+    },
+    {
+      "es": "Estuvo toda la noche echándole combustible y hablándole como a un amigo. Al amanecer, vio entrar en el puerto un barco pesquero en el que viajaban seis personas. Una de ellas levantó el brazo hacia la torre. Él le devolvió el saludo, aunque sabía que no podían verlo.",
+      "fi": "Koko yön hän lisäsi siihen polttoainetta ja puhui sille kuin ystävälle. Aamun sarastaessa hän näki satamaan saapuvan kalastusaluksen, jossa oli kuusi ihmistä. Yksi heistä kohotti kätensä tornia kohti. Ramón vastasi tervehdykseen, vaikka tiesi, etteivät he voineet nähdä häntä."
+    },
+    {
+      "es": "Alba publicó la historia dos días después. Si no lo hubiera hecho, probablemente nadie se habría enterado. La oficina volvió a escribirle: el sistema seguiría siendo automático, pero necesitaban a alguien que conociera el faro y que pudiera enseñárselo a los visitantes.",
+      "fi": "Alba julkaisi tarinan kaksi päivää myöhemmin. Jos hän ei olisi tehnyt sitä, kukaan ei luultavasti olisi saanut tietää asiasta. Toimisto kirjoitti Ramónille uudelleen: järjestelmä pysyisi automaattisena, mutta he tarvitsivat jonkun, joka tuntisi majakan ja voisi esitellä sitä vierailijoille."
+    },
+    {
+      "es": "Ramón guardó la segunda carta en el mismo cajón. Las llaves, por cierto, no las ha devuelto todavía. Cuando se las piden, contesta que las está buscando.",
+      "fi": "Ramón pani toisen kirjeen samaan laatikkoon. Avaimia hän ei muuten ole vieläkään palauttanut. Kun niitä häneltä pyydetään, hän vastaa etsivänsä niitä."
+    }
+  ],
+  "words": [
+    {
+      "es": "el faro",
+      "fi": "majakka"
+    },
+    {
+      "es": "devolver",
+      "fi": "palauttaa"
+    },
+    {
+      "es": "el cajón",
+      "fi": "laatikko (huonekalun)"
+    },
+    {
+      "es": "el oficio",
+      "fi": "ammatti, käsityöammatti"
+    },
+    {
+      "es": "soplar",
+      "fi": "puhaltaa"
+    },
+    {
+      "es": "dejar de funcionar",
+      "fi": "lakata toimimasta"
+    },
+    {
+      "es": "el sótano",
+      "fi": "kellari"
+    },
+    {
+      "es": "arrancar",
+      "fi": "käynnistyä"
+    },
+    {
+      "es": "al amanecer",
+      "fi": "aamun sarastaessa"
+    },
+    {
+      "es": "enterarse",
+      "fi": "saada tietää"
+    }
+  ]
+}

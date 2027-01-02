@@ -1,0 +1,66 @@
+{
+  "level": "A1",
+  "title": "La tarta de la abuela",
+  "subtitle": "Syntymäpäivät, iso perhe ja kadonnut kakku",
+  "focus": "preesens, artikkelit ja adjektiivit",
+  "paragraphs": [
+    {
+      "es": "Hoy es domingo y la abuela Rosa cumple ochenta años. Toda la familia está en su casa. La casa es blanca y tiene un jardín grande.",
+      "fi": "Tänään on sunnuntai, ja mummo Rosa täyttää kahdeksankymmentä vuotta. Koko perhe on hänen talollaan. Talo on valkoinen, ja siinä on iso puutarha."
+    },
+    {
+      "es": "Mi madre prepara una ensalada y mi padre cocina el pescado. Mis primos llevan las sillas al jardín. Yo lavo los vasos y mi hermana Inés decora la mesa con flores amarillas.",
+      "fi": "Äitini tekee salaattia, ja isäni valmistaa kalaa. Serkkuni vievät tuolit puutarhaan. Minä pesen lasit, ja siskoni Inés koristelee pöydän keltaisilla kukilla."
+    },
+    {
+      "es": "La tía Elena llega con una tarta de chocolate. Es una tarta enorme. —Está en la cocina —dice—. ¡Es una sorpresa!",
+      "fi": "Elena-täti saapuu suklaakakun kanssa. Kakku on valtava. – Se on keittiössä, hän sanoo. – Se on yllätys!"
+    },
+    {
+      "es": "Comemos, bebemos y hablamos todos al mismo tiempo. El abuelo cuenta historias divertidas. Después, mi hermana entra en la cocina. —¡La tarta no está! —grita.",
+      "fi": "Syömme, juomme ja puhumme kaikki yhtä aikaa. Vaari kertoo hauskoja tarinoita. Sitten siskoni menee keittiöön. – Kakku ei ole täällä! hän huutaa."
+    },
+    {
+      "es": "Buscamos en la nevera, en el salón y en el coche. Nada. Entonces miro debajo de la mesa. Allí está Coco, el perro de la abuela. Tiene la nariz marrón y una cara muy feliz.",
+      "fi": "Etsimme jääkaapista, olohuoneesta ja autosta. Ei mitään. Silloin katson pöydän alle. Siellä on Coco, mummon koira. Sillä on ruskea kuono ja hyvin onnellinen ilme."
+    },
+    {
+      "es": "La tía Elena está triste, pero la abuela no. —El chocolate es malo para los perros. ¡Llamamos al veterinario! —dice. El veterinario habla con la abuela y visita a Coco. El perro está bien. Por la noche comemos helado y cantamos. Es una fiesta muy bonita.",
+      "fi": "Elena-täti on surullinen, mutta mummo ei. – Suklaa on pahaksi koirille. Soitetaan eläinlääkärille! hän sanoo. Eläinlääkäri puhuu mummon kanssa ja käy katsomassa Cocoa. Koiralla on kaikki hyvin. Illalla syömme jäätelöä ja laulamme. Juhlat ovat oikein mukavat."
+    }
+  ],
+  "words": [
+    {
+      "es": "cumplir años",
+      "fi": "täyttää vuosia"
+    },
+    {
+      "es": "el jardín",
+      "fi": "puutarha"
+    },
+    {
+      "es": "la tarta",
+      "fi": "kakku"
+    },
+    {
+      "es": "enorme",
+      "fi": "valtava"
+    },
+    {
+      "es": "la sorpresa",
+      "fi": "yllätys"
+    },
+    {
+      "es": "gritar",
+      "fi": "huutaa"
+    },
+    {
+      "es": "debajo de",
+      "fi": "jonkin alla"
+    },
+    {
+      "es": "el veterinario",
+      "fi": "eläinlääkäri (mies)"
+    }
+  ]
+}
