@@ -16,6 +16,8 @@ HolaHola on espanjan opiskelusovellus suomenkielisille. Se toimii selaimessa, ja
 - **Ääntäminen:** voit valita sivun alareunasta HolaHolan oman tai laitteesi espanjankielisen äänen
 - **Laattaseinä:** jokainen suoritettu aihe maalaa seinään uuden laatan
 
+Espanjankieliset tekstit on tehty tekoälyn avulla, eikä espanjan taitaja ole vielä tarkistanut niitä. Korjaukset ovat tervetulleita.
+
 Löysitkö virheen? Paina sovelluksessa **Ilmoita virheestä** tai [kirjoita siitä GitHubiin](https://github.com/gmail-tktuomin/holahola/issues/new). Ilmoittamiseen tarvitset GitHub-tunnuksen.
 
 ## Asennus omalle koneelle
@@ -49,6 +51,8 @@ Edistymisesi on tiedostossa `progress.json`. Sovellukseen pääsee vain omalta k
 Spanish learning app for Finnish speakers: grammar and quizzes from A1 to B2, flashcards, conversations, listening and short stories. The interface and explanations are in Finnish.
 
 There are two versions with the same content: a static [browser version](https://holahola.topi-tuominen.workers.dev/) and a Python (Flask) version that runs on your own computer. Both save progress automatically and need no account.
+
+The Spanish texts were written with the help of AI and have not yet been checked by a proficient Spanish speaker. Corrections are welcome.
 
 ## Features
 
