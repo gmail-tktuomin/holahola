@@ -320,12 +320,27 @@
         });
     };
 
+    const storiesPage = () => () => show({
+        title: 'Kertomukset', nav: 'stories', html: `
+        <h1>Kertomukset</h1>
+        <p class="muted" style="margin: 8px 0 28px;">Lue ja kuuntele lyhyitä tarinoita espanjaksi. Suomennos on tekstin lopussa.</p>
+        ${each(levels(content.stories), ([level, group]) => `
+        <section class="level">
+            <div class="level-head"><h2>${esc(level)}</h2></div>
+            <div class="rows">${each(group, story => `
+                <a class="row text-row" href="#/story/${story.id}">
+                    <span><h3 lang="es">${esc(story.title)}</h3><small>${esc(story.subtitle)}</small></span>
+                </a>`)}
+            </div>
+        </section>`)}`,
+    });
+
     const storyPage = async id => {
         const story = await fetchJson(`stories/${id}.json`);
         return () => {
             const following = content.stories[content.stories.findIndex(s => s.id === id) + 1];
             show({
-                title: story.title, nav: 'quiz', html: `
+                title: story.title, nav: 'stories', html: `
                 <div class="narrow">
                     <h1 lang="es">${esc(story.title)}</h1>
                     <p class="muted story-info">Kertomus, ${esc(story.level)}. Kielioppia: ${esc(story.focus)}.</p>
@@ -347,7 +362,7 @@
                     </div>
                     <div class="acts">
                         ${following ? `<a class="btn" href="#/story/${following.id}">Seuraava kertomus (${esc(following.level)})</a>` : ''}
-                        <a class="btn ghost" href="#/">Kaikki kyselyt</a>
+                        <a class="btn ghost" href="#/story">Kaikki kertomukset</a>
                     </div>
                 </div>`,
             });
@@ -749,7 +764,7 @@
             return !id ? dialoguesPage : content.dialogues.some(d => d.id === id) ? dialoguePage : missingPage;
         }
         if (page === 'cards') return !id ? decksPage : findDeck(id) ? deckPage : missingPage;
-        if (page === 'story') return content.stories.some(s => s.id === id) ? storyPage : missingPage;
+        if (page === 'story') return !id ? storiesPage : content.stories.some(s => s.id === id) ? storyPage : missingPage;
         if (page === 'listen') {
             return !id ? listeningPage : content.listening.some(s => s.id === id) ? listeningRoundPage : missingPage;
         }

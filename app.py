@@ -452,13 +452,18 @@ def finish_lesson(topic_id):
     return redirect(url_for('grammar'))
 
 
+@app.route('/story')
+def stories():
+    return render_template('stories.html', stories=list_stories())
+
+
 @app.route('/story/<story_id>')
 def story(story_id):
     current = load_story(story_id)
-    stories = list_stories()
-    position = [s['id'] for s in stories].index(story_id)
+    every = list_stories()
+    position = [s['id'] for s in every].index(story_id)
     return render_template('story.html', story=current,
-        following=stories[position + 1] if position + 1 < len(stories) else None)
+        following=every[position + 1] if position + 1 < len(every) else None)
 
 
 @app.route('/dialogue')

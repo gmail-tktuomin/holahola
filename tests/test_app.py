@@ -109,7 +109,7 @@ class AppTestCase(unittest.TestCase):
 
 class PageTest(AppTestCase):
     def test_all_pages_open(self):
-        for url in ('/', '/grammar', '/flashcards', '/review', '/dialogue', '/listen'):
+        for url in ('/', '/grammar', '/flashcards', '/review', '/dialogue', '/listen', '/story'):
             self.page(url)
         for topic in holahola.list_topics():
             self.assertIn('Aloitetaanko kysely?', self.page(f"/grammar/{topic['id']}"))

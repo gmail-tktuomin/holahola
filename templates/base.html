@@ -12,8 +12,9 @@
         <div class="in">
             <a class="logo" href="{{ url_for('index') }}">HolaHola</a>
             <a href="{{ url_for('grammar') }}"{% if page == 'grammar' %} aria-current="page"{% endif %}>Kielioppi</a>
-            <a href="{{ url_for('index') }}"{% if page not in ('grammar', 'flashcards') %} aria-current="page"{% endif %}>Kyselyt</a>
+            <a href="{{ url_for('index') }}"{% if page not in ('grammar', 'flashcards', 'story') %} aria-current="page"{% endif %}>Kyselyt</a>
             <a href="{{ url_for('flashcards') }}"{% if page == 'flashcards' %} aria-current="page"{% endif %}>Sanakortit</a>
+            <a href="{{ url_for('stories') }}"{% if page == 'story' %} aria-current="page"{% endif %}>Kertomukset</a>
         </div>
     </header>
     {% block hero %}{% endblock %}

@@ -26,7 +26,7 @@
     </div>
     <div class="acts">
         {% if following %}<a class="btn" href="{{ url_for('story', story_id=following.id) }}">Seuraava kertomus ({{ following.level }})</a>{% endif %}
-        <a class="btn ghost" href="{{ url_for('index') }}">Kaikki kyselyt</a>
+        <a class="btn ghost" href="{{ url_for('stories') }}">Kaikki kertomukset</a>
     </div>
 </div>
 {% endblock %}
